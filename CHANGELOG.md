@@ -2,6 +2,10 @@
 
 All notable changes to this plugin. Versions follow [Semantic Versioning](https://semver.org/). Raise the version in `.claude-plugin/plugin.json` with every release, otherwise installed copies do not update.
 
+## [Unreleased]
+### Added
+- Repository skill `.claude/skills/fh-plugin-release/` for maintainers: checks version and CHANGELOG, then commits, tags and pushes a release. Not shipped with the plugin.
+
 ## [0.4.0] – 2026-12-17
 First public release.
 

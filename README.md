@@ -108,5 +108,7 @@ Game material and downloaded images come from the public repository [any2cards/w
 ## Contributing
 Issues and pull requests are welcome, especially new backends (`backend-skills/fh-backend-<tool>/`). Keep the core skills tool-neutral and put anything tool-specific into the backend skill.
 
+For maintainers: everyday commits use `/commit` from Anthropic's plugin [commit-commands](https://github.com/anthropics/claude-plugins-official). Releases use the repository skill `.claude/skills/fh-plugin-release/` (checks version and CHANGELOG, then commit, tag and push). It is not part of the installed plugin.
+
 ## License
 [MIT](LICENSE). Game names and terms belong to their owners (see the note at the top).
