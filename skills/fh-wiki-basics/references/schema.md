@@ -14,9 +14,9 @@ One property, same meaning on every type that uses it.
 
 | Property | Format | Used on | Targets | Reverse |
 |---|---|---|---|---|
-| Supported by | objects | Scenario, Event, Building, NPC, Faction, Location, Race, Class | Source | Supports |
+| Supported by | objects | Scenario, Event, Building, Outpost Phase, NPC, Faction, Location, Race, Class | Source | Supports |
 | Depicted in | objects | Scenario, Event, Building, NPC, Faction, Location, Race, Character, Player | Image | Depicts |
-| Happens in | objects | Scenario, Event, Building, Annals entry | Week | Includes scenarios / Includes events / Includes buildings / Includes annals entries |
+| Happens in | objects | Scenario, Event, Building, Outpost Phase, Annals entry | Week | Includes scenarios / Includes events / Includes buildings / Includes outpost phase / Includes annals entries |
 | Mentioned in | objects | NPC, Faction, Location, Race | Scenario, Event, Building | Mentions |
 | Mentions | objects | Scenario, Event, Building | NPC, Faction, Location, Race | Mentioned in |
 | Unlocked by | objects | Scenario, Event, Building, Class | Scenario, Event, Building, Class | Unlocks |
@@ -26,7 +26,7 @@ One property, same meaning on every type that uses it.
 | Contains NPCs | objects | Faction, Race | NPC | Belongs to faction / Belongs to race |
 | Contains characters | objects | Faction, Race, Class | Character | Belongs to faction / Belongs to race / Belongs to class |
 | Played by | objects | Character, Class | Player | Plays (character) · one-sided (class) |
-| Contains play sessions | objects | Scenario, Week | Play Session | Contains scenarios / Contains week |
+| Contains play sessions | objects | Scenario, Week, Outpost Phase | Play Session | Contains scenarios / Contains week / Contains outpost phases |
 | Annals No. | number | Annals entry | – | – |
 | In the annals | objects | Scenario, Event, Building, NPC, Faction, Location, Character | Annals entry | Concerns |
 | Gallery image | files | Scenario, Building, NPC, Faction, Location, Race, Class, Character | – | – |
@@ -109,9 +109,26 @@ Icon 📅 · template "Profile Week" · type view sorted by Week No.
 | Includes annals entries | objects | list | Annals entry | Happens in |
 | Includes sections | objects | list | Source (sections read that week) | one-sided |
 | Includes buildings | objects | list | Building | Happens in |
+| Includes outpost phase | objects | list | Outpost Phase | Happens in |
 | Contains play sessions | objects | list | Play Session | Contains week |
 
-Template: H2 Outpost phase — H3 1. Passage of time · text — H3 2. Outpost event · text — H3 3. Building operations · text — H3 4. Downtime · text — H3 5. Construction · text — H2 Resources & values · list — H2 Scenarios this week · list
+Template: H2 Outpost phase · list (mention of the week's Outpost Phase object) — H2 Resources & values · list — H2 Scenarios this week · list
+
+## Outpost Phase
+Icon 🏘️ · template "Profile Outpost Phase" · type view sorted by Week No. · object name "Outpost phase week <n>"
+
+The outpost phase at the start of a week. Week 0 has none.
+
+| Property | Format | Area | Targets / options | Reverse |
+|---|---|---|---|---|
+| Happens in | objects | header | Week | Includes outpost phase |
+| Week No. | number | header | same number as the week (for sorting) | – |
+| Contains play sessions | objects | list | Play Session (the session it was played in) | Contains outpost phases |
+| Supported by | objects | list | Source | Supports |
+
+Template: H2 1. Passage of time · text — H2 2. Outpost event · text — H2 3. Building operations · text — H2 4. Downtime · text — H2 5. Construction · text
+
+Query "Outpost phases" over this type: table view sorted by Week No. (Week No., Name, Happens in, Contains play sessions, Supported by), as a sidebar widget directly below Scenarios.
 
 ## NPC
 Icon 🧑 · template "Profile NPC"
@@ -248,6 +265,7 @@ Icon 🎲 · template "Profile Play Session" · type views: calendar by Date, ta
 | Contains scenarios | objects | list | Scenario | Contains play sessions |
 | Reveals | objects | list | Event | Revealed on |
 | Contains week | objects | list | Week | Contains play sessions |
+| Contains outpost phases | objects | list | Outpost Phase | Contains play sessions |
 
 Template: H2 Last time · text — H2 Course · list — H2 Next time · text
 
@@ -259,7 +277,7 @@ Icon 📚 · template "Profile Source"
 | Book | select | header | Scenario Book · Section Book · Rule Book · Event Card · Building Card · Character Mat | – |
 | Page | text | header | – | – |
 | File | files | list | – | – |
-| Supports | objects | list | Scenario, Event, Building, NPC, Faction, Location, Race, Class | Supported by |
+| Supports | objects | list | Scenario, Event, Building, Outpost Phase, NPC, Faction, Location, Race, Class | Supported by |
 | Spoiler note | text | list | – | – |
 
 Template: callout ⚠️ Spoiler note — H2 Summary · text — H2 Supports · list — H2 Original page · text — H2 Files · text (file embedded here)

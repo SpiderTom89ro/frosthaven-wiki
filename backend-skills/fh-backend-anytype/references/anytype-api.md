@@ -45,7 +45,8 @@
   - Mermaid places boxes automatically; the only levers are the order of entities and relationships and `direction`. See `fh-admin-page/scripts/er_layout_search.cjs`.
 
 ## Widgets and deleting
-- `create-widget` with `position: last` adds a widget at the bottom of the sidebar.
+- `create-widget` with `position: last` adds a widget at the bottom of the sidebar; `after` or `before` (a widget id or its target) places it next to another widget.
+- A widget on a query uses layout `compact_list` with a `limit` from the app's list (6, 10, 14, 30, 50) and a `view_id`; a page gets `link`. An overview without its own text is a query widget, not a page with an embedded query.
 - `delete-object` moves an object to the Bin. Put test pages there when done.
 - Objects in the Bin cannot be edited (error `object_archived`). Restore them first, or fix the reference somewhere else.
 

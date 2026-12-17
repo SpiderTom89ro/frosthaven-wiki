@@ -43,6 +43,7 @@ Both extra folders are registered in `.claude-plugin/plugin.json` (`"skills": ["
 | `fh-scenario-profile` | Scenario pages. |
 | `fh-event-profile` | Outpost and road event pages. |
 | `fh-week-profile` | Calendar week pages. |
+| `fh-outpost-phase-profile` | Outpost phase pages: the five steps of the outpost phase at the start of a week. |
 | `fh-building-profile` | Outpost building pages. |
 | `fh-npc-profile` | NPC pages. |
 | `fh-faction-profile` | Faction pages, including the party itself. |

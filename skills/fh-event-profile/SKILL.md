@@ -29,5 +29,5 @@ Load `fh-wiki-basics` first.
 - Do not create objects for unread sections the event points to.
 
 ## Also update
-- The week (outpost phase section, resources and values).
+- The Outpost Phase object of the week (section 2. Outpost event) and the week (resources and values).
 - Anything triggered (sections as Sources, buildings, NPCs).

@@ -23,6 +23,7 @@ How the concepts in `fh-wiki-basics/references/schema.md` and `data-model.md` ar
 | Event | `fh_ereignis` | basic |
 | Building | `fh_gebaeude_typ` | basic |
 | Week | `fh_woche_typ` | basic |
+| Outpost Phase | `fh_aussenpostenphase` | basic |
 | NPC | `fh_person` | basic |
 | Faction | `fh_fraktion_typ` | basic |
 | Location | `fh_ort_typ` | basic |
@@ -83,6 +84,7 @@ One key per property; a shared property uses the same key on every type.
 | Includes annals entries | `fh_beinhaltet_annaleneintraege` | objects |
 | Includes sections | `fh_abschnitte` | objects |
 | Includes buildings | `fh_gebaeude` | objects |
+| Includes outpost phase | `fh_beinhaltet_aussenpostenphase` | objects |
 | Life status | `fh_lebensstatus` | select |
 | Role | `fh_rolle` | text |
 | Stays in | `fh_orte` | objects |
@@ -111,6 +113,7 @@ One key per property; a shared property uses the same key on every type.
 | Contains scenarios | `fh_umfasst_szenarios` | objects |
 | Reveals | `fh_ereignisse` | objects |
 | Contains week | `fh_faellt_in` | objects |
+| Contains outpost phases | `fh_umfasst_aussenpostenphasen` | objects |
 | Book | `fh_buch` | select |
 | Page | `fh_seite` | text |
 | Supports | `fh_belegt` | objects |

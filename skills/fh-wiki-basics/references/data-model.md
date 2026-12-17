@@ -9,6 +9,7 @@ Names here describe concepts. In an existing space, use the names that exist the
 | Event | ⚡ | Profile Event | fh-event-profile |
 | Building | 🛖 | Profile Building | fh-building-profile |
 | Week | 📅 | Profile Week | fh-week-profile |
+| Outpost Phase | 🏘️ | Profile Outpost Phase | fh-outpost-phase-profile |
 | NPC | 🧑 | Profile NPC | fh-npc-profile |
 | Faction | 🛡️ | Profile Faction | fh-faction-profile |
 | Location | 📍 | Profile Location | fh-location-profile |
@@ -23,6 +24,7 @@ Names here describe concepts. In an existing space, use the names that exist the
 | Prompt Attributes | 🖌️ | Profile Prompt Attributes | fh-prompt-attributes |
 
 - **Week** means the campaign calendar week in the game world, never real time. A week starts when the week counter goes up by one at the beginning of the outpost phase (passage of time) and lasts until the next outpost phase begins. **Week status:** `current` = the running week (only one at a time) · `done` = finished, because the next week has started.
+- **Outpost Phase** is the outpost phase at the start of a week (passage of time, outpost event, building operations, downtime, construction), recorded as its own object and linked to its week. The week keeps resources, values and its scenarios. Week 0 (prologue) has no outpost phase.
 - There is no type for book sections. Sections that were read are **Source** objects, e.g. "Section Book – 9.1".
 - Every query has the icon of its type. Every new page gets its type icon (the templates contain it).
 - **Image icons are the exception:** classes use their class symbol, characters use a portrait. Never overwrite them. NPCs and races always use the type emoji; their images go only into Gallery image and Image objects.
@@ -48,6 +50,7 @@ Cause and effect use fixed verb pairs with both directions. Long, descriptive na
 | Plays (player → character) | Played by |
 | Contains scenarios (play session → scenario) | Contains play sessions |
 | Contains week (play session → week) | Contains play sessions |
+| Contains outpost phases (play session → outpost phase) | Contains play sessions |
 | Participants (play session → player) | Participates in |
 | Fights in (character → scenario) | Fought by |
 | Takes place in (scenario → location) | Setting of |
@@ -73,6 +76,7 @@ Other links without a fixed reverse: Played by (class → player, intentionally 
 Week links:
 - "Happens in" for scenarios, events and buildings (for buildings: the week it was built; starting buildings → Week 0). Reverse on the week: "Includes scenarios", "Includes events", "Includes buildings".
 - "Happens in" also for annals entries. Reverse on the week: "Includes annals entries".
+- "Happens in" also for outpost phases. Reverse on the week: "Includes outpost phase".
 - "Contains week" for play sessions. Reverse on the week: "Contains play sessions".
 - "Includes sections" on the week: the Source objects of the sections read that week (one-sided; sources have no week property).
 
@@ -95,4 +99,5 @@ The full list of properties per type (format, area, targets, reverse, select opt
 - **Administration** (⚙️): snapshot of the space structure with the subpages Templates (📋) and Data model (🗄️), built by `fh-admin-page`. Its widget is the last one in the sidebar.
 - **Relationship networks** (🕸️): collection with graph tabs All · Power structure (NPCs, factions, characters) · Locations (locations, NPCs, characters) · Peoples and classes.
 - Queries for NPCs, characters, locations, classes and factions: tab 1 "Gallery", tab 2 "Table", any kanban tabs after. Type pages always show a table.
-- Sorting: play sessions by Session No., scenarios and the flowchart by Scenario No., buildings by Building No. The play session calendar uses "Date".
+- **Outpost phases:** a query over Outpost Phase (table sorted by Week No.), shown as a widget directly below Scenarios. An overview without its own text is a query in the sidebar, not a page with an embedded query.
+- Sorting: play sessions by Session No., scenarios and the flowchart by Scenario No., buildings by Building No., outpost phases by Week No. The play session calendar uses "Date".

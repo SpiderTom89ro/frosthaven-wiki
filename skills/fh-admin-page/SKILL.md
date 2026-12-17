@@ -45,7 +45,7 @@ erDiagram
 - **Lines:** one per property pair, n:m with crow's feet: `A }o--o{ B : "<forward> / <reverse>"`. One-sided properties: `"<name> / (one-sided)"`. Self-relations are fine (`A }o--o{ A : "…"`).
 - **Overview:** all types without tables, all core pairs. Leave the pairs that have their own matrix out.
 - **Game world:** NPC, Faction, Location, Race, Class, Character, Player with tables.
-- **Campaign:** Scenario, Event, Building, Week, Play Session, Player, Class with tables; no Character, Location, NPC, Faction.
+- **Campaign:** Scenario, Event, Building, Week, Outpost Phase, Play Session, Player, Class with tables; no Character, Location, NPC, Faction.
 - **As few crossings as possible:** No line may run through a box it does not connect, and lines should cross as rarely as possible. Sometimes a crossing cannot be avoided; then take the layout with the fewest. The layout depends only on the order of boxes and lines in the source and on `direction`. Find a good order with `scripts/er_layout_search.cjs` (renders many shuffled orders with Mermaid in a headless browser, counts crossings and lines through boxes, keeps the smallest best result): `node scripts/er_layout_search.cjs <diagram.mmd> 300`. Run it in the cloud workspace, where puppeteer and mermaid are available; set `PUPPETEER_PATH` and `MERMAID_JS` if they are not resolvable. Paste the result into the embed block.
 - Render each diagram locally before writing it (`mmdc`), and look at the picture.
 

@@ -4,6 +4,11 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 
 ## [Unreleased]
 ### Added
+- New type **Outpost Phase** (🏘️) with the profile skill `fh-outpost-phase-profile`: the five steps of a week's outpost phase move from the week page into their own object, listed in a query widget below Scenarios. New relation pairs Happens in ↔ Includes outpost phase and Contains play sessions ↔ Contains outpost phases; schema, data model and Anytype keys updated.
+- Cover motif "Outpost phases" in `cover-prompts.md`.
+- `anytype-api.md`: `create-widget` can place a widget with `after` / `before`; overviews without their own text are query widgets.
+### Changed
+- `fh-week-profile`, `fh-session-log`, `fh-event-profile`, `fh-wiki-basics`: route outpost phase content to `fh-outpost-phase-profile`; the week template keeps only a mention of its outpost phase.
 - Repository skill `.claude/skills/fh-plugin-release/` for maintainers: checks version and CHANGELOG, then commits, tags and pushes a release. Not shipped with the plugin.
 
 ## [0.4.0] – 2026-12-17

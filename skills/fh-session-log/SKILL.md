@@ -17,7 +17,7 @@ The work runs in two phases: **plan** (steps 0–3, nothing is written to the wi
 ## 1. Read the current state
 Read from the wiki before planning; never plan from memory:
 - The previous play session (its "Next time" section) and the next free session number.
-- The current week (status, outpost phase sections, values) and the running scenario (status, current point, sections already read).
+- The current week (status, values), its Outpost Phase object and the running scenario (status, current point, sections already read).
 - The characters with their **current names**, classes and players. Notes often use player or class names; map them to the character objects.
 - Every NPC, faction, location and race the notes or the scenario page mention, including their status and existing images.
 - Existing Source objects, so no section is imported twice.
@@ -69,8 +69,9 @@ Use the tables in `references/plan-template.md`. Nothing is written to the wiki 
 | Scenario started, continued or finished | `fh-scenario-profile` |
 | Scenario, building or class unlocked | matching profile skill (unlocked objects get only name, number, status and what unlocked them) |
 | Event drawn and resolved | `fh-event-profile` |
-| Outpost phase, resources, morale | `fh-week-profile` |
-| New week started in the outpost phase | `fh-week-profile` (set statuses), then `fh-chronicle` (close the previous week) |
+| Outpost phase played | `fh-outpost-phase-profile` (incl. Contains play sessions ↔ Contains outpost phases) |
+| Resources, morale | `fh-week-profile` |
+| New week started in the outpost phase | `fh-week-profile` (set statuses), `fh-outpost-phase-profile` (new object for the new week), then `fh-chronicle` (close the previous week) |
 | Building built, upgraded, damaged | `fh-building-profile` |
 | Section read, card or page used | `fh-source-import` |
 | New or changed NPC, faction, location, race, class | matching profile skill |

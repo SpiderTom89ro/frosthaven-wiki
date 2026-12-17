@@ -34,7 +34,7 @@ The two link forms of `fh-wiki-basics`, section 5:
 - Lists of objects are **queries** (sets) or **collections** with views (table, gallery, list, kanban, calendar, graph). On a normal page they are embedded as a `dataview` block; send `properties` and `views` along and use a high `page_size`.
 - **Filters on "this page"** are not possible. Where the schema asks for a list filtered on the current page (race "Known members", player "Absent from play sessions"), leave the filter empty in the template with a note and set it by hand on each page.
 - **Gallery views** take their card image from the hidden Gallery image property. The property must be in the view's own property list, and the gallery's `cover_property` must point to it (`anytype-api.md`, Queries).
-- **Sidebar widgets:** `create-widget`; `position: last` puts a widget at the bottom. The administration page's widget is always the last one.
+- **Sidebar widgets:** `create-widget`; `position: last` puts a widget at the bottom, `after` / `before` places it next to another widget (`anytype-api.md`, Widgets). The administration page's widget is always the last one.
 
 ## 5. Structure changes
 Used by `fh-space-setup`, `fh-template-migrate`, `fh-property-check`.
