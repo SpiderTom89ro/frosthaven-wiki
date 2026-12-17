@@ -27,6 +27,12 @@ Item art sits on a torn parchment with wood and shadow at the edges, so a colour
   - scepter with hanging beads: `T=20 OPEN=0 KEEP=0.01`
 - Check every result on the grey canvas: item complete, no parchment edge, no wood or shadow remnants. Adjust T, OPEN and KEEP per card if needed.
 
+### Shop cards (items 120 and up)
+Purchasable items have a gold price coin at the right edge of the parchment and a slightly different parchment, so the template and box of the crafted items (001–119) do not fit: the coin and the torn edge end up in the cut-out.
+- Build a second template only from shop cards (e.g. 120–264) with `scripts/make_template.py`.
+- Cut with `scripts/cut_item_shop.py <card> <output> <template> [T] [OPEN] [KEEP]`: larger art box (2, 62, 389, 292) and a round mask over the coin (centre 318/255, radius 44). Same parameters as above.
+- Open shapes need a lower threshold, e.g. weighted net `T=14 OPEN=0 KEEP=0.01` (keeps the mesh and the hooks).
+
 ## 4. Build the image
 - The script scales the cut-out with `LANCZOS` to 80 % of the height (at most 90 % of the width) and centres it on a flat 1600×900 canvas in **#EAEAEA**. No painted extension, no blur, no editing or generation tool.
 - Check: exactly 1600×900, real PNG.

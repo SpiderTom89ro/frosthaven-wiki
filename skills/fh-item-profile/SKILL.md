@@ -22,9 +22,15 @@ One object per item the group knows: every item available in the supply or owned
 
 ## Sections
 1. **Description:** what the item is and how it feels in the hand, told in narrative style. No game-mechanics terms (no item numbers, costs, slots, uses, modifiers, card text). Base it on the card art and name, but tell it as a story.
-2. **Origin:** where the group knows the item from and since when, with the week linked: starting supply (say explicitly that it was available from the start), crafted at a building, brewed, found in a scenario, reward of an event or section. Link the building, scenario, event or section.
+2. **Origin:** where the group knows the item from and since when, with the week linked: starting supply (say explicitly that it was available from the start; name the starting classes the Rule Book suggests it for), crafted at a building, brewed, found in a scenario, reward of an event or section. Link the building, scenario, event or section.
 3. **Carried by:** list of the characters who carry it, as mentions, each with the week they got it if known; must match Carried by. "Nobody yet" if empty.
 4. **Sources:** the item card, plus sections that gave the item, each as a mention; must match Supported by.
+
+## Starting supply
+- At campaign start every new character gets starting gold and buys from the **purchasable starting supply, items 120–128** (Rule Book, "Creating a Character"; it also lists a suggested purchase per starting class). Create all nine as Item objects from Week 0: Known since → Week 0, no Unlocked by, Origin "starting supply".
+- Sources: the item card **and** one shared Source for the Rule Book section ("Rule Book – Creating a Character"), which lists the suggested purchases.
+- Ask the user which items each character bought at the start and set Carried by ↔ Equipment.
+- Items 001–010 come with the starting Craftsman and are made there; they are not the bought starting supply.
 
 ## Spoiler pitfalls
 - Only items the group can see: in the supply, owned, or explicitly given. Never list the next items a building would unlock at a higher level.
