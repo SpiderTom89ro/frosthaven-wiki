@@ -11,7 +11,9 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 - `anytype-api.md`: `type` goes in the envelope of `create-object`; `insert_blocks` needs block ids from the outline; new select options on objects via `create_missing_options`.
 - `anytype-api.md`: `create-widget` can place a widget with `after` / `before`; overviews without their own text are query widgets.
 - Repository skill `.claude/skills/fh-plugin-release/` for maintainers: checks version and CHANGELOG, then commits, tags and pushes a release. Not shipped with the plugin.
+- Week pages start with a **Calendar entries** section (Section · Origin; pre-printed entries have the origin "Campaign start"). New Week status `upcoming` for future weeks that exist only for their calendar entries; the "Calendar" query gets the tabs "Played weeks" and "Upcoming weeks".
 ### Changed
+- `fh-week-profile`: section order Calendar entries · Outpost phase · Resources & values · Scenarios this week; rules for counting weeks and for creating future weeks. Schema and data model updated.
 - `fh-week-profile`, `fh-session-log`, `fh-event-profile`, `fh-wiki-basics`: route outpost phase content to `fh-outpost-phase-profile`; the week template keeps only a mention of its outpost phase.
 - `fh-building-profile`, `fh-session-log`, `fh-character-profile`, `fh-source-import`, `fh-img-basics`, `fh-wiki-basics`: add items when a building makes them available, or when they are bought, crafted, brewed or found; the character's Equipment section mirrors the Equipment property; item cards as Sources.
 

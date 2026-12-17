@@ -24,7 +24,8 @@ Names here describe concepts. In an existing space, use the names that exist the
 | Image | 🖼️ | Profile Image | fh-img-place |
 | Prompt Attributes | 🖌️ | Profile Prompt Attributes | fh-prompt-attributes |
 
-- **Week** means the campaign calendar week in the game world, never real time. A week starts when the week counter goes up by one at the beginning of the outpost phase (passage of time) and lasts until the next outpost phase begins. **Week status:** `current` = the running week (only one at a time) · `done` = finished, because the next week has started.
+- **Week** means the campaign calendar week in the game world, never real time. A week starts when the week counter goes up by one at the beginning of the outpost phase (passage of time) and lasts until the next outpost phase begins. **Week status:** `done` = finished, because the next week has started · `current` = the running week (only one at a time) · `upcoming` = a future week, created only because a calendar entry points to it.
+- **Calendar entries** are the sections to read at the start of a week. Each week page lists them first, with their origin: "Campaign start" for the entries pre-printed on the calendar sheet, otherwise the object that added them (scenario, event, building) and the section that said so. Weeks count on: a season has 10 weeks, a year 20 (winter of year 1, week 2 = Week 12).
 - **Outpost Phase** is the outpost phase at the start of a week (passage of time, outpost event, building operations, downtime, construction), recorded as its own object and linked to its week. The week keeps resources, values and its scenarios. Week 0 (prologue) has no outpost phase.
 - **Item** is one item the group knows (in the supply or owned). Copies of the same item are one object; who carries it is a relation. Items get a Gallery image but no Image objects.
 - There is no type for book sections. Sections that were read are **Source** objects, e.g. "Section Book – 9.1".
@@ -104,6 +105,7 @@ The full list of properties per type (format, area, targets, reverse, select opt
 - **Administration** (⚙️): snapshot of the space structure with the subpages Templates (📋) and Data model (🗄️), built by `fh-admin-page`. Its widget is the last one in the sidebar.
 - **Relationship networks** (🕸️): collection with graph tabs All · Power structure (NPCs, factions, characters) · Locations (locations, NPCs, characters) · Peoples and classes.
 - Queries for NPCs, characters, locations, classes and factions: tab 1 "Gallery", tab 2 "Table", any kanban tabs after. Type pages always show a table.
+- **Calendar:** a query over Week, sorted by Week No., with tab 1 "Played weeks" (status not upcoming) and tab 2 "Upcoming weeks".
 - **Outpost phases:** a query over Outpost Phase (table sorted by Week No.), shown as a widget directly below Scenarios. An overview without its own text is a query in the sidebar, not a page with an embedded query.
 - **Items:** a query over Item with tab 1 "Gallery" (card image from Gallery image, sorted by Item No.) and tab 2 "Table", shown as a widget directly below Characters.
 - Sorting: play sessions by Session No., scenarios and the flowchart by Scenario No., buildings by Building No., items by Item No., outpost phases by Week No. The play session calendar uses "Date".

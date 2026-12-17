@@ -102,7 +102,7 @@ Icon 📅 · template "Profile Week" · type view sorted by Week No.
 |---|---|---|---|---|
 | Week No. | number | header | – | – |
 | Season | select | header | prologue · summer · winter | – |
-| Week status | select | header | current · done | – |
+| Week status | select | header | done · current · upcoming | – |
 | Year | number | list | – | – |
 | Includes scenarios | objects | list | Scenario | Happens in |
 | Includes events | objects | list | Event | Happens in |
@@ -113,7 +113,9 @@ Icon 📅 · template "Profile Week" · type view sorted by Week No.
 | New items | objects | list | Item | Known since |
 | Contains play sessions | objects | list | Play Session | Contains week |
 
-Template: H2 Outpost phase · list (mention of the week's Outpost Phase object) — H2 Resources & values · list — H2 Scenarios this week · list
+Template: H2 Calendar entries · table (Section · Origin) — H2 Outpost phase · list (mention of the week's Outpost Phase object) — H2 Resources & values · list — H2 Scenarios this week · list
+
+Query "Calendar" over this type, sorted by Week No.: tab 1 "Played weeks" (Week status is not upcoming, so it includes the current week), tab 2 "Upcoming weeks" (Week status is upcoming).
 
 ## Outpost Phase
 Icon 🏘️ · template "Profile Outpost Phase" · type view sorted by Week No. · object name "Outpost phase week <n>"
