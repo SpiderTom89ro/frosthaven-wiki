@@ -23,6 +23,7 @@ One object per item the group knows: every item available in the supply or owned
 ## Sections
 1. **Description:** what the item is and how it feels in the hand, told in narrative style. No game-mechanics terms (no item numbers, costs, slots, uses, modifiers, card text). Base it on the card art and name, but tell it as a story.
 2. **Origin:** where the group knows the item from and since when, with the week linked: starting supply (say explicitly that it was available from the start; name the starting classes the Rule Book suggests it for), crafted at a building, brewed, found in a scenario, reward of an event or section. Link the building, scenario, event or section.
+   - **Blueprint** found in a scenario chest or section: Unlocked by → the scenario; say in Origin that it can now be crafted; Carried by stays empty until someone crafts it.
 3. **Carried by:** list of the characters who carry it, as mentions, each with the week they got it if known; must match Carried by. "Nobody yet" if empty.
 4. **Sources:** the item card, plus sections that gave the item, each as a mention; must match Supported by.
 

@@ -26,8 +26,9 @@ Load `fh-wiki-basics` first.
 3. **Course:** what happened behind the doors, in order.
 4. **Ending:** how it ended.
 5. **Highlights at the table:** memorable moments, exhaustions, close calls.
-6. **Consequences:** what changed in the world, with links. Facts go in the relations; the prose tells the story.
-7. **Sections read:** a list of links to the Source objects of every section read in this scenario.
+6. **Chest:** one sentence on what the treasure chest held and who opened it; if the scenario has none, say so.
+7. **Consequences:** what changed in the world, with links. Facts go in the relations; the prose tells the story.
+8. **Sections read:** a list of links to the Source objects of every section read in this scenario.
 
 A scenario in progress fills only what has happened so far. Name the current point ("the group is in the first room").
 
@@ -35,6 +36,7 @@ A scenario in progress fills only what has happened so far. Name the current poi
 - An **unlocked or locked** scenario gets only its name, number, status and what unlocked or locked it. No description from the Scenario Book.
 - Use only the **read** sections and the Scenario Book page parts the group has seen. Do not read ahead on the page.
 - Do not describe rooms behind unopened doors.
+- **Chest contents:** find the treasure number in the scenario or section data of `Lurkars/gloomhavensecretariat` (`data/fh/sections/*.json`, field `treasures`) and look it up in `data/fh/treasures.json` (number n = entry n). Write it only for chests the group has opened.
 
 ## Also update
 - The scenario flowchart and the Scenarios page if they are not automatic queries.

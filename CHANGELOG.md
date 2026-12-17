@@ -15,7 +15,10 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 - Repository skill `.claude/skills/fh-plugin-release/` for maintainers: checks version and CHANGELOG, then commits, tags and pushes a release. Not shipped with the plugin.
 - Week pages start with a **Calendar entries** section (Section · Origin; pre-printed entries have the origin "Campaign start"). New Week status `upcoming` for future weeks that exist only for their calendar entries; the "Calendar" query gets the tabs "Played weeks" and "Upcoming weeks".
 - New reference `fh-backend-anytype/references/anytype-ops.md`: tested call examples, so the long op schemas need not be fetched.
+- Scenario pages get a **Chest** section after Highlights at the table: what the treasure chest held and who opened it (`fh-scenario-profile`, `schema.md`). Chest contents are looked up via the treasure number in `Lurkars/gloomhavensecretariat`.
+- `fh-item-profile`: items found as a **blueprint** (Unlocked by the scenario, Carried by empty until crafted).
 ### Changed
+- `fh-img-gallery-item`: note that the cut-out scripts need `scipy`, `numpy` and `Pillow`.
 - `fh-wiki-basics`: load the backend skill without its references; read them only when a step needs them (saves tokens).
 - `fh-week-profile`: section order Calendar entries · Outpost phase · Resources & values · Scenarios this week; rules for counting weeks and for creating future weeks. Schema and data model updated.
 - `fh-week-profile`, `fh-session-log`, `fh-event-profile`, `fh-wiki-basics`: route outpost phase content to `fh-outpost-phase-profile`; the week template keeps only a mention of its outpost phase.

@@ -19,6 +19,8 @@ Item art sits on a torn parchment with wood and shadow at the edges, so a colour
 - Keep the template with the check files (e.g. `_check/Item_Parchment_Template.png`); it serves all later items.
 
 ## 3. Cut out the item
+The scripts need `scipy`, `numpy` and `Pillow`; install them first if missing.
+
 `scripts/cut_item.py <card> <output> <template> [T] [OPEN] [KEEP]`
 - Art box on the card: (4, 67, 292, 286). Mask = colour distance to the template above **T** (default 30).
 - **OPEN** (default 1): one binary opening removes specks; **KEEP** (default 0.08): keep only parts larger than this share of the largest part. Then fill holes and soften the edge (Gaussian blur 0.8 on the alpha).
