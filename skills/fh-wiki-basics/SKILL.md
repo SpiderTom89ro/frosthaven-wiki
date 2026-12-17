@@ -87,6 +87,7 @@ Defaults:
 | Write or extend the narrative chronicle, add annals entries | `fh-chronicle` |
 | A page of a specific type | `fh-<type>-profile` |
 | Outpost phase played (calendar, event, building operations, downtime, construction) | `fh-outpost-phase-profile` |
+| Items bought, crafted, brewed, found or made available | `fh-item-profile` |
 | Book pages, cards, character mats | `fh-source-import` |
 | Administration page (data model, templates overview) | `fh-admin-page` |
 | Fixed look of races, factions, NPCs, characters, locations, buildings for images | `fh-prompt-attributes` |

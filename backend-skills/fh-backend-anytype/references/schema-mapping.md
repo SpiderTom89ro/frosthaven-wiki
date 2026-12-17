@@ -30,6 +30,7 @@ How the concepts in `fh-wiki-basics/references/schema.md` and `data-model.md` ar
 | Race | `fh_rasse_typ` | basic |
 | Class | `fh_klasse_typ` | basic |
 | Character | `fh_charakter` | profile |
+| Item | `fh_gegenstand` | basic |
 | Player | `fh_spieler_typ` | profile |
 | Play Session | `fh_spieleabend` | basic |
 | Source | `fh_quelle_typ` | basic |
@@ -114,6 +115,12 @@ One key per property; a shared property uses the same key on every type.
 | Reveals | `fh_ereignisse` | objects |
 | Contains week | `fh_faellt_in` | objects |
 | Contains outpost phases | `fh_umfasst_aussenpostenphasen` | objects |
+| Item No. | `fh_gegenstand_nr` | number |
+| Equipment slot | `fh_ausruestungsplatz` | select |
+| Known since | `fh_bekannt_seit` | objects |
+| New items | `fh_neue_gegenstaende` | objects |
+| Carried by | `fh_getragen_von` | objects |
+| Equipment | `fh_ausruestung` | objects |
 | Book | `fh_buch` | select |
 | Page | `fh_seite` | text |
 | Supports | `fh_belegt` | objects |

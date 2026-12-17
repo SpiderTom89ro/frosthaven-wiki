@@ -14,13 +14,13 @@ One property, same meaning on every type that uses it.
 
 | Property | Format | Used on | Targets | Reverse |
 |---|---|---|---|---|
-| Supported by | objects | Scenario, Event, Building, Outpost Phase, NPC, Faction, Location, Race, Class | Source | Supports |
+| Supported by | objects | Scenario, Event, Building, Outpost Phase, NPC, Faction, Location, Race, Class, Item | Source | Supports |
 | Depicted in | objects | Scenario, Event, Building, NPC, Faction, Location, Race, Character, Player | Image | Depicts |
 | Happens in | objects | Scenario, Event, Building, Outpost Phase, Annals entry | Week | Includes scenarios / Includes events / Includes buildings / Includes outpost phase / Includes annals entries |
 | Mentioned in | objects | NPC, Faction, Location, Race | Scenario, Event, Building | Mentions |
 | Mentions | objects | Scenario, Event, Building | NPC, Faction, Location, Race | Mentioned in |
-| Unlocked by | objects | Scenario, Event, Building, Class | Scenario, Event, Building, Class | Unlocks |
-| Unlocks | objects | Scenario, Event, Building, Class | Scenario, Event, Building, Class | Unlocked by |
+| Unlocked by | objects | Scenario, Event, Building, Class, Item | Scenario, Event, Building, Class | Unlocks |
+| Unlocks | objects | Scenario, Event, Building, Class | Scenario, Event, Building, Class, Item | Unlocked by |
 | Belongs to race | objects | NPC, Class, Character | Race | Contains NPCs / Contains classes / Contains characters |
 | Belongs to faction | objects | NPC, Character | Faction | Contains NPCs / Contains characters |
 | Contains NPCs | objects | Faction, Race | NPC | Belongs to faction / Belongs to race |
@@ -29,7 +29,7 @@ One property, same meaning on every type that uses it.
 | Contains play sessions | objects | Scenario, Week, Outpost Phase | Play Session | Contains scenarios / Contains week / Contains outpost phases |
 | Annals No. | number | Annals entry | – | – |
 | In the annals | objects | Scenario, Event, Building, NPC, Faction, Location, Character | Annals entry | Concerns |
-| Gallery image | files | Scenario, Building, NPC, Faction, Location, Race, Class, Character | – | – |
+| Gallery image | files | Scenario, Building, NPC, Faction, Location, Race, Class, Character, Item | – | – |
 | Has prompt attributes | objects | Building, NPC, Faction, Location, Race, Character | Prompt Attributes | Prompt attributes for |
 | File | files | Source, Image | – | – |
 
@@ -45,7 +45,7 @@ Icon ⚔️ · template "Profile Scenario" · type view sorted by Scenario No.
 | Mentions | objects | list | NPC, Faction, Location, Race (includes every location in Takes place in) | Mentioned in |
 | Fought by | objects | list | Character | Fights in |
 | Unlocked by | objects | list | Scenario, Event, Building, Class | Unlocks |
-| Unlocks | objects | list | Scenario, Event, Building, Class | Unlocked by |
+| Unlocks | objects | list | Scenario, Event, Building, Class, Item | Unlocked by |
 | Locked by | objects | list | Scenario | Locks |
 | Locks | objects | list | Scenario | Locked by |
 | Contains play sessions | objects | list | Play Session | Contains scenarios |
@@ -65,7 +65,7 @@ Icon ⚡ · template "Profile Event" · type view sorted by Event No.
 | Event kind | select | header | Summer Outpost · Summer Road · Winter Outpost · Winter Road · Boat | – |
 | Chosen option | select | header | A · B | – |
 | Unlocked by | objects | list | Scenario, Event, Building, Class | Unlocks |
-| Unlocks | objects | list | Scenario, Event, Building, Class | Unlocked by |
+| Unlocks | objects | list | Scenario, Event, Building, Class, Item | Unlocked by |
 | Happens in | objects | list | Week | Includes events |
 | Mentions | objects | list | NPC, Faction, Location, Race | Mentioned in |
 | Revealed on | objects | list | Play Session | Reveals |
@@ -84,7 +84,7 @@ Icon 🛖 · template "Profile Building" · type view sorted by Building No.
 | Level | number | header | – | – |
 | Building No. | number | list | – | – |
 | Unlocked by | objects | list | Scenario, Event, Building, Class | Unlocks |
-| Unlocks | objects | list | Scenario, Event, Building, Class | Unlocked by |
+| Unlocks | objects | list | Scenario, Event, Building, Class, Item | Unlocked by |
 | Mentions | objects | list | NPC, Faction, Location, Race | Mentioned in |
 | Happens in | objects | list | Week (the week it was built; starting buildings → Week 0) | Includes buildings |
 | In the annals | objects | list | Annals entry | Concerns |
@@ -110,6 +110,7 @@ Icon 📅 · template "Profile Week" · type view sorted by Week No.
 | Includes sections | objects | list | Source (sections read that week) | one-sided |
 | Includes buildings | objects | list | Building | Happens in |
 | Includes outpost phase | objects | list | Outpost Phase | Happens in |
+| New items | objects | list | Item | Known since |
 | Contains play sessions | objects | list | Play Session | Contains week |
 
 Template: H2 Outpost phase · list (mention of the week's Outpost Phase object) — H2 Resources & values · list — H2 Scenarios this week · list
@@ -215,7 +216,7 @@ Icon 🧙 (replaced by the class symbol image) · template "Profile Class"
 | Contains characters | objects | header | Character | Belongs to class |
 | Played by | objects | header | Player | one-sided |
 | Unlocked by | objects | list | Scenario, Event, Building, Class | Unlocks |
-| Unlocks | objects | list | Scenario, Event, Building, Class | Unlocked by |
+| Unlocks | objects | list | Scenario, Event, Building, Class, Item | Unlocked by |
 | Class symbol | files | list | – | – |
 | Supported by | objects | list | Source | Supports |
 | Gallery image | files | hidden | – | – |
@@ -234,12 +235,32 @@ Icon 🧝 (or portrait image) · template "Profile Character"
 | Belongs to faction | objects | list | Faction | Contains characters |
 | Fights in | objects | list | Scenario | Fought by |
 | Exhaustions | text | list | – | – |
+| Equipment | objects | list | Item | Carried by |
 | In the annals | objects | list | Annals entry | Concerns |
 | Depicted in | objects | list | Image | Depicts |
 | Gallery image | files | hidden | – | – |
 | Has prompt attributes | objects | hidden | Prompt Attributes | Prompt attributes for |
 
 Template: H2 Personal quest · text — H2 Level history · list — H2 Equipment · list — H2 Milestones · list — H2 Retirement · text
+
+## Item
+Icon 🗡️ · template "Profile Item" · default view gallery · type view sorted by Item No. · object name: English item name from the card
+
+One item the group knows (in the supply or owned). No Image objects.
+
+| Property | Format | Area | Targets / options | Reverse |
+|---|---|---|---|---|
+| Equipment slot | select | header | Head · Body · Legs · One Hand · Two Hands · Small Item | – |
+| Known since | objects | header | Week (starting supply → Week 0) | New items |
+| Item No. | number | list | – | – |
+| Carried by | objects | list | Character | Equipment |
+| Unlocked by | objects | list | Building, Scenario, Event (what made it available) | Unlocks |
+| Supported by | objects | list | Source (the item card) | Supports |
+| Gallery image | files | hidden | – | – |
+
+Template: H2 Description · text — H2 Origin · text — H2 Carried by · list — H2 Sources · list
+
+Query "Items" over this type: tab 1 "Gallery" (card image from Gallery image, fit, sorted by Item No.), tab 2 "Table" (Item No., Name, Equipment slot, Known since, Carried by, Unlocked by), as a sidebar widget directly below Characters.
 
 ## Player
 Icon 👤 · template "Profile Player" · no properties under the title
@@ -274,10 +295,10 @@ Icon 📚 · template "Profile Source"
 
 | Property | Format | Area | Targets / options | Reverse |
 |---|---|---|---|---|
-| Book | select | header | Scenario Book · Section Book · Rule Book · Event Card · Building Card · Character Mat | – |
+| Book | select | header | Scenario Book · Section Book · Rule Book · Event Card · Building Card · Item Card · Character Mat | – |
 | Page | text | header | – | – |
 | File | files | list | – | – |
-| Supports | objects | list | Scenario, Event, Building, Outpost Phase, NPC, Faction, Location, Race, Class | Supported by |
+| Supports | objects | list | Scenario, Event, Building, Outpost Phase, NPC, Faction, Location, Race, Class, Item | Supported by |
 | Spoiler note | text | list | – | – |
 
 Template: callout ⚠️ Spoiler note — H2 Summary · text — H2 Supports · list — H2 Original page · text — H2 Files · text (file embedded here)

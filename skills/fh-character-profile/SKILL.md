@@ -14,7 +14,7 @@ Under the title, in this order:
 3. **Belongs to race:** derived from the class.
 4. **Played by:** the player.
 
-Normal list: **Belongs to faction** (the party's faction), **Fights in** (scenarios), Exhaustions, **Depicted in** (images). Hidden: Gallery image.
+Normal list: **Belongs to faction** (the party's faction), **Fights in** (scenarios), Exhaustions, **Equipment** (items; reverse: Carried by), **Depicted in** (images). Hidden: Gallery image.
 
 - **Title:** as the group names it (see project instructions), e.g. "<Player>'s <Class>" or the character's own name.
 - **Icon:** the icon file of its class (`fh-img-portrait-class-icon`). **Gallery image:** the character and its player together (`fh-img-gallery-character`).
@@ -22,7 +22,7 @@ Normal list: **Belongs to faction** (the party's faction), **Fights in** (scenar
 ## Character sections
 1. **Personal quest:** the quest in your own words, only as far as the player wants it public.
 2. **Level history:** "Level n: Play Session x / Scenario y", with links.
-3. **Equipment:** items, as reported.
+3. **Equipment:** the character's items as mentions, with the week they were bought, crafted or found if known; must match the Equipment property (`fh-item-profile`).
 4. **Milestones:** perks, achievements, memorable moments.
 5. **Retirement:** when and why, and what it unlocked. Empty until retirement.
 
@@ -40,3 +40,4 @@ Normal list: **Belongs to faction** (the party's faction), **Fights in** (scenar
 
 ## Also update
 - The class (Contains characters, Played by), the party faction, the race's known members.
+- Items: Carried by on each item in Equipment (`fh-item-profile`).

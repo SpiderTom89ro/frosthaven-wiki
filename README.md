@@ -1,6 +1,6 @@
 # frosthaven-wiki
 
-A Claude plugin for keeping a wiki-style chronicle of a **Frosthaven** board game campaign in a wiki tool. **Anytype** is supported; more wiki tools (e.g. Obsidian with Bases, Notion) can be added as backends. Claude records scenarios, events, weeks, buildings, NPCs, factions, locations, races, classes and characters as linked pages, writes the story as prose, and keeps everything spoiler-safe.
+A Claude plugin for keeping a wiki-style chronicle of a **Frosthaven** board game campaign in a wiki tool. **Anytype** is supported; more wiki tools (e.g. Obsidian with Bases, Notion) can be added as backends. Claude records scenarios, events, weeks, buildings, items, NPCs, factions, locations, races, classes and characters as linked pages, writes the story as prose, and keeps everything spoiler-safe.
 
 > **Unofficial fan project.** Frosthaven is a trademark of Cephalofair Games. This plugin is not affiliated with or endorsed by Cephalofair Games. It contains no game material: no rules text, card text, book pages or game art. It only tells Claude how to summarise what your group has played, in its own words.
 
@@ -51,6 +51,7 @@ Both extra folders are registered in `.claude-plugin/plugin.json` (`"skills": ["
 | `fh-race-profile` | Race pages. |
 | `fh-class-profile` | Class pages. |
 | `fh-character-profile` | Character and player pages. |
+| `fh-item-profile` | Item pages: the items the group knows, since when, where from and who carries them. |
 | `fh-source-import` | Get book pages, cards and character mats and record them as Source objects. |
 | `fh-admin-page` | Build or refresh the administration page: templates overview, data model (diagrams, relation matrices) and the Image generation page. |
 | `fh-prompt-attributes` | Prompt Attributes: the fixed English look of races, factions, NPCs, characters, locations and buildings, copied word for word into every image prompt so they look the same in all images. |
@@ -75,6 +76,7 @@ Image creation lives in its own folder. The look of every image is defined in on
 | `fh-img-cover` | Covers of overview pages, queries and collections, 2400×480 (5:1). Set by the user in the app. |
 | `fh-img-gallery-scenario` | Scenario Gallery image: the scenario sticker centred on a flat #EAEAEA background, 1600×900. |
 | `fh-img-gallery-building` | Building Gallery image: the building art from the card centred on a flat #EAEAEA background, 1600×900. |
+| `fh-img-gallery-item` | Item Gallery image: the item art cut out of the card against a blank parchment template, centred on a flat #EAEAEA background, 1600×900. Includes `scripts/`. |
 | `fh-img-gallery-location` | Location Gallery image, generated, no people in focus, 1600×900. |
 | `fh-img-gallery-faction` | Faction Gallery image, generated, several members, 1600×900. |
 | `fh-img-gallery-race` | Race Gallery image, generated, two people, 1600×900. |

@@ -6,10 +6,14 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 ### Added
 - New type **Outpost Phase** (🏘️) with the profile skill `fh-outpost-phase-profile`: the five steps of a week's outpost phase move from the week page into their own object, listed in a query widget below Scenarios. New relation pairs Happens in ↔ Includes outpost phase and Contains play sessions ↔ Contains outpost phases; schema, data model and Anytype keys updated.
 - Cover motif "Outpost phases" in `cover-prompts.md`.
+- New type **Item** (🗡️) with the profile skill `fh-item-profile`: every item the group knows, with Item No., Equipment slot, Known since ↔ New items (week), Carried by ↔ Equipment (character), Unlocked by (building, scenario, event) and the item card as Source; sections Description · Origin · Carried by · Sources. Listed in a query widget (gallery and table) below Characters. Schema, data model and Anytype keys updated; Book option "Item Card".
+- Image skill `fh-img-gallery-item` with `scripts/make_template.py` and `scripts/cut_item.py`: cuts the item art out of the card by comparing it with a blank parchment template, centred on #EAEAEA like building images. Cover motif "Items" in `cover-prompts.md`; Item row in `image-catalog.md`.
+- `anytype-api.md`: `type` goes in the envelope of `create-object`; `insert_blocks` needs block ids from the outline; new select options on objects via `create_missing_options`.
 - `anytype-api.md`: `create-widget` can place a widget with `after` / `before`; overviews without their own text are query widgets.
 - Repository skill `.claude/skills/fh-plugin-release/` for maintainers: checks version and CHANGELOG, then commits, tags and pushes a release. Not shipped with the plugin.
 ### Changed
 - `fh-week-profile`, `fh-session-log`, `fh-event-profile`, `fh-wiki-basics`: route outpost phase content to `fh-outpost-phase-profile`; the week template keeps only a mention of its outpost phase.
+- `fh-building-profile`, `fh-session-log`, `fh-character-profile`, `fh-source-import`, `fh-img-basics`, `fh-wiki-basics`: add items when a building makes them available, or when they are bought, crafted, brewed or found; the character's Equipment section mirrors the Equipment property; item cards as Sources.
 
 ## [0.4.0] – 2026-12-17
 First public release.

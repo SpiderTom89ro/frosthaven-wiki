@@ -32,4 +32,5 @@ Load `fh-wiki-basics` first.
 ## Also update
 - The week's construction step.
 - Unlocked classes (`fh-class-profile`, status "Unlocked") and mentioned NPCs ("Mentioned in").
+- **Items:** when a building that makes items (e.g. Craftsman, Alchemist) is built or upgraded, add the items it makes available as Item objects (`fh-item-profile`): Unlocked by → the building, Known since → the week.
 - **Prompt Attributes:** after construction or an upgrade, update the building's Prompt Attributes from the card of the new level (`fh-img-gallery-building`, section 4; `fh-prompt-attributes`).

@@ -14,7 +14,7 @@ Reference files in this skill:
 
 ## 1. Can this environment make images?
 - Look for an image generation tool (for example `generate_image` and `edit_image` of an image MCP server). Load deferred tools with ToolSearch before deciding.
-- **Generation tool missing:** say so. The kinds that only download and crop (scenario stickers, building cards, class mats, class icons) still work; generated kinds wait.
+- **Generation tool missing:** say so. The kinds that only download and crop (scenario stickers, building cards, item cards, class mats, class icons) still work; generated kinds wait.
 - **Editing tool** (an image as input): needed to extend backgrounds (outpainting) and for character pictures. Without it, use the fallbacks in section 5.
 - Generators rarely return the target size. Always post-process (section 5).
 
@@ -57,7 +57,7 @@ Each race, faction, NPC, character, location and building has one fixed English 
 ## 5. Post-processing to the exact size
 Work on the user's computer (shell with Python/PIL or ImageMagick).
 - **Larger or wider than needed:** crop to the target ratio around the subject, then scale with a high-quality filter (PIL `LANCZOS`). Never stretch or squash.
-- **Too narrow or too small** (cards, mats): extend the canvas. Scenario stickers and building cards are the exception: they go on a flat #EAEAEA canvas, see `fh-img-gallery-scenario` and `fh-img-gallery-building`.
+- **Too narrow or too small** (cards, mats): extend the canvas. Scenario stickers, building cards and item cards are the exception: they go on a flat #EAEAEA canvas, see `fh-img-gallery-scenario`, `fh-img-gallery-building` and `fh-img-gallery-item`.
   1. Preferred: editing tool, e.g. "Extend the background to the left and right to a 16:9 frame in the same painted style. Do not add figures, text or frames."
   2. Fallback: the image itself, enlarged to fill the frame, strongly blurred and darkened as background, the original centred on top with a soft vignette.
 - Generators sometimes return JPEG data with a .png extension. Open every result, check its real format, and save the final image as a real PNG.
@@ -122,5 +122,5 @@ def even_seam(src, dst, near=0.06, ramp=0.25):
 | Upload and place a finished image | `fh-img-place` |
 | Space icon | `fh-img-space-icon` |
 | Cover of a page, query or collection | `fh-img-cover` |
-| Gallery image of a scenario / building / location / faction / race / class / character / NPC | `fh-img-gallery-scenario` · `-building` · `-location` · `-faction` · `-race` · `-class` · `-character` · `-npc` |
+| Gallery image of a scenario / building / item / location / faction / race / class / character / NPC | `fh-img-gallery-scenario` · `-building` · `-item` · `-location` · `-faction` · `-race` · `-class` · `-character` · `-npc` |
 | Portrait (icon) of a class and its characters | `fh-img-portrait-class-icon` |

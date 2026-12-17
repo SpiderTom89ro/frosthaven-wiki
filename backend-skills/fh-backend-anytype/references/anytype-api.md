@@ -19,7 +19,7 @@
 
 ## Types and properties
 - `update-type`: prefer the ops envelope (`add_property`, `remove_property`, `move_property`); it changes one property at a time. `property_definitions` replaces the whole list.
-- Select options can be added with `add_property` + `options` and `create_missing_options=true`.
+- Select options can be added with `add_property` + `options` and `create_missing_options=true`. A new option for an existing select property on an object (e.g. a new Book value) also comes from `create_missing_options=true` when setting the value.
 - Relation lists on objects: use `set_properties` with `add` / `remove` so existing links are kept.
 - Which properties appear under the title (header) is set on the **type**, not the template, and affects all objects immediately.
 - Move a property between areas with `add_property` and `section`: `featured` (under the title), `null` (normal list), `hidden`. Change the order inside an area with `move_property`.
@@ -29,6 +29,10 @@
 - The API does not show which target types an objects property allows. Take them from the property pairs and `fh-wiki-basics/references/schema.md`.
 - `delete-property` leaves the values on the objects under the old key (the response reports how many objects hold one), but search can no longer filter or return that key. Before deleting, check which objects hold values and copy them; afterwards the leftovers cannot be found.
 - To merge or rename-with-new-key: create the new property, add it to the types, copy the values (both directions), switch views, remove the old one from the types, then delete it.
+
+## Creating objects
+- `create-object` with the document form: `type` belongs in the envelope (top level), not in `properties`; otherwise the call is refused.
+- To insert blocks into an existing page (`insert_blocks`), you need the ids of neighbouring blocks: read the page with `outline=true` first.
 
 ## Content blocks
 - Object references: `<mention object_id="…">Name</mention>` shows the object's icon; `[text](anytype://object?objectId=…)` is a plain link without icon. Both also work in table cells and headings. A mention stores the text sent with it; send the object's current name. Which form to use where: `fh-wiki-basics`, section 5.
