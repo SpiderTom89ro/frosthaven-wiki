@@ -16,7 +16,7 @@ Reference files in this skill:
 - `references/schema.md`: every property per type (format, area, targets, reverse, options) and every template's sections. The blueprint for new spaces.
 
 ## 1. Setup and context
-- **Pick the backend:** Use the backend named in the project instructions (e.g. "Backend: Anytype"). If none is named and exactly one supported wiki tool is connected, use it and say so; otherwise ask. Then load its skill from `backend-skills/` (`fh-backend-<tool>`) together with its references, before your first read or write. Supported: Anytype (`fh-backend-anytype`).
+- **Pick the backend:** Use the backend named in the project instructions (e.g. "Backend: Anytype"). If none is named and exactly one supported wiki tool is connected, use it and say so; otherwise ask. Then load its skill from `backend-skills/` (`fh-backend-<tool>`) before your first read or write; read its references only when that skill says a step needs them. Supported: Anytype (`fh-backend-anytype`).
 - **Find the space:** Use the space named in the project instructions. If none is named, list the spaces and ask which one holds the campaign.
 - **Names in the space win:** Use the type, property, template and section names that exist in the space. They may be in another language. The names in this plugin describe concepts.
 - **Missing structure:** If types, templates or queries are missing, use `fh-space-setup`.
