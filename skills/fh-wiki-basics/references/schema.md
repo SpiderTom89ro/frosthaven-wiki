@@ -1,0 +1,306 @@
+# Schema
+
+Target structure for a new campaign wiki (called the *space*), built by `fh-space-setup`. In a space with an established structure, the space is authoritative (see `fh-wiki-basics`); this file is then only for orientation.
+
+- **Names are concepts.** Display names are created in the wiki language (e.g. "Supported by" → "Belegt durch", "Gallery image" → "Gallery image").
+- **Tool-specific details** (API keys, page layouts, how areas and views are built) are in the backend skill, e.g. `fh-backend-anytype/references/schema-mapping.md`.
+- **Format:** `objects` = relation to other pages · `select` · `number` · `text` · `date` · `files`.
+- **Area:** `header` = shown prominently under the title · `list` = normal property list · `hidden` = hidden. A wiki tool without these areas keeps the order (header first) and leaves hidden properties at the end.
+- **Reverse:** the property on the target that holds the other direction. Always maintain both directions. "one-sided" = intentionally without reverse.
+- **Template:** sections of the default template in order. Block types: `H2` heading · `H3` subheading · `text` paragraph · `list` bullet list · `checkbox` checkbox list · `callout` · `query` embedded query. Placeholders in italics.
+
+## Shared properties
+One property, same meaning on every type that uses it.
+
+| Property | Format | Used on | Targets | Reverse |
+|---|---|---|---|---|
+| Supported by | objects | Scenario, Event, Building, NPC, Faction, Location, Race, Class | Source | Supports |
+| Depicted in | objects | Scenario, Event, Building, NPC, Faction, Location, Race, Character, Player | Image | Depicts |
+| Happens in | objects | Scenario, Event, Building, Annals entry | Week | Includes scenarios / Includes events / Includes buildings / Includes annals entries |
+| Mentioned in | objects | NPC, Faction, Location, Race | Scenario, Event, Building | Mentions |
+| Mentions | objects | Scenario, Event, Building | NPC, Faction, Location, Race | Mentioned in |
+| Unlocked by | objects | Scenario, Event, Building, Class | Scenario, Event, Building, Class | Unlocks |
+| Unlocks | objects | Scenario, Event, Building, Class | Scenario, Event, Building, Class | Unlocked by |
+| Belongs to race | objects | NPC, Class, Character | Race | Contains NPCs / Contains classes / Contains characters |
+| Belongs to faction | objects | NPC, Character | Faction | Contains NPCs / Contains characters |
+| Contains NPCs | objects | Faction, Race | NPC | Belongs to faction / Belongs to race |
+| Contains characters | objects | Faction, Race, Class | Character | Belongs to faction / Belongs to race / Belongs to class |
+| Played by | objects | Character, Class | Player | Plays (character) · one-sided (class) |
+| Contains play sessions | objects | Scenario, Week | Play Session | Contains scenarios / Contains week |
+| Annals No. | number | Annals entry | – | – |
+| In the annals | objects | Scenario, Event, Building, NPC, Faction, Location, Character | Annals entry | Concerns |
+| Gallery image | files | Scenario, Building, NPC, Faction, Location, Race, Class, Character | – | – |
+| Has prompt attributes | objects | Building, NPC, Faction, Location, Race, Character | Prompt Attributes | Prompt attributes for |
+| File | files | Source, Image | – | – |
+
+## Scenario
+Icon ⚔️ · template "Profile Scenario" · type view sorted by Scenario No.
+
+| Property | Format | Area | Targets / options | Reverse |
+|---|---|---|---|---|
+| Status | select | header | unlocked · running · won · lost · locked | – |
+| Takes place in | objects | header | Location | Setting of |
+| Happens in | objects | header | Week | Includes scenarios |
+| Scenario No. | number | list | – | – |
+| Mentions | objects | list | NPC, Faction, Location, Race (includes every location in Takes place in) | Mentioned in |
+| Fought by | objects | list | Character | Fights in |
+| Unlocked by | objects | list | Scenario, Event, Building, Class | Unlocks |
+| Unlocks | objects | list | Scenario, Event, Building, Class | Unlocked by |
+| Locked by | objects | list | Scenario | Locks |
+| Locks | objects | list | Scenario | Locked by |
+| Contains play sessions | objects | list | Play Session | Contains scenarios |
+| In the annals | objects | list | Annals entry | Concerns |
+| Supported by | objects | list | Source | Supports |
+| Depicted in | objects | list | Image | Depicts |
+| Gallery image | files | hidden | – | – |
+
+Template: H2 Starting situation · text — H2 Beginning · text — H2 Course · text — H2 Ending · text — H2 Highlights at the table · text — H2 Consequences · list — H2 Sections read · list
+
+## Event
+Icon ⚡ · template "Profile Event" · type view sorted by Event No.
+
+| Property | Format | Area | Targets / options | Reverse |
+|---|---|---|---|---|
+| Event No. | text | header | e.g. SO-05 | – |
+| Event kind | select | header | Summer Outpost · Summer Road · Winter Outpost · Winter Road · Boat | – |
+| Chosen option | select | header | A · B | – |
+| Unlocked by | objects | list | Scenario, Event, Building, Class | Unlocks |
+| Unlocks | objects | list | Scenario, Event, Building, Class | Unlocked by |
+| Happens in | objects | list | Week | Includes events |
+| Mentions | objects | list | NPC, Faction, Location, Race | Mentioned in |
+| Revealed on | objects | list | Play Session | Reveals |
+| In the annals | objects | list | Annals entry | Concerns |
+| Supported by | objects | list | Source | Supports |
+| Depicted in | objects | list | Image | Depicts |
+
+Template: H2 Situation · text — H2 Our decision · text — H2 Outcome · text
+
+## Building
+Icon 🛖 · template "Profile Building" · type view sorted by Building No.
+
+| Property | Format | Area | Targets / options | Reverse |
+|---|---|---|---|---|
+| Building status | select | header | unlocked · built · damaged · wrecked | – |
+| Level | number | header | – | – |
+| Building No. | number | list | – | – |
+| Unlocked by | objects | list | Scenario, Event, Building, Class | Unlocks |
+| Unlocks | objects | list | Scenario, Event, Building, Class | Unlocked by |
+| Mentions | objects | list | NPC, Faction, Location, Race | Mentioned in |
+| Happens in | objects | list | Week (the week it was built; starting buildings → Week 0) | Includes buildings |
+| In the annals | objects | list | Annals entry | Concerns |
+| Supported by | objects | list | Source | Supports |
+| Depicted in | objects | list | Image | Depicts |
+| Gallery image | files | hidden | – | – |
+| Has prompt attributes | objects | hidden | Prompt Attributes | Prompt attributes for |
+
+Template: H2 What it does · text — H2 Upgrade history · list — H2 Damage & repairs · list — H2 People & stories · text — H2 Sources · list
+
+## Week
+Icon 📅 · template "Profile Week" · type view sorted by Week No.
+
+| Property | Format | Area | Targets / options | Reverse |
+|---|---|---|---|---|
+| Week No. | number | header | – | – |
+| Season | select | header | prologue · summer · winter | – |
+| Week status | select | header | current · done | – |
+| Year | number | list | – | – |
+| Includes scenarios | objects | list | Scenario | Happens in |
+| Includes events | objects | list | Event | Happens in |
+| Includes annals entries | objects | list | Annals entry | Happens in |
+| Includes sections | objects | list | Source (sections read that week) | one-sided |
+| Includes buildings | objects | list | Building | Happens in |
+| Contains play sessions | objects | list | Play Session | Contains week |
+
+Template: H2 Outpost phase — H3 1. Passage of time · text — H3 2. Outpost event · text — H3 3. Building operations · text — H3 4. Downtime · text — H3 5. Construction · text — H2 Resources & values · list — H2 Scenarios this week · list
+
+## NPC
+Icon 🧑 · template "Profile NPC"
+
+| Property | Format | Area | Targets / options | Reverse |
+|---|---|---|---|---|
+| Life status | select | header | alive · dead · unknown | – |
+| Belongs to faction | objects | header | Faction | Contains NPCs |
+| Belongs to race | objects | header | Race | Contains NPCs |
+| Role | text | list | – | – |
+| Stays in | objects | list | Location | Hosts NPCs |
+| Mentioned in | objects | list | Scenario, Event, Building | Mentions |
+| In the annals | objects | list | Annals entry | Concerns |
+| Supported by | objects | list | Source | Supports |
+| Depicted in | objects | list | Image | Depicts |
+| Gallery image | files | hidden | – | – |
+| Has prompt attributes | objects | hidden | Prompt Attributes | Prompt attributes for |
+
+Template: callout At a glance — H2 Appearance · text — H2 What we know · list — H2 Relationship to the group · text — H2 Encounters · list — H2 Open questions · checkbox
+
+## Faction
+Icon 🛡️ · template "Profile Faction"
+
+| Property | Format | Area | Targets / options | Reverse |
+|---|---|---|---|---|
+| Attitude | select | header | allied · neutral · hostile · unclear · ourselves | – |
+| Contains NPCs | objects | list | NPC | Belongs to faction |
+| Contains characters | objects | list | Character | Belongs to faction |
+| Based in | objects | list | Location | Hosts factions |
+| Mentioned in | objects | list | Scenario, Event, Building | Mentions |
+| In the annals | objects | list | Annals entry | Concerns |
+| Supported by | objects | list | Source | Supports |
+| Depicted in | objects | list | Image | Depicts |
+| Gallery image | files | hidden | – | – |
+| Has prompt attributes | objects | hidden | Prompt Attributes | Prompt attributes for |
+
+Template: H2 Self-image · text — H2 Leaders & known members · list — H2 Relationship to Frosthaven · text — H2 Attitude over time · list — H2 Open questions · checkbox
+
+## Location
+Icon 📍 · template "Profile Location"
+
+| Property | Format | Area | Targets / options | Reverse |
+|---|---|---|---|---|
+| Located in | objects | header | Location | Contains locations |
+| Map coordinate | text | header | – | – |
+| Contains locations | objects | list | Location | Located in |
+| Hosts NPCs | objects | list | NPC | Stays in |
+| Hosts factions | objects | list | Faction | Based in |
+| Home of | objects | list | Race | Comes from |
+| Setting of | objects | list | Scenario | Takes place in |
+| Mentioned in | objects | list | Scenario, Event, Building (includes every scenario in Setting of) | Mentions |
+| In the annals | objects | list | Annals entry | Concerns |
+| Supported by | objects | list | Source | Supports |
+| Depicted in | objects | list | Image | Depicts |
+| Gallery image | files | hidden | – | – |
+| Has prompt attributes | objects | hidden | Prompt Attributes | Prompt attributes for |
+
+Template: H2 Description · text — H2 What happened here · list — H2 Who is here · list — H2 Dangers & features · text — H2 Located in · list — H2 Contains locations · list
+
+## Race
+Icon 🧌 · template "Profile Race"
+
+| Property | Format | Area | Targets / options | Reverse |
+|---|---|---|---|---|
+| Contains classes | objects | list | Class | Belongs to race |
+| Contains NPCs | objects | list | NPC | Belongs to race |
+| Contains characters | objects | list | Character | Belongs to race |
+| Comes from | objects | list | Location | Home of |
+| Mentioned in | objects | list | Scenario, Event, Building | Mentions |
+| Supported by | objects | list | Source | Supports |
+| Depicted in | objects | list | Image | Depicts |
+| Gallery image | files | hidden | – | – |
+| Has prompt attributes | objects | hidden | Prompt Attributes | Prompt attributes for |
+
+Template: H2 Background · text — empty text — query "Known members" (list view "NPCs + Characters", filter Belongs to race = this race) — text note on setting the filter, if the wiki tool cannot filter on "this page" (see the backend skill) — H2 Sources · list
+
+## Class
+Icon 🧙 (replaced by the class symbol image) · template "Profile Class"
+
+| Property | Format | Area | Targets / options | Reverse |
+|---|---|---|---|---|
+| Class status | select | header | Starting class · Unlocked · Locked | – |
+| Belongs to race | objects | header | Race | Contains classes |
+| Contains characters | objects | header | Character | Belongs to class |
+| Played by | objects | header | Player | one-sided |
+| Unlocked by | objects | list | Scenario, Event, Building, Class | Unlocks |
+| Unlocks | objects | list | Scenario, Event, Building, Class | Unlocked by |
+| Class symbol | files | list | – | – |
+| Supported by | objects | list | Source | Supports |
+| Gallery image | files | hidden | – | – |
+
+Template: H2 Traits · text — H2 Sources · list
+
+## Character
+Icon 🧝 (or portrait image) · template "Profile Character"
+
+| Property | Format | Area | Targets / options | Reverse |
+|---|---|---|---|---|
+| Character status | select | header | active · retired | – |
+| Belongs to class | objects | header | Class | Contains characters |
+| Belongs to race | objects | header | Race | Contains characters |
+| Played by | objects | header | Player | Plays |
+| Belongs to faction | objects | list | Faction | Contains characters |
+| Fights in | objects | list | Scenario | Fought by |
+| Exhaustions | text | list | – | – |
+| In the annals | objects | list | Annals entry | Concerns |
+| Depicted in | objects | list | Image | Depicts |
+| Gallery image | files | hidden | – | – |
+| Has prompt attributes | objects | hidden | Prompt Attributes | Prompt attributes for |
+
+Template: H2 Personal quest · text — H2 Level history · list — H2 Equipment · list — H2 Milestones · list — H2 Retirement · text
+
+## Player
+Icon 👤 · template "Profile Player" · no properties under the title
+
+| Property | Format | Area | Targets / options | Reverse |
+|---|---|---|---|---|
+| Plays | objects | list | Character | Played by |
+| Participates in | objects | list | Play Session | Participants |
+| Depicted in | objects | list | Image | Depicts |
+
+Template: callout photo placeholder — H2 Played characters · table (Character · Class · From week · To week · Status) — query "Absent from play sessions" (no heading; table view "List" with Name, Date, Contains week, sorted by Date; filter Participants does not contain this player) — text note on setting the filter, if the wiki tool cannot filter on "this page"
+
+The query "Absent from play sessions" is its own query over Play Session (its name is the embedded table's title), not the shared play sessions query.
+
+## Play Session
+Icon 🎲 · template "Profile Play Session" · type views: calendar by Date, table sorted by Session No.
+
+| Property | Format | Area | Targets / options | Reverse |
+|---|---|---|---|---|
+| Date | date | header | – | – |
+| Participants | objects | header | Player | Participates in |
+| Session No. | number | list | – | – |
+| Contains scenarios | objects | list | Scenario | Contains play sessions |
+| Reveals | objects | list | Event | Revealed on |
+| Contains week | objects | list | Week | Contains play sessions |
+
+Template: H2 Last time · text — H2 Course · list — H2 Next time · text
+
+## Source
+Icon 📚 · template "Profile Source"
+
+| Property | Format | Area | Targets / options | Reverse |
+|---|---|---|---|---|
+| Book | select | header | Scenario Book · Section Book · Rule Book · Event Card · Building Card · Character Mat | – |
+| Page | text | header | – | – |
+| File | files | list | – | – |
+| Supports | objects | list | Scenario, Event, Building, NPC, Faction, Location, Race, Class | Supported by |
+| Spoiler note | text | list | – | – |
+
+Template: callout ⚠️ Spoiler note — H2 Summary · text — H2 Supports · list — H2 Original page · text — H2 Files · text (file embedded here)
+
+## Annals entry
+Icon 📜 · template "Profile Annals entry" · type view sorted by Annals No.
+
+One moment in the story. The Annals query lists all entries as a timeline. Name and description are purely narrative, without game terms.
+
+| Property | Format | Area | Targets / options | Reverse |
+|---|---|---|---|---|
+| Annals No. | number | header | steps of 10 | – |
+| Happens in | objects | header | Week | Includes annals entries |
+| Annals description | text | list | one or two sentences | – |
+| Concerns | objects | list | Scenario, Event, Building, NPC, Faction, Location, Character | In the annals |
+
+Template: text (italic note: name and Annals description tell what happened, without game terms; the description lives in the property, not in the page)
+
+## Prompt Attributes
+Icon 🖌️ · template "Profile Prompt Attributes" · object name "Prompt Attributes – <object name>"
+
+The fixed look of one object on generated images: a short English paragraph that every image prompt showing this object copies word for word. One object per described object; created when the object first appears on a generated image (see `fh-prompt-attributes`).
+
+| Property | Format | Area | Targets / options | Reverse |
+|---|---|---|---|---|
+| Prompt attributes for | objects | header | exactly one Race, Faction, NPC, Character, Location or Building | Has prompt attributes |
+| Prompt attributes for type | select | header | Race · Faction · NPC · Character · Location · Building (the type of the target; needed because views cannot filter by target type) | – |
+| attributes_for_prompt | text | list | English, about 60 words at most | – |
+| Reference image | objects | list | Image | Reference image for |
+
+Template: H2 Description for prompt · property block `attributes_for_prompt` (editable in place) · text (italic note on the content per type) — H2 Origin · text — H2 History · list — H2 Deviating images (to do) · list — H2 Deviating images (kept) · list
+
+Query "Prompt Attributes" over this type: one table view per value of "Prompt attributes for type" (Name, Prompt attributes for, attributes_for_prompt, Reference image; wrapped text), embedded on the page "Image generation" under the administration page.
+
+## Image
+Icon 🖼️ · template "Profile Image"
+
+| Property | Format | Area | Targets / options | Reverse |
+|---|---|---|---|---|
+| Depicts | objects | header | Scenario, Event, Building, NPC, Faction, Location, Race, Character, Player | Depicted in |
+| File | files | list | – | – |
+| Reference image for | objects | list | Prompt Attributes | Reference image |
+
+Template: callout image placeholder — H2 What it shows · text — H2 Origin · list

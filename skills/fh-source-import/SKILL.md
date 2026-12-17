@@ -1,0 +1,35 @@
+---
+name: fh-source-import
+description: Get Frosthaven source material (Scenario Book, Section Book, event cards, character mats, building cards) from the worldhaven repository or local files and record it as Source objects in the campaign wiki, linked to the objects it supports. Use whenever a section is read or a page or card backs wiki content.
+---
+
+# Import a source
+
+Load `fh-wiki-basics` first.
+
+## 1. Get the material
+- Origin: the public GitHub repo **`any2cards/worldhaven`** (scenario book, section book, event cards, character mats `images/character-mats/frosthaven/fh-<class>.png` and `fh-<class>-back.png`, building cards, class icons, world map).
+- Use the user's local project folder if they have one connected (e.g. a `Sources/` folder with one subfolder per game component: `Scenario Book/`, `Section Book/`, `Character Mats/`, `Events/`). Check first whether the file is already there, including subfolders. Follow the folder names in the project instructions if they define their own.
+- If direct downloads fail, a sparse clone in the cloud workspace works: `git clone --depth 1 --filter=blob:none --sparse <repo>`, then `git sparse-checkout set <folder>`. Copy the needed files to the user's folder (e.g. with `device_commit_files`), or follow the route in the project instructions.
+- Extract PDF text with `pdftotext`; look at page images when layout matters.
+
+## 2. Spoiler check
+- Section Book pages hold several sections. Use **only the sections the group read**. Summarise nothing else from the page.
+- Event cards: only the chosen option's outcome.
+- Character mat backs carry race lore: fine for known races.
+- If the file shows unread material, set the Spoiler note and add the ⚠️ callout.
+
+## 3. Source object
+- **Name:** "<Component> – <Label> (<Page>)", e.g. "Section Book – 172.3", "Scenario Book – 2 (p. 12)", "Character Mat – Quatryl Blinkblade (Front)".
+- **Local file name:** "FH <Component> - <Label> (<Page>).png", ASCII only (no umlauts). Use the English labels Front/Back for the page, e.g. "FH Character Mat - Quatryl Blinkblade (Front).png".
+- **Properties:** Book (select: Scenario Book · Section Book · Rule Book · Event Card · Building Card · Character Mat; new options only with the user's approval), Page, File (uploaded as the backend skill describes), Supports, Spoiler note. Sections read are listed on the week under "Includes sections".
+- Create it without the default template (in Anytype: `template: none`) and send the blocks:
+  1. ⚠️ spoiler callout, only if needed
+  2. **## Summary:** what the source says, in your own words, only the read parts
+  3. **## Supports:** links to the objects it backs
+  4. **## Original page:** book/card, page, repo path
+  5. **## Files:** the embedded PDF or image
+
+## 4. Link it
+- On every supported object: add the Source under **Supported by** and link it in the object's "Sources" or "Sections read" section.
+- Check both directions (Supports ↔ Supported by).

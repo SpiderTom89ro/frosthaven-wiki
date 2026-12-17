@@ -1,0 +1,41 @@
+---
+name: fh-scenario-profile
+description: Create or update a Scenario page in a Frosthaven campaign wiki - naming, number, status, locations, week, the story of the scenario, sections read and what it unlocks or locks. Use whenever a scenario is unlocked, played, finished or locked.
+---
+
+# Scenario page
+
+Load `fh-wiki-basics` first.
+
+## Properties
+- **Title:** "<n> – <English name>", with the intro in brackets if relevant: "4 – Heart of Ice (Intro B)". No leading zeros.
+- **Scenario No.:** number (4B → 4).
+- **Status:** unlocked · running · won · lost · locked. Default after play: **won**, unless the user says otherwise.
+- **Takes place in:** the concrete location(s), never their parent locations (reverse: Setting of).
+- **Mentions:** every NPC, faction, location and race the group meets or hears of in it, not only the first time (reverse: Mentioned in). Every location in Takes place in is listed here as well.
+- **Happens in:** week.
+- **Fought by:** the characters who fought in it (reverse of "Fights in").
+- Causal relations, both directions: Unlocked by / Unlocks (scenarios, events, buildings, classes), Locked by / Locks.
+- **Supported by:** sources (Scenario Book pages, sections read).
+- **Depicted in:** Image objects that show it (reverse of "Depicts").
+- **Gallery image:** if an image exists (see `fh-img-gallery-scenario`).
+
+## Sections
+1. **Starting situation:** why the group goes there, in prose.
+2. **Beginning:** the first room and what awaits.
+3. **Course:** what happened behind the doors, in order.
+4. **Ending:** how it ended.
+5. **Highlights at the table:** memorable moments, exhaustions, close calls.
+6. **Consequences:** what changed in the world, with links. Facts go in the relations; the prose tells the story.
+7. **Sections read:** a list of links to the Source objects of every section read in this scenario.
+
+A scenario in progress fills only what has happened so far. Name the current point ("the group is in the first room").
+
+## Spoiler pitfalls
+- An **unlocked or locked** scenario gets only its name, number, status and what unlocked or locked it. No description from the Scenario Book.
+- Use only the **read** sections and the Scenario Book page parts the group has seen. Do not read ahead on the page.
+- Do not describe rooms behind unopened doors.
+
+## Also update
+- The scenario flowchart and the Scenarios page if they are not automatic queries.
+- The week ("Scenarios this week"), the location ("What happened here"), mentioned NPCs, factions, locations and races ("Mentioned in").

@@ -1,0 +1,25 @@
+{
+  "name": "frosthaven-wiki",
+  "version": "0.4.0",
+  "description": "Keep a spoiler-safe, linked wiki of your Frosthaven board game campaign in a wiki tool (Anytype supported; more backends planned): setup, play session logs, profiles for every object type, source import, and image creation (space icon, covers, gallery images, portraits) in a shared style.",
+  "author": {
+    "name": "SpiderTom89ro",
+    "url": "https://github.com/SpiderTom89ro"
+  },
+  "homepage": "https://github.com/SpiderTom89ro/frosthaven-wiki",
+  "repository": "https://github.com/SpiderTom89ro/frosthaven-wiki",
+  "license": "MIT",
+  "keywords": [
+    "frosthaven",
+    "anytype",
+    "campaign",
+    "wiki",
+    "board game",
+    "storytracker",
+    "images"
+  ],
+  "skills": [
+    "./image-skills/",
+    "./backend-skills/"
+  ]
+}

@@ -1,0 +1,98 @@
+# Data model
+
+Names here describe concepts. In an existing space, use the names that exist there. How each concept is built in a specific wiki tool (keys, layouts, link syntax, views) is in its backend skill, e.g. `fh-backend-anytype`.
+
+## Types
+| Type | Icon | Default template | Profile skill |
+|---|---|---|---|
+| Scenario | ⚔️ | Profile Scenario | fh-scenario-profile |
+| Event | ⚡ | Profile Event | fh-event-profile |
+| Building | 🛖 | Profile Building | fh-building-profile |
+| Week | 📅 | Profile Week | fh-week-profile |
+| NPC | 🧑 | Profile NPC | fh-npc-profile |
+| Faction | 🛡️ | Profile Faction | fh-faction-profile |
+| Location | 📍 | Profile Location | fh-location-profile |
+| Race | 🧌 | Profile Race | fh-race-profile |
+| Class | 🧙 | Profile Class | fh-class-profile |
+| Character | 🧝 | Profile Character | fh-character-profile |
+| Player | 👤 | Profile Player | fh-character-profile |
+| Play Session | 🎲 | Profile Play Session | fh-session-log |
+| Source | 📚 | Profile Source | fh-source-import |
+| Annals entry | 📜 | Profile Annals entry | fh-chronicle (section 7) |
+| Image | 🖼️ | Profile Image | fh-img-place |
+| Prompt Attributes | 🖌️ | Profile Prompt Attributes | fh-prompt-attributes |
+
+- **Week** means the campaign calendar week in the game world, never real time. A week starts when the week counter goes up by one at the beginning of the outpost phase (passage of time) and lasts until the next outpost phase begins. **Week status:** `current` = the running week (only one at a time) · `done` = finished, because the next week has started.
+- There is no type for book sections. Sections that were read are **Source** objects, e.g. "Section Book – 9.1".
+- Every query has the icon of its type. Every new page gets its type icon (the templates contain it).
+- **Image icons are the exception:** classes use their class symbol, characters use a portrait. Never overwrite them. NPCs and races always use the type emoji; their images go only into Gallery image and Image objects.
+
+## Naming and numbers
+- Play sessions: "Play Session 1", "Play Session 2" … (in the wiki language), no leading zeros, no date in the title. Number in **Session No.** (number), date in **Date**.
+- Scenarios: "0 – Howling in the Snow", "4 – Heart of Ice (Intro B)", no leading zeros. Number in **Scenario No.** (number; 4B is stored as 4).
+- Buildings: number in **Building No.** (number).
+- Events: number in **Event No.** (text, e.g. SO-05).
+- Annals entries: a short narrative title of what happened (e.g. "Frosthaven burns"), no number, no game terms. Number in **Annals No.** (number), in steps of 10 so later entries fit in between.
+- Do not use one shared "Number" property across types.
+- Prompt Attributes: "Prompt Attributes – <object name>" (in the wiki language, e.g. "Prompt Attribute – Satha").
+- Sources: "<Component> – <Label> (<Page>)", e.g. "Character Mat – Quatryl Blinkblade (Front)". Local file name "FH <Component> - <Label> (<Page>).png", ASCII only.
+
+## Relations
+Cause and effect use fixed verb pairs with both directions. Long, descriptive names are intended. No mixed-purpose fields; some causal fields may point to several target types.
+
+| Forward | Reverse |
+|---|---|
+| Unlocks (only between Scenario, Event, Building, Class) | Unlocked by |
+| Locks | Locked by |
+| Mentions (scenario, event, building → NPC, faction, location, race) | Mentioned in |
+| Plays (player → character) | Played by |
+| Contains scenarios (play session → scenario) | Contains play sessions |
+| Contains week (play session → week) | Contains play sessions |
+| Participants (play session → player) | Participates in |
+| Fights in (character → scenario) | Fought by |
+| Takes place in (scenario → location) | Setting of |
+| Stays in (NPC → location) | Hosts NPCs |
+| Based in (faction → location) | Hosts factions |
+| Comes from (race → location) | Home of |
+| Reveals (play session → event) | Revealed on |
+| Supports (source → object) | Supported by |
+| Located in | Contains locations |
+| Belongs to faction | Contains NPCs / Contains characters |
+| Belongs to race | Contains NPCs / Contains characters / Contains classes |
+| Belongs to class | Contains characters |
+| Depicts (image → scenario, event, building, NPC, faction, location, race, character, player) | Depicted in |
+| Concerns (annals entry → scenario, event, building, NPC, faction, location, character) | In the annals |
+| Prompt attributes for (prompt attributes → race, faction, NPC, character, location, building; exactly one) | Has prompt attributes |
+| Reference image (prompt attributes → image) | Reference image for |
+
+- **Mentions** lists every NPC, faction, location and race the group meets or hears of in a scenario, event or building, not only the first time. For scenarios, every location in Takes place in is also in Mentions.
+- **Takes place in** names only the concrete location(s) where the scenario is played, never their parent locations (the hierarchy lives in Located in).
+
+Other links without a fixed reverse: Played by (class → player, intentionally one-sided).
+
+Week links:
+- "Happens in" for scenarios, events and buildings (for buildings: the week it was built; starting buildings → Week 0). Reverse on the week: "Includes scenarios", "Includes events", "Includes buildings".
+- "Happens in" also for annals entries. Reverse on the week: "Includes annals entries".
+- "Contains week" for play sessions. Reverse on the week: "Contains play sessions".
+- "Includes sections" on the week: the Source objects of the sections read that week (one-sided; sources have no week property).
+
+## Templates and properties
+The full list of properties per type (format, area, targets, reverse, select options) and the sections of every template are in `schema.md`.
+
+## Images on pages
+- Pages with an image (classes, scenarios, locations, factions, buildings, home page) show it at the very top of the content and also in the hidden property **Gallery image** (files). Gallery views take their card image from it.
+- Play sessions get no image.
+- Player pages show the player's photo as the first block and in an Image object (Depicts ↔ Depicted in); there is no Gallery image property on players.
+- **Covers** of pages, queries and collections are never added as a content block. Whether Claude can set them or the user sets them in the app is in the backend skill.
+- Which image kind goes on which type, sizes and how to create them: `image-skills/fh-img-basics/references/image-catalog.md`.
+- **Prompt Attributes** hold the fixed look of races, factions, NPCs, characters, locations and buildings for generated images. They are working objects for image generation, not wiki content; the page "Image generation" under the administration page lists them (`fh-prompt-attributes`).
+
+## Key pages and views
+- **Home page** (❄️) for the campaign.
+- **Annals** (📜): query over Annals entry with one table view "Timeline", sorted by Annals No. One object can appear in several entries (met, changed sides, died …). Not to be confused with the narrative chronicle below. Change it only when the user explicitly asks.
+- **Narrative chronicle:** prose with one collapsible H2 per week and H3 chapters. Below each chapter a grey source line, e.g. "↳ Scenario 2 · Section Book 27.1, 6.1".
+- **Scenarios** and **Locations:** normal pages with collapsible sections at the top and an embedded query below. Plus a **scenario flowchart** (🧭).
+- **Administration** (⚙️): snapshot of the space structure with the subpages Templates (📋) and Data model (🗄️), built by `fh-admin-page`. Its widget is the last one in the sidebar.
+- **Relationship networks** (🕸️): collection with graph tabs All · Power structure (NPCs, factions, characters) · Locations (locations, NPCs, characters) · Peoples and classes.
+- Queries for NPCs, characters, locations, classes and factions: tab 1 "Gallery", tab 2 "Table", any kanban tabs after. Type pages always show a table.
+- Sorting: play sessions by Session No., scenarios and the flowchart by Scenario No., buildings by Building No. The play session calendar uses "Date".

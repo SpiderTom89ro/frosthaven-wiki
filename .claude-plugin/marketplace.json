@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "frosthaven-wiki",
+  "description": "Spoiler-safe campaign wiki for the Frosthaven board game, kept by Claude in your wiki tool.",
+  "owner": {
+    "name": "SpiderTom89ro",
+    "url": "https://github.com/SpiderTom89ro"
+  },
+  "plugins": [
+    {
+      "name": "frosthaven-wiki",
+      "source": "./",
+      "description": "Keep a spoiler-safe, linked wiki of your Frosthaven campaign: setup, play session logs, profiles, source import and images. Backend: Anytype (more planned).",
+      "category": "productivity",
+      "license": "MIT",
+      "keywords": ["frosthaven", "anytype", "campaign", "wiki", "board game"]
+    }
+  ]
+}

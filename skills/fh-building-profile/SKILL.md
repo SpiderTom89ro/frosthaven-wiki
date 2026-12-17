@@ -1,0 +1,35 @@
+---
+name: fh-building-profile
+description: Create or update a Building page (outpost building) in a Frosthaven campaign wiki - building number, status, level, effect, upgrade history by week, damage and the people and stories tied to it. Use when a building is built, upgraded, damaged, repaired or wrecked.
+---
+
+# Building page
+
+Load `fh-wiki-basics` first.
+
+## Properties
+- **Title:** English building name, e.g. "Hunting Lodge".
+- **Building No.:** number from the building card.
+- **Building status** (unlocked · built · damaged · wrecked) and **Level**.
+- **Happens in:** the week it was built (starting buildings → Week 0).
+- Causal relations, both directions: Unlocked by / Unlocks (scenarios, events, buildings, classes).
+- **Mentions:** every NPC, faction, location and race the group meets or hears of in it, not only the first time (reverse: Mentioned in).
+- **Supported by:** the building card and any sections read when building it.
+- **Depicted in:** Image objects that show it (reverse of "Depicts").
+- **Gallery image:** the building card artwork if available.
+
+## Sections
+1. **What it does:** what the building means for the outpost and its people, told in narrative style. No game-mechanics terms (no Downtime, Building Operations, levels, prosperity, item numbers, resource costs). Base it on the card of the level built, but tell it as a story.
+2. **Upgrade history:** a list "Week <n>: built / upgraded to level x", each week linked.
+3. **Damage & repairs:** attacks, damage, repairs, with weeks.
+4. **People & stories:** NPCs tied to the building and story moments, with links.
+5. **Sources:** the building card plus sections read when building, each as a mention; must match Supported by.
+
+## Spoiler pitfalls
+- Describe only levels the group has built. No effects of higher levels.
+- Sections read when building (e.g. a new NPC appearing) go in as Sources; do not read neighbouring sections.
+
+## Also update
+- The week's construction step.
+- Unlocked classes (`fh-class-profile`, status "Unlocked") and mentioned NPCs ("Mentioned in").
+- **Prompt Attributes:** after construction or an upgrade, update the building's Prompt Attributes from the card of the new level (`fh-img-gallery-building`, section 4; `fh-prompt-attributes`).
