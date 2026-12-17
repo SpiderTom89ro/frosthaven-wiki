@@ -9,6 +9,7 @@ Load `fh-wiki-basics` first. The other `fh-*` skills say **what** to do; this sk
 
 Reference files in this skill:
 - `references/anytype-api.md`: known API behaviour and workarounds. Read it before your first write in a conversation.
+- `references/anytype-ops.md`: tested examples for the common edit calls (insert blocks and tables, create objects with content, add select options, views with filters). Read it before such a call instead of fetching the op schema.
 - `references/schema-mapping.md`: how the concepts of `schema.md` and `data-model.md` are built in Anytype (keys, layouts, areas, links). The blueprint for keys in a new space.
 
 ## 1. Connection and space

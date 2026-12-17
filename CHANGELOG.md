@@ -12,6 +12,7 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 - `anytype-api.md`: `create-widget` can place a widget with `after` / `before`; overviews without their own text are query widgets.
 - Repository skill `.claude/skills/fh-plugin-release/` for maintainers: checks version and CHANGELOG, then commits, tags and pushes a release. Not shipped with the plugin.
 - Week pages start with a **Calendar entries** section (Section · Origin; pre-printed entries have the origin "Campaign start"). New Week status `upcoming` for future weeks that exist only for their calendar entries; the "Calendar" query gets the tabs "Played weeks" and "Upcoming weeks".
+- New reference `fh-backend-anytype/references/anytype-ops.md`: tested call examples, so the long op schemas need not be fetched.
 ### Changed
 - `fh-wiki-basics`: load the backend skill without its references; read them only when a step needs them (saves tokens).
 - `fh-week-profile`: section order Calendar entries · Outpost phase · Resources & values · Scenarios this week; rules for counting weeks and for creating future weeks. Schema and data model updated.
