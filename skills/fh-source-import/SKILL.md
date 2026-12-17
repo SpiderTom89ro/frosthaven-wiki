@@ -8,7 +8,7 @@ description: Get Frosthaven source material (Scenario Book, Section Book, event 
 Load `fh-wiki-basics` first.
 
 ## 1. Get the material
-- Origin: the public GitHub repo **`any2cards/worldhaven`** (scenario book, section book, event cards, character mats `images/character-mats/frosthaven/fh-<class>.png` and `fh-<class>-back.png`, building cards, item cards `images/items/frosthaven/<range>/fh-<NNN>-<name>.png` (e.g. range `001-025`), class icons, world map).
+- Origin: the public GitHub repo **`any2cards/worldhaven`** (scenario book, section book, event cards, character mats `images/character-mats/frosthaven/fh-<class>.png` and `fh-<class>-back.png`, building cards, item cards `images/items/frosthaven/<range>/fh-<NNN>-<name>.png` (e.g. range `001-025`), class icons, world map). Item data (equipment slot, price, number of copies) is not in worldhaven: use `data/fh/items.json` of the public repo **`Lurkars/gloomhavensecretariat`** (field `slot`: head · body · legs · onehand · twohand · small; also `cost` and `count`).
 - Use the user's local project folder if they have one connected (e.g. a `Sources/` folder with one subfolder per game component: `Scenario Book/`, `Section Book/`, `Character Mats/`, `Events/`). Check first whether the file is already there, including subfolders. Follow the folder names in the project instructions if they define their own.
 - If direct downloads fail, a sparse clone in the cloud workspace works: `git clone --depth 1 --filter=blob:none --sparse <repo>`, then `git sparse-checkout set <folder>`. Copy the needed files to the user's folder (e.g. with `device_commit_files`), or follow the route in the project instructions.
 - Extract PDF text with `pdftotext`; look at page images when layout matters.

@@ -12,7 +12,7 @@ One object per item the group knows: every item available in the supply or owned
 ## Properties
 - **Title:** English item name from the card, e.g. "Spyglass", without the number.
 - **Item No.:** number from the card (number; 001 is stored as 1).
-- **Equipment slot** (select): Head · Body · Legs · One Hand · Two Hands · Small Item.
+- **Equipment slot** (select): Head · Body · Legs · One Hand · Two Hands · Small Item. Take it from `data/fh/items.json` of the public repo **`Lurkars/gloomhavensecretariat`** (field `slot`: head · body · legs · onehand · twohand · small; also `cost` and `count`), not from the card art; worldhaven has no slot data. Check: the slot symbol at the bottom centre of the card (one fist = One Hand, two fists = Two Hands).
 - **Known since:** the week in which the item became available or was found (reverse on the week: New items). The starting supply → Week 0.
 - **Unlocked by:** the building that makes it available (e.g. Craftsman, Alchemist), or the scenario, event or section that gave it (reverse: Unlocks).
 - **Carried by:** the characters who own it (reverse on the character: Equipment).

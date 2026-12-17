@@ -262,7 +262,7 @@ One item the group knows (in the supply or owned). No Image objects.
 
 Template: H2 Description · text — H2 Origin · text — H2 Carried by · list — H2 Sources · list
 
-Query "Items" over this type: tab 1 "Gallery" (card image from Gallery image, fit, sorted by Item No.), tab 2 "Table" (Item No., Name, Equipment slot, Known since, Carried by, Unlocked by), as a sidebar widget directly below Characters.
+Query "Items" over this type: one gallery tab per equipment slot, filtered on Equipment slot, in the order Head · Body · One Hand · Two Hands · Legs · Small Item (card image from Gallery image, fit, sorted by Item No.), then a last tab "Table" with all items (Item No., Name, Equipment slot, Known since, Carried by, Unlocked by), as a sidebar widget directly below Characters.
 
 ## Player
 Icon 👤 · template "Profile Player" · no properties under the title

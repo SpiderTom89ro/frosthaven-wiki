@@ -107,5 +107,5 @@ The full list of properties per type (format, area, targets, reverse, select opt
 - Queries for NPCs, characters, locations, classes and factions: tab 1 "Gallery", tab 2 "Table", any kanban tabs after. Type pages always show a table.
 - **Calendar:** a query over Week, sorted by Week No., with tab 1 "Played weeks" (status not upcoming) and tab 2 "Upcoming weeks".
 - **Outpost phases:** a query over Outpost Phase (table sorted by Week No.), shown as a widget directly below Scenarios. An overview without its own text is a query in the sidebar, not a page with an embedded query.
-- **Items:** a query over Item with tab 1 "Gallery" (card image from Gallery image, sorted by Item No.) and tab 2 "Table", shown as a widget directly below Characters.
+- **Items:** a query over Item with one gallery tab per equipment slot (Head · Body · One Hand · Two Hands · Legs · Small Item; card image from Gallery image, sorted by Item No.) and a last tab "Table" with all items, shown as a widget directly below Characters (widget on the Table tab).
 - Sorting: play sessions by Session No., scenarios and the flowchart by Scenario No., buildings by Building No., items by Item No., outpost phases by Week No. The play session calendar uses "Date".
