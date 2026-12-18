@@ -342,7 +342,13 @@ Icon 🖼️ · template "Profile Image"
 | Property | Format | Area | Targets / options | Reverse |
 |---|---|---|---|---|
 | Depicts | objects | header | Scenario, Event, Building, NPC, Faction, Location, Race, Character, Player | Depicted in |
+| Location | objects | header | Location | – |
+| Time | objects | header | Week | – |
 | File | files | list | – | – |
 | Reference image for | objects | list | Prompt Attributes | Reference image |
+
+- Location: where the image takes place. An image of a location has it in Depicts and in Location. Building images get the outpost's location (Frosthaven); scenario images get the scenario's location ("Takes place in"). Never invent locations; leave it empty if the scenario has none.
+- Time: the week in which the scene happens. Usually empty; set it only when the image shows a specific moment of the campaign (e.g. players with their characters at the start = week 0).
+- The query "Images" shows the columns Name · Depicts · Location · Time · File.
 
 Template: callout image placeholder — H2 What it shows · text — H2 Origin · list

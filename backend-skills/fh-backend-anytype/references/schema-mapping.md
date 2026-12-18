@@ -132,4 +132,6 @@ One key per property; a shared property uses the same key on every type.
 | attributes_for_prompt | `fh_attributes_for_prompt` | text |
 | Reference image | `fh_referenzbild` | objects |
 | Depicts | `fh_gehoert_zu` | objects |
+| Location (image) | `fh_bild_ort` | objects |
+| Time | `fh_zeitpunkt` | objects |
 | Reference image for | `fh_referenzbild_fuer` | objects |

@@ -2,7 +2,7 @@
 
 All notable changes to this plugin. Versions follow [Semantic Versioning](https://semver.org/). Raise the version in `.claude-plugin/plugin.json` with every release, otherwise installed copies do not update.
 
-## [Unreleased]
+## [0.5.0] – 2026-12-18
 ### Added
 - New type **Outpost Phase** (🏘️) with the profile skill `fh-outpost-phase-profile`: the five steps of a week's outpost phase move from the week page into their own object, listed in a query widget below Scenarios. New relation pairs Happens in ↔ Includes outpost phase and Contains play sessions ↔ Contains outpost phases; schema, data model and Anytype keys updated.
 - Cover motif "Outpost phases" in `cover-prompts.md`.
@@ -18,6 +18,8 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 - Scenario pages get a **Chest** section after Highlights at the table: what the treasure chest held and who opened it (`fh-scenario-profile`, `schema.md`). Chest contents are looked up via the treasure number in `Lurkars/gloomhavensecretariat`.
 - `fh-item-profile`: items found as a **blueprint** (Unlocked by the scenario, Carried by empty until crafted).
 - **Prompt Attributes for items**: new target type Item; the look comes from the card art, the Reference image is the file of the item's Gallery image (items have no Image objects); created together with the item. New tab "Items" in the Prompt Attributes query and on the page "Image generation" (`fh-prompt-attributes`, `fh-item-profile`, `fh-admin-page`, `schema.md`, `data-model.md`).
+- **Image**: new header properties **Location** (where the image takes place; building images → Frosthaven, scenario images → the scenario's location) and **Time** (week of the scene). The "Images" query shows Name · Depicts · Location · Time · File (`schema.md`, `schema-mapping.md`).
+- `anytype-ops.md`: how to reorder the columns of a view.
 ### Changed
 - `fh-img-gallery-item`: note that the cut-out scripts need `scipy`, `numpy` and `Pillow`.
 - `fh-wiki-basics`: load the backend skill without its references; read them only when a step needs them (saves tokens).

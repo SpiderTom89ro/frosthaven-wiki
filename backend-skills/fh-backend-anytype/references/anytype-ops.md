@@ -54,3 +54,13 @@ Short, tested examples of the edit calls this plugin uses most. Use them instead
 ```
 - The new view id comes back in `created_views`.
 - Check every view afterwards with `get-query-objects` and `view`.
+
+## Reorder the columns of a view
+Columns cannot be set as a list, and a new column is always appended at the end. To insert columns before an existing one, remove that column and append everything in the desired order (ops apply in order):
+```json
+[{"op": "update_view", "view": "<id>", "columns": {"fh_datei": null}},
+ {"op": "update_view", "view": "<id>", "columns": {"fh_bild_ort": {"hidden": false}}},
+ {"op": "update_view", "view": "<id>", "columns": {"fh_zeitpunkt": {"hidden": false}}},
+ {"op": "update_view", "view": "<id>", "columns": {"fh_datei": {"hidden": false}}}]
+```
+- `set.columns` is refused; columns go through the op's `columns` channel, keyed by property key (`hidden`, `width`, `align`, `aggregation`; `null` removes).
