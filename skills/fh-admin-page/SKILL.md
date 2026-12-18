@@ -21,7 +21,7 @@ The page is a **snapshot**. It does not update itself. Refresh it on request or 
   - Left: one table · Template (as a mention; it shows the icon, so no separate icon column) · Header properties · Number of chapters.
   - Right: one collapsible H3 per template ("<icon> <template name>") with a table · Chapter · Level (H2, H3, "before the first chapter") · Content type (text, list, checklist, callout, embedded query …).
   - Header properties are set on the type and shown under every object's title; note that once at the top.
-- **Image generation** (🖌️): not a snapshot but a working page. Callout explaining Prompt Attributes — H2 Prompt Attributes with the embedded query "Prompt Attributes" (one table tab per type: Races, Factions, NPCs, Characters, Locations, Buildings) — H2 Rules (short list of the rules in `fh-prompt-attributes`). Create it if missing; on a refresh leave its content alone unless the rules changed.
+- **Image generation** (🖌️): not a snapshot but a working page. Callout explaining Prompt Attributes — H2 Prompt Attributes with the embedded query "Prompt Attributes" (one table tab per type: Races, Factions, NPCs, Characters, Locations, Buildings, Items; the embedded block keeps its own tabs, so a tab added to the query must also be added to the block on this page) — H2 Rules (short list of the rules in `fh-prompt-attributes`). Create it if missing; on a refresh leave its content alone unless the rules changed.
 - **Data model** (🗄️):
   - At the top: a reading guide for diagrams and for matrices, and the note on derived relation targets.
   - Collapsible H2 sections without numbers: Overview · Game world · Campaign · Unlocks · Occurrences · Sources and images (one collapsible H3 each for Source and Image).

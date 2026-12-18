@@ -17,6 +17,7 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 - New reference `fh-backend-anytype/references/anytype-ops.md`: tested call examples, so the long op schemas need not be fetched.
 - Scenario pages get a **Chest** section after Highlights at the table: what the treasure chest held and who opened it (`fh-scenario-profile`, `schema.md`). Chest contents are looked up via the treasure number in `Lurkars/gloomhavensecretariat`.
 - `fh-item-profile`: items found as a **blueprint** (Unlocked by the scenario, Carried by empty until crafted).
+- **Prompt Attributes for items**: new target type Item; the look comes from the card art, the Reference image is the file of the item's Gallery image (items have no Image objects); created together with the item. New tab "Items" in the Prompt Attributes query and on the page "Image generation" (`fh-prompt-attributes`, `fh-item-profile`, `fh-admin-page`, `schema.md`, `data-model.md`).
 ### Changed
 - `fh-img-gallery-item`: note that the cut-out scripts need `scipy`, `numpy` and `Pillow`.
 - `fh-wiki-basics`: load the backend skill without its references; read them only when a step needs them (saves tokens).

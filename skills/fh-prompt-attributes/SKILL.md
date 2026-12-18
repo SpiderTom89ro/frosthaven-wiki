@@ -1,6 +1,6 @@
 ---
 name: fh-prompt-attributes
-description: Create and maintain the Prompt Attributes of a Frosthaven campaign wiki - the fixed English look description of a race, faction, NPC, character, location or building that every generated image copies word for word, so things look the same across all images. Use before generating an image that shows such an object, when new appearance information turns up, and when images no longer match.
+description: Create and maintain the Prompt Attributes of a Frosthaven campaign wiki - the fixed English look description of a race, faction, NPC, character, location, building or item that every generated image copies word for word, so things look the same across all images. Use before generating an image that shows such an object, when new appearance information turns up, and when images no longer match.
 ---
 
 # Prompt Attributes
@@ -8,14 +8,15 @@ description: Create and maintain the Prompt Attributes of a Frosthaven campaign 
 Load `fh-wiki-basics` first; for image work also `fh-img-basics`. Type, properties and template: `fh-wiki-basics/references/schema.md` (section "Prompt Attributes"). Names below are concepts; use the names in the space.
 
 ## What they are
-- One **Prompt Attributes** object per described object (race, faction, NPC, character, location, building), named "Prompt Attributes – <object name>".
+- One **Prompt Attributes** object per described object (race, faction, NPC, character, location, building, item), named "Prompt Attributes – <object name>".
 - **attributes_for_prompt**: one English paragraph, about 60 words at most. Image prompts copy it **word for word**; it is never paraphrased in a prompt.
 - **Prompt attributes for** → the object (exactly one); its reverse **Has prompt attributes** on the object. Set both.
 - **Prompt attributes for type**: the object's type (select). Must match the target; views filter by it.
 - **Reference image** → the approved Image object that shows the look best; its reverse **Reference image for** on the Image object. Set both; when the reference image changes, remove the old reverse link.
+- **Items** have no Image objects: their Reference image is the file of the item's **Gallery image** (no reverse link on a file).
 
 ## When to create
-- **Not in advance.** Prompt Attributes are created when the object first appears on a generated image (portrait, group picture, cover, location picture) – before the prompt is written. Exception: player characters, whose look is fixed by the character mat; create theirs whenever useful.
+- **Not in advance.** Prompt Attributes are created when the object first appears on a generated image (portrait, group picture, cover, location picture) – before the prompt is written. Exceptions: player characters, whose look is fixed by the character mat; create theirs whenever useful. Items, whose look is fixed by the card art: create theirs together with the item (`fh-item-profile`).
 - **Only named things.** Unnamed extras in a group picture get none; they wear only their faction's markers.
 - Look for existing ones first (search the type, or "Has prompt attributes" on the object). Never create a second one for the same object.
 
@@ -27,6 +28,7 @@ Order of content:
 - **Location:** terrain, buildings or structures, scale, typical weather and light.
 - **Building:** always from the **building card or sticker of its current level** (see `fh-img-gallery-building`): shape, materials, roof, signs of its use. After an upgrade, update it from the new card.
 - **Character:** from the front of the character mat; nothing added.
+- **Item:** from the card art as the gallery image shows it: shape, material, colours, notable details; not the drawing style of the card, no game mechanics.
 
 Rules:
 - **Inheritance:** an NPC's paragraph starts with its race's look (shortened if needed) and uses its faction's markers in the clothing. If the race or faction has Prompt Attributes, use them.

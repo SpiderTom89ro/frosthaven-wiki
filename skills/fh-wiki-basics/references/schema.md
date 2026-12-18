@@ -30,7 +30,7 @@ One property, same meaning on every type that uses it.
 | Annals No. | number | Annals entry | – | – |
 | In the annals | objects | Scenario, Event, Building, NPC, Faction, Location, Character | Annals entry | Concerns |
 | Gallery image | files | Scenario, Building, NPC, Faction, Location, Race, Class, Character, Item | – | – |
-| Has prompt attributes | objects | Building, NPC, Faction, Location, Race, Character | Prompt Attributes | Prompt attributes for |
+| Has prompt attributes | objects | Building, NPC, Faction, Location, Race, Character, Item | Prompt Attributes | Prompt attributes for |
 | File | files | Source, Image | – | – |
 
 ## Scenario
@@ -259,6 +259,7 @@ One item the group knows (in the supply or owned). No Image objects.
 | Unlocked by | objects | list | Building, Scenario, Event (what made it available) | Unlocks |
 | Supported by | objects | list | Source (the item card) | Supports |
 | Gallery image | files | hidden | – | – |
+| Has prompt attributes | objects | hidden | Prompt Attributes | Prompt attributes for |
 
 Template: H2 Description · text — H2 Origin · text — H2 Carried by · list — H2 Sources · list
 
@@ -326,14 +327,14 @@ The fixed look of one object on generated images: a short English paragraph that
 
 | Property | Format | Area | Targets / options | Reverse |
 |---|---|---|---|---|
-| Prompt attributes for | objects | header | exactly one Race, Faction, NPC, Character, Location or Building | Has prompt attributes |
-| Prompt attributes for type | select | header | Race · Faction · NPC · Character · Location · Building (the type of the target; needed because views cannot filter by target type) | – |
+| Prompt attributes for | objects | header | exactly one Race, Faction, NPC, Character, Location, Building or Item | Has prompt attributes |
+| Prompt attributes for type | select | header | Race · Faction · NPC · Character · Location · Building · Item (the type of the target; needed because views cannot filter by target type) | – |
 | attributes_for_prompt | text | list | English, about 60 words at most | – |
-| Reference image | objects | list | Image | Reference image for |
+| Reference image | objects | list | Image; for an Item the file of its Gallery image (items have no Image objects) | Reference image for (not set on a file) |
 
 Template: H2 Description for prompt · property block `attributes_for_prompt` (editable in place) · text (italic note on the content per type) — H2 Origin · text — H2 History · list — H2 Deviating images (to do) · list — H2 Deviating images (kept) · list
 
-Query "Prompt Attributes" over this type: one table view per value of "Prompt attributes for type" (Name, Prompt attributes for, attributes_for_prompt, Reference image; wrapped text), embedded on the page "Image generation" under the administration page.
+Query "Prompt Attributes" over this type: one table view per value of "Prompt attributes for type" (Races, Factions, NPCs, Characters, Locations, Buildings, Items) (Name, Prompt attributes for, attributes_for_prompt, Reference image; wrapped text), embedded on the page "Image generation" under the administration page. The embedded block keeps its own tabs: a new tab must be added both to the query and to the block on the page.
 
 ## Image
 Icon 🖼️ · template "Profile Image"

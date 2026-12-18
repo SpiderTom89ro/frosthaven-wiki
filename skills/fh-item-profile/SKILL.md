@@ -43,3 +43,4 @@ One object per item the group knows: every item available in the supply or owned
 - The building, scenario or event: Unlocks.
 - The character: Equipment (reverse of Carried by) and its "Equipment" section (`fh-character-profile`).
 - The outpost phase, when the item was bought, crafted or brewed in downtime (`fh-outpost-phase-profile`, section 4).
+- Prompt Attributes: create the item's Prompt Attributes as soon as its gallery image exists, with the gallery image file as Reference image (`fh-prompt-attributes`).
