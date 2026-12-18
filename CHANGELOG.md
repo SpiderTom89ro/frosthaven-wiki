@@ -2,6 +2,10 @@
 
 All notable changes to this plugin. Versions follow [Semantic Versioning](https://semver.org/). Raise the version in `.claude-plugin/plugin.json` with every release, otherwise installed copies do not update.
 
+## [Unreleased]
+### Changed
+- Building and item pages show the **full card** (the file of their card Source) as the top block; the cut-out art stays the Gallery image only. After a building upgrade the top block switches to the card of the new level (`data-model.md`, `fh-img-place`, `image-catalog.md`, `fh-img-gallery-building`, `fh-img-gallery-item`, `fh-building-profile`, `fh-item-profile`).
+
 ## [0.5.0] – 2026-12-18
 ### Added
 - New type **Outpost Phase** (🏘️) with the profile skill `fh-outpost-phase-profile`: the five steps of a week's outpost phase move from the week page into their own object, listed in a query widget below Scenarios. New relation pairs Happens in ↔ Includes outpost phase and Contains play sessions ↔ Contains outpost phases; schema, data model and Anytype keys updated.

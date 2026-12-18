@@ -18,6 +18,7 @@ One object per item the group knows: every item available in the supply or owned
 - **Carried by:** the characters who own it (reverse on the character: Equipment).
 - **Supported by:** the item card as a Source, "Item Card – <NNN> <Name>" (`fh-source-import`).
 - **Gallery image:** the item art cut out of the card (`fh-img-gallery-item`).
+- **Top of the page:** the full item card (the file of its card Source), not the cut-out art.
 - **Icon:** the type icon 🗡️. Items get no Image objects.
 
 ## Sections

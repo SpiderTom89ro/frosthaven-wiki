@@ -27,7 +27,7 @@ Load `fh-wiki-basics`, the backend skill and `fh-img-basics` first. How to uploa
    - **File** → the uploaded file.
    - Content: the image first, then "What it shows" (one or two sentences) and "Origin" (repo path, or "generated" plus the full prompt).
    - If an Image object for this object already exists and is replaced, update it instead of creating a second one.
-3. **Top of the page:** only for the types listed under "Images on pages" in `data-model.md`. The image is the first content block; replace an existing first image block, never add a second one.
+3. **Top of the page:** only for the types listed under "Images on pages" in `data-model.md`. The image is the first content block; replace an existing first image block, never add a second one. **Buildings and items** are the exception: their first block shows the full card (the file of their card Source), not the Gallery image (`data-model.md`, Images on pages).
 
 ### Portrait
 - Set the object's icon to the uploaded file (backend skill). Look at an object that already has an image icon if the exact call is unclear.

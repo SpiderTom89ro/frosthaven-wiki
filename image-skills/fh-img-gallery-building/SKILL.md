@@ -46,4 +46,4 @@ def building_on_grey(src, dst, w=1600, h=900, height_share=0.8, width_share=0.9)
 
 ## 5. Place
 - Origin text for the Image object: repo path of the card, "building art cut out, unchanged, centred on a flat #EAEAEA canvas, 80 % of the height".
-- `fh-img-place`, kind Gallery image (Image object "Depicts" the building; first block of the building page).
+- `fh-img-place`, kind Gallery image (Image object "Depicts" the building; the first block of the building page shows the full building card, not this image).

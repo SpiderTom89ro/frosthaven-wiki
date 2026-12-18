@@ -17,6 +17,7 @@ Load `fh-wiki-basics` first.
 - **Supported by:** the building card and any sections read when building it.
 - **Depicted in:** Image objects that show it (reverse of "Depicts").
 - **Gallery image:** the building card artwork if available.
+- **Top of the page:** the full building card of the current level (the file of its card Source), not the cut-out art.
 
 ## Sections
 1. **What it does:** what the building means for the outpost and its people, told in narrative style. No game-mechanics terms (no Downtime, Building Operations, levels, prosperity, item numbers, resource costs). Base it on the card of the level built, but tell it as a story.
