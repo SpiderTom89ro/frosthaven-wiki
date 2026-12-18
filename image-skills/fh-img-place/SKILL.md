@@ -26,6 +26,7 @@ Load `fh-wiki-basics`, the backend skill and `fh-img-basics` first. How to uploa
    - **Depicts** → the object; on the object **Depicted in** → the Image object (add, keep existing values). Check both directions.
    - **File** → the uploaded file.
    - **Image type** → the matching option (`schema.md`, Image).
+   - **AI generated** → checked if an fh-img skill generated the image, else unchecked.
    - **Used in** (property and section): every object that shows this file (top block, Gallery image) and every Prompt Attributes that uses it as Reference image. When the image is placed somewhere else later, add it there too.
    - Content: the image first, then "What it shows" (one or two sentences), "Used in" and "Origin" (repo path, or "generated" plus the full prompt).
    - If an Image object for this object already exists and is replaced, update it instead of creating a second one.

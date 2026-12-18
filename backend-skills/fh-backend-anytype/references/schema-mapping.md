@@ -136,4 +136,5 @@ One key per property; a shared property uses the same key on every type.
 | Time | `fh_zeitpunkt` | objects |
 | Reference image for | `fh_referenzbild_fuer` | objects |
 | Image type | `fh_bildart` | select |
+| AI generated | `fh_ki_generiert` | checkbox |
 | Used in | `fh_verwendet_in` | objects |

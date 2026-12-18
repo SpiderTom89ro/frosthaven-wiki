@@ -4,7 +4,7 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 
 ## [Unreleased]
 ### Added
-- Image: select **Image type** (11 options from Scenario illustration to Player photo) and relation **Used in** with a matching section "Used in" between "What it shows" and "Origin"; query "Images" shows both columns (`schema.md`, `schema-mapping.md`, `fh-img-place`).
+- Image: select **Image type** (11 options from Scenario illustration to Player photo) and checkbox **AI generated**, relation **Used in** with a matching section "Used in" between "What it shows" and "Origin"; query "Images" shows both columns (`schema.md`, `schema-mapping.md`, `fh-img-place`).
 
 ### Changed
 - Items now get an Image object (Item illustration) for their Gallery image; their Prompt Attributes use it as Reference image (`fh-item-profile`, `fh-img-gallery-item`, `image-catalog.md`, `fh-prompt-attributes`).

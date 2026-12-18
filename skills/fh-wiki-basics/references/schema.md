@@ -342,6 +342,7 @@ Icon 🖼️ · template "Profile Image"
 | Property | Format | Area | Targets / options | Reverse |
 |---|---|---|---|---|
 | Image type | select | header (before Depicts) | Scenario illustration · Building illustration · Item illustration · Class artwork · Monster artwork · Location image · NPC portrait · Race image · Faction image · Character image · Player photo | – |
+| AI generated | checkbox | header (after Image type) | – | – |
 | Depicts | objects | header | Scenario, Event, Building, Item, NPC, Faction, Location, Race, Character, Player | Depicted in |
 | Location | objects | header | Location | – |
 | Time | objects | header | Week | – |
@@ -352,6 +353,7 @@ Icon 🖼️ · template "Profile Image"
 - Location: where the image takes place. An image of a location has it in Depicts and in Location. Building images get the outpost's location (Frosthaven); scenario images get the scenario's location ("Takes place in"). Never invent locations; leave it empty if the scenario has none.
 - Time: the week in which the scene happens. Usually empty; set it only when the image shows a specific moment of the campaign (e.g. players with their characters at the start = week 0).
 - Used in: every place in the wiki where the image appears, also as the section "Used in" between "What it shows" and "Origin": one line per use, "@object – Top image / Gallery image / Reference image"; if unused: "Not used anywhere in the wiki yet." Keep property and section in step.
-- The query "Images" shows the columns Name · Depicts · Location · Time · File · Image type · Used in.
+- AI generated: checked when the image was made by an image generator (with or without a reference image), unchecked for game material (also when only cut out) and photos.
+- The query "Images" shows the columns Name · Depicts · Location · Time · File · Image type · AI generated · Used in.
 
 Template: callout image placeholder — H2 What it shows · text — H2 Used in · list — H2 Origin · list
