@@ -41,5 +41,5 @@ Purchasable items have a gold price coin at the right edge of the parchment and 
 - Save as `Item_<NNN>_<Name>_Gallery.png` (or the prefix the project folder uses).
 
 ## 5. Place
-- `fh-img-place`, kind Gallery image: the file in the hidden **Gallery image** property. The first block of the item page shows the full item card (the file of its card Source), not this image. **No Image object** for items.
+- `fh-img-place`, kind Gallery image: the file in the hidden **Gallery image** property. The first block of the item page shows the full item card (the file of its card Source), not this image. Create the Image object "Image – <name>" (Image type Item illustration) with Depicts ↔ Depicted in, as in `fh-img-place`.
 - Gallery views of the Items query take their card image from Gallery image.

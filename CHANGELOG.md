@@ -3,7 +3,11 @@
 All notable changes to this plugin. Versions follow [Semantic Versioning](https://semver.org/). Raise the version in `.claude-plugin/plugin.json` with every release, otherwise installed copies do not update.
 
 ## [Unreleased]
+### Added
+- Image: select **Image type** (11 options from Scenario illustration to Player photo) and relation **Used in** with a matching section "Used in" between "What it shows" and "Origin"; query "Images" shows both columns (`schema.md`, `schema-mapping.md`, `fh-img-place`).
+
 ### Changed
+- Items now get an Image object (Item illustration) for their Gallery image; their Prompt Attributes use it as Reference image (`fh-item-profile`, `fh-img-gallery-item`, `image-catalog.md`, `fh-prompt-attributes`).
 - Building and item pages show the **full card** (the file of their card Source) as the top block; the cut-out art stays the Gallery image only. After a building upgrade the top block switches to the card of the new level (`data-model.md`, `fh-img-place`, `image-catalog.md`, `fh-img-gallery-building`, `fh-img-gallery-item`, `fh-building-profile`, `fh-item-profile`).
 
 ## [0.5.0] – 2026-12-18

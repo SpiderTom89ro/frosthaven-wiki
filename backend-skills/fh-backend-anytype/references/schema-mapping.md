@@ -135,3 +135,5 @@ One key per property; a shared property uses the same key on every type.
 | Location (image) | `fh_bild_ort` | objects |
 | Time | `fh_zeitpunkt` | objects |
 | Reference image for | `fh_referenzbild_fuer` | objects |
+| Image type | `fh_bildart` | select |
+| Used in | `fh_verwendet_in` | objects |

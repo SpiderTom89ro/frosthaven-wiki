@@ -13,7 +13,7 @@ Load `fh-wiki-basics` first; for image work also `fh-img-basics`. Type, properti
 - **Prompt attributes for** → the object (exactly one); its reverse **Has prompt attributes** on the object. Set both.
 - **Prompt attributes for type**: the object's type (select). Must match the target; views filter by it.
 - **Reference image** → the approved Image object that shows the look best; its reverse **Reference image for** on the Image object. Set both; when the reference image changes, remove the old reverse link.
-- **Items** have no Image objects: their Reference image is the file of the item's **Gallery image** (no reverse link on a file).
+- **Items:** the Reference image is the item's Image object (the one with its Gallery image), like for all other types.
 
 ## When to create
 - **Not in advance.** Prompt Attributes are created when the object first appears on a generated image (portrait, group picture, cover, location picture) – before the prompt is written. Exceptions: player characters, whose look is fixed by the character mat; create theirs whenever useful. Items, whose look is fixed by the card art: create theirs together with the item (`fh-item-profile`).

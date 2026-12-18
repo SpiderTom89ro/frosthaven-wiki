@@ -25,7 +25,9 @@ Load `fh-wiki-basics`, the backend skill and `fh-img-basics` first. How to uploa
    - Name "<Image prefix used in the space> – <object name>" (e.g. "Image – Satha").
    - **Depicts** → the object; on the object **Depicted in** → the Image object (add, keep existing values). Check both directions.
    - **File** → the uploaded file.
-   - Content: the image first, then "What it shows" (one or two sentences) and "Origin" (repo path, or "generated" plus the full prompt).
+   - **Image type** → the matching option (`schema.md`, Image).
+   - **Used in** (property and section): every object that shows this file (top block, Gallery image) and every Prompt Attributes that uses it as Reference image. When the image is placed somewhere else later, add it there too.
+   - Content: the image first, then "What it shows" (one or two sentences), "Used in" and "Origin" (repo path, or "generated" plus the full prompt).
    - If an Image object for this object already exists and is replaced, update it instead of creating a second one.
 3. **Top of the page:** only for the types listed under "Images on pages" in `data-model.md`. The image is the first content block; replace an existing first image block, never add a second one. **Buildings and items** are the exception: their first block shows the full card (the file of their card Source), not the Gallery image (`data-model.md`, Images on pages).
 

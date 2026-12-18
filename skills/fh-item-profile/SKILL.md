@@ -19,7 +19,7 @@ One object per item the group knows: every item available in the supply or owned
 - **Supported by:** the item card as a Source, "Item Card – <NNN> <Name>" (`fh-source-import`).
 - **Gallery image:** the item art cut out of the card (`fh-img-gallery-item`).
 - **Top of the page:** the full item card (the file of its card Source), not the cut-out art.
-- **Icon:** the type icon 🗡️. Items get no Image objects.
+- **Icon:** the type icon 🗡️. Each item gets an Image object (Image type Item illustration) for its Gallery image.
 
 ## Sections
 1. **Description:** what the item is and how it feels in the hand, told in narrative style. No game-mechanics terms (no item numbers, costs, slots, uses, modifiers, card text). Base it on the card art and name, but tell it as a story.
@@ -44,4 +44,4 @@ One object per item the group knows: every item available in the supply or owned
 - The building, scenario or event: Unlocks.
 - The character: Equipment (reverse of Carried by) and its "Equipment" section (`fh-character-profile`).
 - The outpost phase, when the item was bought, crafted or brewed in downtime (`fh-outpost-phase-profile`, section 4).
-- Prompt Attributes: create the item's Prompt Attributes as soon as its gallery image exists, with the gallery image file as Reference image (`fh-prompt-attributes`).
+- Prompt Attributes: create the item's Prompt Attributes as soon as its gallery image exists, with the item's Image object as Reference image (`fh-prompt-attributes`).

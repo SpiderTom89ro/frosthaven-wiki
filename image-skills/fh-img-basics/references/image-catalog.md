@@ -27,7 +27,7 @@ How to tell whether a cover is set: backend skill (Anytype: `get-object` returns
 | Class | download the character mat (front), crop | worldhaven character mats | crop so that head and upper body show; only starting or unlocked classes | `fh-img-gallery-class` |
 | Character | new scene painted from the character art and a photo of the player | worldhaven character mat (front); player photo from the space or from the user | the character and the player, arms around each other's shoulders, laughing into the camera, sunny winter setting; heads and upper bodies; photo only with the player's consent | `fh-img-gallery-character` |
 | NPC | generate (Portrait) | descriptions from the Sources and the internet | one person; head and upper body | `fh-img-gallery-npc` |
-| Item | download the item card, cut out the item art against a blank parchment template, centre it on a flat #EAEAEA background | worldhaven (item cards, front) | only items the group knows; **no Image object** (Gallery image property only; the first block of the page shows the full card) | `fh-img-gallery-item` |
+| Item | download the item card, cut out the item art against a blank parchment template, centre it on a flat #EAEAEA background | worldhaven (item cards, front) | only items the group knows; Gallery image property and Image object (Item illustration); the first block of the page shows the full card | `fh-img-gallery-item` |
 
 Play sessions, weeks, events and sources get no Gallery image.
 
