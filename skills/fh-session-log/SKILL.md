@@ -18,6 +18,7 @@ The work runs in two phases: **plan** (steps 0–3, nothing is written to the wi
 Read from the wiki before planning; never plan from memory:
 - The previous play session (its "Next time" section) and the next free session number.
 - The current week (status, values), its Outpost Phase object and the running scenario (status, current point, sections already read).
+- The upcoming weeks with their calendar entries, so no entry is added twice.
 - The characters with their **current names**, classes and players. Notes often use player or class names; map them to the character objects.
 - Every NPC, faction, location and race the notes or the scenario page mention, including their status and existing images.
 - Existing Source objects, so no section is imported twice.
@@ -28,7 +29,7 @@ Read from the wiki before planning; never plan from memory:
   - **Unlocks:** scenarios, buildings, events and **classes**. A class unlock is often printed only as a symbol ("Unlock <symbol> class box"): render the page, look at the symbol and compare it with the class icons from worldhaven before naming the class.
   - **New** NPCs, factions, locations and races the group meets or hears of.
   - **Values:** morale, prosperity, resources, as the section states them.
-  - **Calendar entries:** note only that something was added and for which week; never its content.
+  - **Calendar entries:** search every section read, and every event or building card resolved, for calendar instructions (e.g. "add section 12.3 to the calendar in 4 weeks", "… at the start of next winter"). For each one note the section number, the target week (computed as in `fh-week-profile`, "Future weeks"), the origin (the scenario, event or building that added it) and the Source of the section that gave the instruction. Never note the content of the section added.
 - **Duplicates:** check whether a "new" figure already exists under another name, e.g. a boss name in the scenario that belongs to a known NPC. Ask the user before merging.
 - Apply the spoiler check from `fh-wiki-basics` to everything.
 
@@ -46,10 +47,10 @@ Use the tables in `references/plan-template.md`. Nothing is written to the wiki 
 2. **Skeletons:** create every new object with name, type, key properties and template, so its id exists for links.
 3. **Sources:** create the Source objects with summary, "Supports" and the embedded file (`fh-source-import`).
 4. **New objects:** fill their content and relations (profile skills).
-5. **Existing objects:** update content and relations (table in step 5). To merge two objects: move every reference to the object that stays, carry over real content, then move the other object and its Image and Prompt Attributes objects to the Bin (the backend's way of deleting, e.g. the Anytype Bin). Quote any text that exists only on a binned object in the report.
+5. **Existing objects:** update content and relations (table in step 5). Write every calendar entry from step 2 into its target week (`fh-week-profile`, "Future weeks"); the week's skeleton comes from step 2 of this list, the Source mention from step 3. To merge two objects: move every reference to the object that stays, carry over real content, then move the other object and its Image and Prompt Attributes objects to the Bin (the backend's way of deleting, e.g. the Anytype Bin). Quote any text that exists only on a binned object in the report.
 6. **Chronicle and annals** (`fh-chronicle`).
 7. **Images** (`fh-img-plan` / the matching `fh-img-*` skill, then `fh-img-place`). Old local files go to the discarded folder.
-8. **Check:** re-read the main objects; check that every relation has both directions and that no reference points to a binned object.
+8. **Check:** re-read the main objects; check that every relation has both directions, that no reference points to a binned object, and that every calendar entry from step 2 is in its target week's table.
 
 ## 5. Play session page and touched objects
 
@@ -71,6 +72,7 @@ Use the tables in `references/plan-template.md`. Nothing is written to the wiki 
 | Event drawn and resolved | `fh-event-profile` |
 | Outpost phase played | `fh-outpost-phase-profile` (incl. Contains play sessions ↔ Contains outpost phases) |
 | Resources, morale | `fh-week-profile` |
+| Section or card adds a calendar entry | `fh-week-profile` (create or update the target week, row in Calendar entries) |
 | New week started in the outpost phase | `fh-week-profile` (set statuses), `fh-outpost-phase-profile` (new object for the new week), then `fh-chronicle` (close the previous week) |
 | Building built, upgraded, damaged | `fh-building-profile` |
 | Section read, card or page used | `fh-source-import` |
@@ -87,6 +89,7 @@ Maintain both directions of every relation.
 ## 6. Report
 - **Created:** one line per new object.
 - **Updated:** grouped by object, what changed.
+- **Calendar entries:** one line per entry, "Section <x> → Week <n> (origin)", and whether the week was created.
 - **Moved to the Bin:** each object, with any text that existed only there quoted.
 - **Images:** made, left out (with reason), and any manual steps.
 - **Please check:** every gap filled by derivation, naming decisions (e.g. singular vs. plural) and fallbacks used.

@@ -11,6 +11,7 @@ A few bullet points: next session number, running scenario and its current point
 |---|---|---|
 | 1 | **<Play session n>** (new) | date, participants, week, scenarios · Last time / Course / Next time |
 | 2 | **<Scenario>** | status, story sections, sections read, Unlocks, Mentions |
+| 3 | **<Week n>** (new, upcoming / existing) | calendar entry <section> · origin <scenario/event/building>, <Source> |
 | … | **<Object>** (new / existing) | what changes, in short |
 
 Group late additions for earlier sessions in their own rows, marked "late addition".
