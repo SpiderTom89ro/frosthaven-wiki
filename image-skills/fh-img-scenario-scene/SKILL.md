@@ -43,10 +43,14 @@ Name every input in the prompt by number and content.
 - Background and weather: the Location's attributes_for_prompt; the weather row of its Region and season.
 - Painting technique from `style-guide.md`, section 1a, word for word; every input image labelled "for identity only".
 - **Scale:** large creatures stay perspective-correct in the background too (an Algox is clearly taller than a wall torch).
+- **Relative size:** state the size of every figure relative to the others (e.g. Quatryl waist-high to a human, Harrower about a head shorter than an Algox, Algox 2.5 m tall), not only against props.
+- **Sides:** in a fight, name the two sides and place them clearly (e.g. heroes and allies left, enemies right). Every figure faces and attacks someone of the other side. Mark allied NPCs or monsters as allies ("fights the enemies, never the heroes").
+- **Exhausted characters:** characters who were exhausted in the moment are shown wounded at the edge, out of the fight but recognisable.
+- **Week before any purchase:** characters carry only what their class shows. Without a bought weapon, give at most a plain, unremarkable one and say so in the prompt.
 - Composition **always 16:9**, all characters' faces readable, nobody cut off at the edges; negative line plus "no character lineup, no collage". With a sign for absent players the negative line says "no text except the words on the wooden sign".
 
 ## 5. Create
-- Generate at 2K with `aspect_ratio` "16:9", check against every PA in the cast list (faces, colours, gear, item count, monster look), the head count, the highlights, the chest, the scale and the weather. Regenerate at most twice.
+- Generate at 2K with `aspect_ratio` "16:9", check against every PA in the cast list (faces, colours, gear, item count, monster look), the head count, the highlights, the chest, the scale, the sides (who attacks whom), the combat energy and the weather. Regenerate at most twice.
 - If several things are wrong, regenerate from the corrected prompt instead of editing the finished image; edits barely change composition or figures.
 - Post-process to exactly 1600×900. Save as `Scenario_<no>_<name>_Scene.png` (or the prefix the project folder uses) in the scenarios folder.
 
@@ -54,4 +58,5 @@ Name every input in the prompt by number and content.
 - Upload; **Image object** "<Image prefix> – <scenario title> (Scene)": Image type **Scenario scene**, AI generated, **Depicts** → the scenario and every character (and named NPC) visible, **Location**, **Time**, **Created with** → every PA used, **Supported by** → the Sources the moment comes from. Content: image, "What it shows" (the moment in one sentence), "Used in", "Origin" (cast list and final prompt).
 - **Top of the scenario page:** the scene as the first block (replace the sticker block there if there is one). The hidden Gallery image stays the sticker.
 - **Chronicle:** also place the scene in the chapter of the chronicle page that tells this scenario (`fh-chronicle`): a two-column row under the chapter heading, the chapter's first paragraphs in the left column, the scene in the right column. Never full width.
+- **Replacing a scene:** move the old file to the discard folder, upload the new one, then swap the file in every image block (scenario top, chronicle row, Image object) with `update_block` and set the Image object's File to the new file. Keep the Image object.
 - Used in: "@scenario – top image" and "@chronicle – chapter <title>". Check Depicted in on every depicted object.

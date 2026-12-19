@@ -4,6 +4,7 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 
 ## [Unreleased]
 ### Added
+- Combat scenes: variant **Action** in `style-guide.md` asks for brutal, chaotic, mid-motion fighting with some blood; `fh-img-scenario-scene` adds clear sides, relative sizes, exhausted characters at the edge, weapons before any purchase, a check of sides and combat energy, and how to replace a scene.
 - `style-guide.md`: section **1a. Painting technique** – a fixed text against comic ink outlines; style is set by text only, input images are for identity only.
 - `fh-img-scenario-scene`: always 16:9; highlights at the table, chest with recognisable content, a wooden sign "<Player>, we miss you" for absent players, perspective-correct scale; regenerate instead of editing; the scene also goes into the chronicle chapter as a two-column row (`fh-chronicle`).
 - `anytype-ops.md`: text next to an image in two columns, `add` for relations, `id` for `delete_block` and `replace_text`.
