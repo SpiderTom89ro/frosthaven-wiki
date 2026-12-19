@@ -1,6 +1,6 @@
 {
   "name": "frosthaven-wiki",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Keep a spoiler-safe, linked wiki of your Frosthaven board game campaign in a wiki tool (Anytype supported; more backends planned): setup, play session logs, profiles for every object type, source import, and image creation (space icon, covers, gallery images, portraits) in a shared style.",
   "author": {
     "name": "SpiderTom89ro",

@@ -3,6 +3,8 @@
 All notable changes to this plugin. Versions follow [Semantic Versioning](https://semver.org/). Raise the version in `.claude-plugin/plugin.json` with every release, otherwise installed copies do not update.
 
 ## [Unreleased]
+
+## [0.6.0] – 2026-12-19
 ### Added
 - Image types **Outpost event** and **Construction scene**: generated scenes of a resolved outpost event and of a building under construction, made with the pipeline of `fh-img-scenario-scene`; side by side in one row at the top of the outpost phase page, two columns in the chronicle (`schema.md`, `image-catalog.md`, `fh-img-basics`, `data-model.md`, `fh-outpost-phase-profile`, `fh-chronicle`).
 - `anytype-ops.md`: `delete_block` with `recursive`, `move_block` with `after`, several images side by side at the top of a page.
