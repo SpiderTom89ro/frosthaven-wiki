@@ -11,7 +11,7 @@ Read this before writing the prompt of **any** generated image that shows named 
 List everything named that will be visible, before writing the prompt:
 - persons (characters, NPCs, players), monsters, buildings, the place, and items worn or held by persons.
 - For each: its **Prompt Attributes** (PA). Missing PA: write it first (`fh-prompt-attributes`) and show it with the prompt.
-- Unnamed extras get no PA; they wear only the markers of their faction (faction **Short version**).
+- Unnamed extras get no PA; they wear only the markers of their faction (faction **Short version**). Never give them the faces of race reference images: those show examples of the race, not persons. Vary faces, ages and builds so that no face repeats in the picture or across pictures.
 - **Show the cast list** to the user with the prompt: one line per entry with the text used, the reference images chosen and their view.
 
 ## 3. State at week N
