@@ -31,6 +31,7 @@ How the concepts in `fh-wiki-basics/references/schema.md` and `data-model.md` ar
 | Class | `fh_klasse_typ` | basic |
 | Character | `fh_charakter` | profile |
 | Item | `fh_gegenstand` | basic |
+| Monster | `fh_monster` | basic |
 | Player | `fh_spieler_typ` | profile |
 | Play Session | `fh_spieleabend` | basic |
 | Source | `fh_quelle_typ` | basic |
@@ -93,6 +94,7 @@ One key per property; a shared property uses the same key on every type.
 | Based in | `fh_ansaessig_in` | objects |
 | Located in | `fh_liegt_in` | objects |
 | Map coordinate | `fh_koordinate` | text |
+| Region | `fh_region` | select |
 | Contains locations | `fh_umfasst_orte` | objects |
 | Hosts NPCs | `fh_beherbergt_npcs` | objects |
 | Hosts factions | `fh_beherbergt_fraktionen` | objects |
@@ -130,11 +132,17 @@ One key per property; a shared property uses the same key on every type.
 | Prompt attributes for | `fh_prompt_attribute_fuer` | objects |
 | Prompt attributes for type | `fh_prompt_attribut_fuer_typ` | select |
 | attributes_for_prompt | `fh_attributes_for_prompt` | text |
+| Short version | `fh_kurzfassung_prompt` | text |
+| Scope | `fh_spielraum` | text |
+| Valid from | `fh_gueltig_ab` | objects |
+| Used in images | `fh_verwendet_in_bildern` | objects |
 | Reference image | `fh_referenzbild` | objects |
 | Depicts | `fh_gehoert_zu` | objects |
 | Location (image) | `fh_bild_ort` | objects |
 | Time | `fh_zeitpunkt` | objects |
 | Reference image for | `fh_referenzbild_fuer` | objects |
 | Image type | `fh_bildart` | select |
+| View | `fh_ansicht` | select |
+| Created with | `fh_erstellt_mit` | objects |
 | AI generated | `fh_ki_generiert` | checkbox |
 | Used in | `fh_verwendet_in` | objects |

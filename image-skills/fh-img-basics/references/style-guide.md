@@ -16,7 +16,15 @@ Optional artist reference (add as a second sentence; drop it if the model refuse
 - No modern objects, no clean or shiny fantasy armor, no glamour styling.
 
 ## 3. Light, weather, mood
-- Weather: howling blizzard, falling flurries, encroaching frost, drifting snow, atmospheric haze.
+- **Weather depends on season and region** (`consistency.md`, section 1). Put the row's weather into the line "Weather and light" and its negative into the negative line:
+
+| Region | Season | Weather (prompt) | Negative (add) |
+|---|---|---|---|
+| The Northern Coast (default) | Winter (weeks 11–20) | Closed snow cover; only cleared paths and larger rocks are free of snow. No snowfall up to dense, large snowflakes; drifting snow, encroaching frost, atmospheric haze. | – |
+| The Northern Coast | Summer (weeks 1–10) | Patchy remnants of snow with open ground: grass, mud and bare earth show through. At most light snowfall, mostly none; cold, clear air. | no closed snow cover, no blizzard |
+| The Southern Part | both | No snow on the ground. Snow at most far away on a mountain range at the horizon. | no snow on the ground, no snowfall |
+
+- Reference images have no weather (flat light-grey background, see `fh-img-reference`).
 - Light sources: pale arctic sunlight, fiery torches and braziers, bioluminescent ice, glowing magical runes.
 - Cinematic volumetric rim lighting; strong contrast between cold surroundings and warm light sources.
 - Mood: harsh, dangerous, survival at the edge of the world, but with dignity and warmth at the fire.

@@ -4,9 +4,18 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 
 ## [Unreleased]
 ### Added
+- **Consistency for generated images:** new reference `fh-img-basics/references/consistency.md` (week and season, region, cast list, state at week N, layer model race + faction + personal + items, view per pose, base clothing under Body items, up to 14 input images, Created with); `fh-img-basics` points to it.
+- Image skill **`fh-img-reference`** with `scripts/split_sheet.py`: generated reference images per PA type (views, sheets, no larger objects, flat light-grey background), Image objects with **View**, captioned chapter "Reference images".
+- New type **Monster** (👹) with the profile skill `fh-monster-profile`: one page per monster type the group has fought, artwork as top and gallery image, Prompt Attributes, no widget (`schema.md`, `data-model.md`, `schema-mapping.md`).
+- Location: select **Region** (The Northern Coast · The Southern Part). Image: select **View**, relation **Created with** ↔ **Used in images**, Image types **Reference image** and **Scenario scene**. Prompt Attributes: **Short version**, **Scope**, **Valid from**, target types Player and Monster (`schema.md`, `schema-mapping.md`).
+- `anytype-ops.md`: images in columns with captions, setting selects and relations, searching for empty properties.
 - Image: select **Image type** (11 options from Scenario illustration to Player photo) and checkbox **AI generated**, relation **Used in** with a matching section "Used in" between "What it shows" and "Origin"; query "Images" shows both columns (`schema.md`, `schema-mapping.md`, `fh-img-place`).
 
 ### Changed
+- `style-guide.md`: weather by season and region (Northern Coast winter / summer, Southern Part) instead of a blizzard in every image; reference images have no weather.
+- `fh-prompt-attributes`: layer model instead of copying the race text; Short version, Scope, Valid from; History keeps the old text word for word; players (head and face only) and monsters; reference images are always generated.
+- `fh-img-basics`: best model at 2K, several input images as file paths, Created with on every generated image.
+- `fh-admin-page`: tabs Players and Monsters, columns Short version and Scope, consistency rules on the page "Image generation".
 - Items now get an Image object (Item illustration) for their Gallery image; their Prompt Attributes use it as Reference image (`fh-item-profile`, `fh-img-gallery-item`, `image-catalog.md`, `fh-prompt-attributes`).
 - Building and item pages show the **full card** (the file of their card Source) as the top block; the cut-out art stays the Gallery image only. After a building upgrade the top block switches to the card of the new level (`data-model.md`, `fh-img-place`, `image-catalog.md`, `fh-img-gallery-building`, `fh-img-gallery-item`, `fh-building-profile`, `fh-item-profile`).
 

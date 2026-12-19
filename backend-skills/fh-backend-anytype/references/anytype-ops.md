@@ -64,3 +64,34 @@ Columns cannot be set as a list, and a new column is always appended at the end.
  {"op": "update_view", "view": "<id>", "columns": {"fh_datei": {"hidden": false}}}]
 ```
 - `set.columns` is refused; columns go through the op's `columns` channel, keyed by property key (`hidden`, `width`, `align`, `aggregation`; `null` removes).
+
+## Images in columns with captions (chapter "Reference images")
+Read the row id with `get-object` (`outline=true`), then the image file ids with `get-object` and `block=<row id>`. Replace the whole row, with `expected_etag`:
+```json
+{"op": "replace_subtree", "id": "<row id>", "blocks": [
+  {"type": "row"},
+  {"type": "column", "relative_indent": 1},
+  {"type": "image", "object_id": "<file id>", "relative_indent": 2},
+  {"type": "paragraph", "text": "Full body front", "align": "center", "relative_indent": 2},
+  {"type": "column", "relative_indent": 1},
+  {"type": "image", "object_id": "<file id>", "relative_indent": 2},
+  {"type": "paragraph", "text": "Full body side", "align": "center", "relative_indent": 2}
+]}
+```
+- `object_id` of an image block is the **file** id, not the Image object id.
+- Only add a caption below an existing image: `{"op": "insert_blocks", "after": "<image block id>", "blocks": [{"type": "paragraph", "text": "front", "align": "center"}]}` (lands in the same column).
+- To swap an image: `{"op": "update_block", "id": "<image block id>", "set": {"object_id": "<new file id>"}}`.
+
+## Set a select or a relation on an object
+```json
+{"op": "set_properties", "set": {"fh_ansicht": ["Head front"], "fh_erstellt_mit": ["<PA id>"]}}
+```
+- Select values are lists of option names; an unknown name is refused unless `create_missing_options: true`.
+- A relation value replaces the whole list: read it first and send all ids.
+
+## Find objects with an empty property
+`search-space` with `filter`, values in double quotes:
+```
+fh_bildart = "Reference image" AND fh_ansicht IS EMPTY
+```
+- Use the option names as they are in the space. Brackets and unquoted values are refused.

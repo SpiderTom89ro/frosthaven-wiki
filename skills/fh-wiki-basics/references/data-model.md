@@ -17,6 +17,7 @@ Names here describe concepts. In an existing space, use the names that exist the
 | Class | 🧙 | Profile Class | fh-class-profile |
 | Character | 🧝 | Profile Character | fh-character-profile |
 | Item | 🗡️ | Profile Item | fh-item-profile |
+| Monster | 👹 | Profile Monster | fh-monster-profile |
 | Player | 👤 | Profile Player | fh-character-profile |
 | Play Session | 🎲 | Profile Play Session | fh-session-log |
 | Source | 📚 | Profile Source | fh-source-import |
@@ -68,10 +69,11 @@ Cause and effect use fixed verb pairs with both directions. Long, descriptive na
 | Belongs to race | Contains NPCs / Contains characters / Contains classes |
 | Belongs to class | Contains characters |
 | Carried by (item → character) | Equipment |
-| Depicts (image → scenario, event, building, NPC, faction, location, race, character, player) | Depicted in |
+| Depicts (image → scenario, event, building, item, NPC, faction, location, race, character, player, monster) | Depicted in |
 | Concerns (annals entry → scenario, event, building, NPC, faction, location, character) | In the annals |
-| Prompt attributes for (prompt attributes → race, faction, NPC, character, location, building, item; exactly one) | Has prompt attributes |
-| Reference image (prompt attributes → image; for an item the file of its gallery image) | Reference image for |
+| Prompt attributes for (prompt attributes → race, faction, NPC, character, player, monster, location, building, item; exactly one) | Has prompt attributes |
+| Reference image (prompt attributes → generated reference images) | Reference image for |
+| Created with (image → every prompt attributes used) | Used in images |
 
 - **Mentions** lists every NPC, faction, location and race the group meets or hears of in a scenario, event or building, not only the first time. For scenarios, every location in Takes place in is also in Mentions.
 - **Takes place in** names only the concrete location(s) where the scenario is played, never their parent locations (the hierarchy lives in Located in).
@@ -96,7 +98,8 @@ The full list of properties per type (format, area, targets, reverse, select opt
 - Player pages show the player's photo as the first block and in an Image object (Depicts ↔ Depicted in); there is no Gallery image property on players.
 - **Covers** of pages, queries and collections are never added as a content block. Whether Claude can set them or the user sets them in the app is in the backend skill.
 - Which image kind goes on which type, sizes and how to create them: `image-skills/fh-img-basics/references/image-catalog.md`.
-- **Prompt Attributes** hold the fixed look of races, factions, NPCs, characters, locations, buildings and items for generated images. They are working objects for image generation, not wiki content; the page "Image generation" under the administration page lists them (`fh-prompt-attributes`).
+- **Monster** is one monster type the group has fought (not a single figure); named opponents are NPCs. Monsters link to the scenarios they appear in (Mentions ↔ Mentioned in).
+- **Prompt Attributes** hold the fixed look of races, factions, NPCs, characters, players, monsters, locations, buildings and items for generated images: paragraph, Short version, Scope, Valid from and generated reference images per view. Images are put together from them in layers (race + faction + personal + items of the week, `fh-img-basics/references/consistency.md`). They are working objects for image generation, not wiki content; the page "Image generation" under the administration page lists them (`fh-prompt-attributes`).
 
 ## Key pages and views
 - **Home page** (❄️) for the campaign.

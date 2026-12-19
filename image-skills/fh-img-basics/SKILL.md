@@ -8,6 +8,7 @@ description: Core rules for creating images for a Frosthaven campaign wiki - ima
 Load `fh-wiki-basics` first (read the state first, spoiler rules, working style). This skill adds what is specific to images. Every `fh-img-*` skill loads it.
 
 Reference files in this skill:
+- `references/consistency.md`: **read before every prompt with named figures, items, buildings or a place:** week and weather, cast list, state at week N, layer model, choice of reference images, what to record.
 - `references/style-guide.md`: **the central visual style.** Every generated image is built from it. To change the look of all future images (painting style, clothing, mood, light, palette), change this file.
 - `references/image-catalog.md`: which image kind belongs to which object, its size, source, skill and where it is placed.
 - `references/cover-prompts.md`: the motif of every cover image.
@@ -16,6 +17,8 @@ Reference files in this skill:
 - Look for an image generation tool (for example `generate_image` and `edit_image` of an image MCP server). Load deferred tools with ToolSearch before deciding.
 - **Generation tool missing:** say so. The kinds that only download and crop (scenario stickers, building cards, item cards, class mats, class icons) still work; generated kinds wait.
 - **Editing tool** (an image as input): needed to extend backgrounds (outpainting) and for character pictures. Without it, use the fallbacks in section 5.
+- **Model and size:** use the best image model available; the project instructions name it. Ask for 2K (`image_size` "2K", `aspect_ratio` "16:9" gives 2720×1530) where the tool supports it, then scale down to the target size.
+- **Several input images:** if the editing tool takes a list (`image_urls`, up to 14), pass every reference as its own image, as a local file path in full size. Otherwise one reference sheet (`consistency.md`, section 5).
 - Generators rarely return the target size. Always post-process (section 5).
 
 ## 2. Image kinds
@@ -31,22 +34,22 @@ Per object type: `references/image-catalog.md`. Placing: `fh-img-place`. Overvie
 ## 3. Building a prompt
 A prompt is put together from four parts, in this order:
 1. **Base style:** the base style block from `style-guide.md`, word for word.
-2. **Motif:** the frame for the image kind from `style-guide.md` (section "Variants"), filled with what the wiki says: the object's page, its Sources, linked objects (location, faction, race). Every race, faction, NPC, character, location or building in the image is described by its **Prompt Attributes**, copied word for word (see below).
+2. **Motif:** the frame for the image kind from `style-guide.md` (section "Variants"), filled with what the wiki says: the object's page, its Sources, linked objects (location, faction, race). Every named figure, item, building or place in the image is described by its **Prompt Attributes**, put together as `consistency.md` says (layer model, state at week N). Weather from season and region (`style-guide.md`, section 3).
 3. **Palette:** the palette line from `style-guide.md`, adapted to the motif if useful.
 4. **Composition:** aspect ratio, where the subject sits (keep it inside the crop-safe area of the image kind), and the negative line ("no text, no lettering, no logos, no watermark, no frame").
 
 - Write prompts in English. Game names stay English.
 - The motif uses only what the group knows (spoiler rules). Story facts are never invented. Visual details such as weather, light and pose may be chosen freely within the style.
 ### Prompt Attributes: same look in every image
-Each race, faction, NPC, character, location and building has one fixed English description of its look, the **Prompt Attributes** object (`skills/fh-prompt-attributes`). It keeps things looking the same across all images.
-- **Before writing a prompt,** list every named object that will be visible. Read its Prompt Attributes. If it has none, write them first (rules in `fh-prompt-attributes`), also when the object appears for the first time in a group picture or on a cover; show them with the prompt.
-- **Copy attributes_for_prompt word for word** into the motif. Do not paraphrase, shorten or "improve" it in the prompt. If it seems wrong, change the Prompt Attributes object first (with a History line).
-- **After approval:** save new Prompt Attributes, set the Reference image if this is the first good image, and add the image to the object's Image objects as usual.
-- **Reference images:** if a person already has an approved portrait, use the edit tool with a small reference sheet of the existing portraits (as in `fh-img-gallery-character`) for every later image that shows them, especially group pictures.
-- **Order in batch runs:** race → NPC → faction → character; locations and buildings before covers. Single pictures come before group pictures, so the group picture can use their references.
+Each race, faction, NPC, character, player, monster, location, building and item has one fixed English description of its look, the **Prompt Attributes** object (`skills/fh-prompt-attributes`), with a Short version, a Scope and generated reference images. It keeps things looking the same across all images.
+- **Before writing a prompt,** follow `references/consistency.md`: cast list, state at week N, layer model, reference images per view. A missing PA is written first (rules in `fh-prompt-attributes`) and shown with the prompt.
+- **Copy PA texts word for word.** Do not paraphrase, shorten or "improve" them in the prompt. If one seems wrong, change the Prompt Attributes object first (with a History line that keeps the old text).
+- **Reference images** are always the generated ones in the PA's chapter "Reference images" (`fh-img-reference`), chosen by view; never artwork or game material directly.
+- **Order in batch runs:** race → NPC → faction → character; locations and buildings before covers. Single pictures come before group pictures.
 - **Unnamed extras** get no Prompt Attributes; they wear only the markers of their faction.
 - **Check:** the result must match the Prompt Attributes of everyone and everything in it (face, hair, colours, gear, shape). A mismatch is a reason to regenerate.
 
+- Set **Created with** on the Image object (every PA used) together with Time and Location (`consistency.md`, section 6).
 - Save the final prompt: in the "Origin" section of the Image object; for images without an Image object (covers, space icon, portraits) as a text file next to the image (`<file name>.prompt.txt`). This makes later re-generation reproducible.
 
 ## 4. Quality check
@@ -124,3 +127,4 @@ def even_seam(src, dst, near=0.06, ramp=0.25):
 | Cover of a page, query or collection | `fh-img-cover` |
 | Gallery image of a scenario / building / item / location / faction / race / class / character / NPC | `fh-img-gallery-scenario` · `-building` · `-item` · `-location` · `-faction` · `-race` · `-class` · `-character` · `-npc` |
 | Portrait (icon) of a class and its characters | `fh-img-portrait-class-icon` |
+| Reference images of a Prompt Attributes object | `fh-img-reference` |

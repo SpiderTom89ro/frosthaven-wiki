@@ -14,23 +14,23 @@ One property, same meaning on every type that uses it.
 
 | Property | Format | Used on | Targets | Reverse |
 |---|---|---|---|---|
-| Supported by | objects | Scenario, Event, Building, Outpost Phase, NPC, Faction, Location, Race, Class, Item | Source | Supports |
-| Depicted in | objects | Scenario, Event, Building, NPC, Faction, Location, Race, Character, Player | Image | Depicts |
+| Supported by | objects | Scenario, Event, Building, Outpost Phase, NPC, Faction, Location, Race, Class, Item, Monster, Image | Source | Supports |
+| Depicted in | objects | Scenario, Event, Building, NPC, Faction, Location, Race, Character, Player, Monster | Image | Depicts |
 | Happens in | objects | Scenario, Event, Building, Outpost Phase, Annals entry | Week | Includes scenarios / Includes events / Includes buildings / Includes outpost phase / Includes annals entries |
-| Mentioned in | objects | NPC, Faction, Location, Race | Scenario, Event, Building | Mentions |
-| Mentions | objects | Scenario, Event, Building | NPC, Faction, Location, Race | Mentioned in |
+| Mentioned in | objects | NPC, Faction, Location, Race, Monster | Scenario, Event, Building | Mentions |
+| Mentions | objects | Scenario, Event, Building | NPC, Faction, Location, Race, Monster | Mentioned in |
 | Unlocked by | objects | Scenario, Event, Building, Class, Item | Scenario, Event, Building, Class | Unlocks |
 | Unlocks | objects | Scenario, Event, Building, Class | Scenario, Event, Building, Class, Item | Unlocked by |
-| Belongs to race | objects | NPC, Class, Character | Race | Contains NPCs / Contains classes / Contains characters |
-| Belongs to faction | objects | NPC, Character | Faction | Contains NPCs / Contains characters |
+| Belongs to race | objects | NPC, Class, Character, Monster | Race | Contains NPCs / Contains classes / Contains characters |
+| Belongs to faction | objects | NPC, Character, Monster | Faction | Contains NPCs / Contains characters |
 | Contains NPCs | objects | Faction, Race | NPC | Belongs to faction / Belongs to race |
 | Contains characters | objects | Faction, Race, Class | Character | Belongs to faction / Belongs to race / Belongs to class |
 | Played by | objects | Character, Class | Player | Plays (character) · one-sided (class) |
 | Contains play sessions | objects | Scenario, Week, Outpost Phase | Play Session | Contains scenarios / Contains week / Contains outpost phases |
 | Annals No. | number | Annals entry | – | – |
 | In the annals | objects | Scenario, Event, Building, NPC, Faction, Location, Character | Annals entry | Concerns |
-| Gallery image | files | Scenario, Building, NPC, Faction, Location, Race, Class, Character, Item | – | – |
-| Has prompt attributes | objects | Building, NPC, Faction, Location, Race, Character, Item | Prompt Attributes | Prompt attributes for |
+| Gallery image | files | Scenario, Building, NPC, Faction, Location, Race, Class, Character, Item, Monster | – | – |
+| Has prompt attributes | objects | Building, NPC, Faction, Location, Race, Character, Item, Player, Monster | Prompt Attributes | Prompt attributes for |
 | File | files | Source, Image | – | – |
 
 ## Scenario
@@ -176,6 +176,7 @@ Icon 📍 · template "Profile Location"
 | Property | Format | Area | Targets / options | Reverse |
 |---|---|---|---|---|
 | Located in | objects | header | Location | Contains locations |
+| Region | select | header | The Northern Coast · The Southern Part (empty = The Northern Coast) | – |
 | Map coordinate | text | header | – | – |
 | Contains locations | objects | list | Location | Located in |
 | Hosts NPCs | objects | list | NPC | Stays in |
@@ -188,6 +189,8 @@ Icon 📍 · template "Profile Location"
 | Depicted in | objects | list | Image | Depicts |
 | Gallery image | files | hidden | – | – |
 | Has prompt attributes | objects | hidden | Prompt Attributes | Prompt attributes for |
+
+- Region: chooses the weather on generated images (`style-guide.md`, section 3). Set it for every location; a location inside another takes the region of its parent.
 
 Template: H2 Description · text — H2 What happened here · list — H2 Who is here · list — H2 Dangers & features · text — H2 Located in · list — H2 Contains locations · list
 
@@ -265,6 +268,23 @@ Template: H2 Description · text — H2 Origin · text — H2 Carried by · list
 
 Query "Items" over this type: one gallery tab per equipment slot, filtered on Equipment slot, in the order Head · Body · One Hand · Two Hands · Legs · Small Item (card image from Gallery image, fit, sorted by Item No.), then a last tab "Table" with all items (Item No., Name, Equipment slot, Known since, Carried by, Unlocked by), as a sidebar widget directly below Characters.
 
+## Monster
+Icon 👹 · template "Profile Monster" · object name: English monster name from the game
+
+One monster type the group has fought (`fh-monster-profile`). No widget.
+
+| Property | Format | Area | Targets / options | Reverse |
+|---|---|---|---|---|
+| Belongs to race | objects | header | Race | – |
+| Belongs to faction | objects | header | Faction | – |
+| Mentioned in | objects | list | Scenario, Event, Building | Mentions |
+| Supported by | objects | list | Source | Supports |
+| Depicted in | objects | list | Image | Depicts |
+| Gallery image | files | hidden | – | – |
+| Has prompt attributes | objects | hidden | Prompt Attributes | Prompt attributes for |
+
+Template: image (monster artwork) — text (**At a glance:** one sentence) — H2 Appearance · text — H2 Encounters · list — H2 Sources · list
+
 ## Player
 Icon 👤 · template "Profile Player" · no properties under the title
 
@@ -273,6 +293,7 @@ Icon 👤 · template "Profile Player" · no properties under the title
 | Plays | objects | list | Character | Played by |
 | Participates in | objects | list | Play Session | Participants |
 | Depicted in | objects | list | Image | Depicts |
+| Has prompt attributes | objects | hidden | Prompt Attributes | Prompt attributes for |
 
 Template: callout photo placeholder — H2 Played characters · table (Character · Class · From week · To week · Status) — query "Absent from play sessions" (no heading; table view "List" with Name, Date, Contains week, sorted by Date; filter Participants does not contain this player) — text note on setting the filter, if the wiki tool cannot filter on "this page"
 
@@ -327,32 +348,41 @@ The fixed look of one object on generated images: a short English paragraph that
 
 | Property | Format | Area | Targets / options | Reverse |
 |---|---|---|---|---|
-| Prompt attributes for | objects | header | exactly one Race, Faction, NPC, Character, Location, Building or Item | Has prompt attributes |
-| Prompt attributes for type | select | header | Race · Faction · NPC · Character · Location · Building · Item (the type of the target; needed because views cannot filter by target type) | – |
-| attributes_for_prompt | text | list | English, about 60 words at most | – |
-| Reference image | objects | list | Image; for an Item the file of its Gallery image (items have no Image objects) | Reference image for (not set on a file) |
+| Prompt attributes for | objects | header | exactly one Race, Faction, NPC, Character, Player, Monster, Location, Building or Item | Has prompt attributes |
+| Prompt attributes for type | select | header | Race · Faction · NPC · Character · Player · Monster · Location · Building · Item (the type of the target; needed because views cannot filter by target type) | – |
+| Valid from | objects | header | Week (from when the current text applies; empty = from the start) | – |
+| attributes_for_prompt | text | list | English, about 60 words at most; only what is personal (no race or faction text) | – |
+| Short version | text | list | English, one sentence of about 25 words | – |
+| Scope | text | list | what may vary and what never appears | – |
+| Reference image | objects | list | the generated reference images (Image objects, Image type Reference image), in chapter order | Reference image for |
+| Used in images | objects | list | Image | Created with |
 
-Template: H2 Description for prompt · property block `attributes_for_prompt` (editable in place) · text (italic note on the content per type) — H2 Origin · text — H2 History · list — H2 Deviating images (to do) · list — H2 Deviating images (kept) · list
+Template: H2 Description for prompt · property block `attributes_for_prompt` · H3 Short version · property block · H3 Scope · property block — H2 Origin · text — H2 Reference images · row of columns (image + centred caption with the view) — H2 History · list (old text word for word on every change of the text) — H2 Deviating images (to do) · list — H2 Deviating images (kept) · list
 
-Query "Prompt Attributes" over this type: one table view per value of "Prompt attributes for type" (Races, Factions, NPCs, Characters, Locations, Buildings, Items) (Name, Prompt attributes for, attributes_for_prompt, Reference image; wrapped text), embedded on the page "Image generation" under the administration page. The embedded block keeps its own tabs: a new tab must be added both to the query and to the block on the page.
+Query "Prompt Attributes" over this type: one table view per value of "Prompt attributes for type" (Races, Factions, NPCs, Characters, Players, Monsters, Locations, Buildings, Items) (Name, Prompt attributes for, Short version, Scope, attributes_for_prompt, Reference image; wrapped text), embedded on the page "Image generation" under the administration page. The embedded block keeps its own tabs: a new tab must be added both to the query and to the block on the page.
 
 ## Image
 Icon 🖼️ · template "Profile Image"
 
 | Property | Format | Area | Targets / options | Reverse |
 |---|---|---|---|---|
-| Image type | select | header (before Depicts) | Scenario illustration · Building illustration · Item illustration · Class artwork · Monster artwork · Location image · NPC portrait · Race image · Faction image · Character image · Player photo | – |
+| Image type | select | header (before Depicts) | Scenario illustration · Scenario scene · Building illustration · Item illustration · Class artwork · Monster artwork · Location image · NPC portrait · Race image · Faction image · Character image · Player photo · Reference image | – |
+| View | select | header (after Image type; only for Reference image) | Full body front · Full body side · Full body back · Head front · Head side · Base clothing front · Base clothing side · Base clothing back · Whole | – |
 | AI generated | checkbox | header (after Image type) | – | – |
-| Depicts | objects | header | Scenario, Event, Building, Item, NPC, Faction, Location, Race, Character, Player | Depicted in |
+| Depicts | objects | header | Scenario, Event, Building, Item, NPC, Faction, Location, Race, Character, Player, Monster | Depicted in |
 | Location | objects | header | Location | – |
 | Time | objects | header | Week | – |
 | File | files | list | – | – |
 | Reference image for | objects | list | Prompt Attributes | Reference image |
+| Created with | objects | list | Prompt Attributes (every PA used for the prompt) | Used in images |
+| Supported by | objects | list | Source (the text a scenario scene shows) | Supports |
 | Used in | objects | list | any | – |
 
 - Location: where the image takes place. An image of a location has it in Depicts and in Location. Building images get the outpost's location (Frosthaven); scenario images get the scenario's location ("Takes place in"). Never invent locations; leave it empty if the scenario has none.
 - Time: the week in which the scene happens. Usually empty; set it only when the image shows a specific moment of the campaign (e.g. players with their characters at the start = week 0).
 - Used in: every place in the wiki where the image appears, also as the section "Used in" between "What it shows" and "Origin": one line per use, "@object – Top image / Gallery image / Reference image"; if unused: "Not used anywhere in the wiki yet." Keep property and section in step.
+- Scenario scene: one generated picture per scenario with all characters at a moment from the scenario book and the sections read; it is the scenario's top image, the sticker stays its Gallery image.
+- View and Created with: see `fh-img-reference` and `fh-img-basics/references/consistency.md`.
 - AI generated: checked when the image was made by an image generator (with or without a reference image), unchecked for game material (also when only cut out) and photos.
 - The query "Images" shows the columns Name · Depicts · Location · Time · File · Image type · AI generated · Used in.
 
