@@ -57,6 +57,6 @@ Name every input in the prompt by number and content.
 ## 6. Place
 - Upload; **Image object** "<Image prefix> – <scenario title> (Scene)": Image type **Scenario scene**, AI generated, **Depicts** → the scenario and every character (and named NPC) visible, **Location**, **Time**, **Created with** → every PA used, **Supported by** → the Sources the moment comes from. Content: image, "What it shows" (the moment in one sentence), "Used in", "Origin" (cast list and final prompt).
 - **Top of the scenario page:** the scene as the first block (replace the sticker block there if there is one). The hidden Gallery image stays the sticker.
-- **Chronicle:** also place the scene in the chapter of the chronicle page that tells this scenario (`fh-chronicle`): place the scene in the chapter's row following the layout rule in `fh-chronicle` (section 2). Never full width.
+- **Chronicle:** also place the scene in the chapter of the chronicle page that tells this scenario, in the chapter's row following the layout rule in `fh-chronicle` (section 2). Never full width.
 - **Replacing a scene:** move the old file to the discard folder, upload the new one, then swap the file in every image block (scenario top, chronicle row, Image object) with `update_block` and set the Image object's File to the new file. Keep the Image object.
 - Used in: "@scenario – top image" and "@chronicle – chapter <title>". Check Depicted in on every depicted object.
