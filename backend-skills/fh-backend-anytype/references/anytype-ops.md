@@ -47,6 +47,7 @@ Short, tested examples of the edit calls this plugin uses most. Use them instead
 ```json
 {"op": "update_view", "view": "<view id>", "set": {"name": "Played weeks", "filter": "fh_wochen_status != \"upcoming\""}}
 ```
+- Several select options: `fh_bildart IN ("A", "B")` with round brackets; square brackets are refused.
 
 ## Add a view (tab) as a copy of another
 ```json
@@ -64,6 +65,8 @@ Columns cannot be set as a list, and a new column is always appended at the end.
  {"op": "update_view", "view": "<id>", "columns": {"fh_datei": {"hidden": false}}}]
 ```
 - `set.columns` is refused; columns go through the op's `columns` channel, keyed by property key (`hidden`, `width`, `align`, `aggregation`; `null` removes).
+- One column key per op: several keys in one `columns` map are applied in alphabetical order, not in the order sent.
+- A tab from scratch: `insert_view` without `copy_from` shows every listed property; remove them all with `null`, then append the wanted ones, one op each. Properties not yet in the query's list are added by appending their column.
 
 ## Images in columns with captions (chapter "Reference images")
 Read the row id with `get-object` (`outline=true`), then the image file ids with `get-object` and `block=<row id>`. Replace the whole row, with `expected_etag`:

@@ -18,6 +18,8 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 - Equipment history: items that leave a character stay in the Equipment section and in Carried by on the item with "given away in Week m"; the properties hold only current owners (`fh-character-profile`, `fh-item-profile`, `fh-outpost-phase-profile`, `fh-session-log`, `schema.md`).
 - `anytype-ops.md`: images in columns with captions, setting selects and relations, searching for empty properties.
 - Image: select **Image type** (11 options from Scenario illustration to Player photo) and checkbox **AI generated**, relation **Used in** with a matching section "Used in" between "What it shows" and "Origin"; query "Images" shows both columns (`schema.md`, `schema-mapping.md`, `fh-img-place`).
+- Query "Images" with six table tabs by Image type (`schema.md`, `data-model.md`).
+- `anytype-ops.md`: column order (one key per op), building a tab from scratch, `IN` filters for select options.
 
 ### Changed
 - Gallery skills (character, NPC, faction, race, location) and `fh-img-cover` follow `consistency.md`: layer model, reference images as input images, weather by region and season, Created with / Time / Location. The character gallery image uses the reference images of character and player instead of a hand-made sheet; the Buddy variant keeps sunshine but the ground follows the season.
@@ -32,6 +34,9 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 - `fh-session-log`: calendar instructions in sections and cards read are now collected (section, target week, origin, Source), written into the target week and checked at the end; new rows in Touched objects, report and plan template.
 - `fh-week-profile`: "Future weeks" now explains how to compute the target week, season and year, and how to add or remove a calendar entry without duplicates.
 - Chronicle layout rule in `fh-chronicle`: paragraphs beside or below the scene image, image column width from a fill ratio, double tile for short chapters, alternating image sides, never filler text; `fh-img-scenario-scene` refers to it; Anytype recipes in `anytype-ops.md` (column width not settable via API).
+
+### Fixed
+- `data-model.md` no longer says that items have no Image objects.
 
 ## [0.5.0] – 2026-12-18
 ### Added
