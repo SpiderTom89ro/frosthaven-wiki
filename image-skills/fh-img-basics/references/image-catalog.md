@@ -1,6 +1,6 @@
 # Image catalog
 
-Which image goes where. `fh-img-plan` uses this table to find missing images; `fh-img-place` uses it to place a finished one. Every generated image that shows a race, faction, NPC, character, location or building uses its **Prompt Attributes** (`fh-img-basics`, section 3). Type and property names are concepts (see `fh-wiki-basics/references/data-model.md`); use the names in the space.
+Which image goes where. `fh-img-plan` uses this table to find missing images; `fh-img-place` uses it to place a finished one. Every generated image that shows a race, faction, NPC, character, player, monster, location, building or item uses its **Prompt Attributes** and reference images (`fh-img-basics/references/consistency.md`). Type and property names are concepts (see `fh-wiki-basics/references/data-model.md`); use the names in the space.
 
 ## Space icon
 | Target | Size | How | Source | Skill | Placement |
@@ -25,11 +25,22 @@ How to tell whether a cover is set: backend skill (Anytype: `get-object` returns
 | Faction | generate (Group) | descriptions from the Sources, known NPCs of the faction | several people, so it reads as a group | `fh-img-gallery-faction` |
 | Race | generate (Portrait) | Sources, character mat backs, general appearance descriptions from the internet | two people, always a man and a woman (woman about half a head shorter, no exaggerated gender features); heads and upper bodies | `fh-img-gallery-race` |
 | Class | download the character mat (front), crop | worldhaven character mats | crop so that head and upper body show; only starting or unlocked classes | `fh-img-gallery-class` |
-| Character | new scene painted from the character art and a photo of the player | worldhaven character mat (front); player photo from the space or from the user | the character and the player, arms around each other's shoulders, laughing into the camera, sunny winter setting; heads and upper bodies; photo only with the player's consent | `fh-img-gallery-character` |
+| Character | new scene painted from the reference images of the character and the player | reference images of both Prompt Attributes (from the character mat and the player's photo) | the character and the player, arms around each other's shoulders, laughing into the camera, sunshine, ground by season and region; items of the week; photo only with the player's consent | `fh-img-gallery-character` |
 | NPC | generate (Portrait) | descriptions from the Sources and the internet | one person; head and upper body | `fh-img-gallery-npc` |
+| Monster | download the monster artwork, unchanged | worldhaven monster artwork | only monsters the group has fought; also the top block | `fh-monster-profile` |
 | Item | download the item card, cut out the item art against a blank parchment template, centre it on a flat #EAEAEA background | worldhaven (item cards, front) | only items the group knows; Gallery image property and Image object (Item illustration); the first block of the page shows the full card | `fh-img-gallery-item` |
 
 Play sessions, weeks, events and sources get no Gallery image.
+
+## Scenario scenes
+| Target | Size | How | Rules | Skill | Placement |
+|---|---|---|---|---|---|
+| Scenario (won or lost) | 1600×900 | generate (Action) from the Prompt Attributes and reference images of all characters who fought, monsters and NPCs of the moment, the location | one per scenario; moment only from the Scenario Book and sections read; weather by region and season of its week | `fh-img-scenario-scene` | **top block** of the scenario page; Image object (Image type Scenario scene, Depicts scenario + characters); the Gallery image stays the sticker |
+
+## Reference images
+| Target | Size | How | Rules | Skill | Placement |
+|---|---|---|---|---|---|
+| Prompt Attributes (race, NPC, character, player, monster, building, item) | 2K 16:9 sheet, cut per view | generate, never artwork | views per type, flat light-grey background, no larger objects on persons and monsters, no weather | `fh-img-reference` | chapter "Reference images" of the PA (captioned); Image objects with Image type Reference image and View |
 
 ## Player photos
 | Type | How | Source | Rules | Placement |

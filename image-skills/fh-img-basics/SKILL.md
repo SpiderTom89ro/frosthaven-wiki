@@ -28,6 +28,8 @@ Reference files in this skill:
 | Cover | 2400×480 | 5:1 | cover of a page, query or collection, **set by the user in the app** unless the backend can set it | `fh-img-cover` |
 | Gallery image | 1600×900 | 16:9 | Gallery image property, Image object, top of page where the data model says so | `fh-img-gallery-<type>` |
 | Portrait | 1024×1024 | 1:1 | object icon | `fh-img-portrait-class-icon` |
+| Scenario scene | 1600×900 | 16:9 | top block of the scenario page, Image object | `fh-img-scenario-scene` |
+| Reference image | cut from a 2K 16:9 sheet | – | chapter "Reference images" of the Prompt Attributes | `fh-img-reference` |
 
 Per object type: `references/image-catalog.md`. Placing: `fh-img-place`. Overview and batch runs: `fh-img-plan`.
 

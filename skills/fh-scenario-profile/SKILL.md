@@ -12,13 +12,14 @@ Load `fh-wiki-basics` first.
 - **Scenario No.:** number (4B → 4).
 - **Status:** unlocked · running · won · lost · locked. Default after play: **won**, unless the user says otherwise.
 - **Takes place in:** the concrete location(s), never their parent locations (reverse: Setting of).
-- **Mentions:** every NPC, faction, location and race the group meets or hears of in it, not only the first time (reverse: Mentioned in). Every location in Takes place in is listed here as well.
+- **Mentions:** every NPC, faction, location, race and **monster type** the group meets or hears of in it, not only the first time (reverse: Mentioned in). Every location in Takes place in is listed here as well. Monster types the group fought get a Monster page (`fh-monster-profile`).
 - **Happens in:** week.
 - **Fought by:** the characters who fought in it (reverse of "Fights in").
 - Causal relations, both directions: Unlocked by / Unlocks (scenarios, events, buildings, classes), Locked by / Locks.
 - **Supported by:** sources (Scenario Book pages, sections read).
 - **Depicted in:** Image objects that show it (reverse of "Depicts").
-- **Gallery image:** if an image exists (see `fh-img-gallery-scenario`).
+- **Gallery image:** the scenario sticker (see `fh-img-gallery-scenario`).
+- **Top of the page:** the **Scenario scene** once the scenario is won or lost (`fh-img-scenario-scene`); until then the sticker.
 
 ## Sections
 1. **Starting situation:** why the group goes there, in prose.
@@ -40,4 +41,5 @@ A scenario in progress fills only what has happened so far. Name the current poi
 
 ## Also update
 - The scenario flowchart and the Scenarios page if they are not automatic queries.
-- The week ("Scenarios this week"), the location ("What happened here"), mentioned NPCs, factions, locations and races ("Mentioned in").
+- The week ("Scenarios this week"), the location ("What happened here"), mentioned NPCs, factions, locations, races and monsters ("Mentioned in").
+- After the scenario is won or lost: offer the Scenario scene (`fh-img-scenario-scene`).

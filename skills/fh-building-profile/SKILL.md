@@ -21,7 +21,7 @@ Load `fh-wiki-basics` first.
 
 ## Sections
 1. **What it does:** what the building means for the outpost and its people, told in narrative style. No game-mechanics terms (no Downtime, Building Operations, levels, prosperity, item numbers, resource costs). Base it on the card of the level built, but tell it as a story.
-2. **Upgrade history:** a list "Week <n>: built / upgraded to level x", each week linked.
+2. **Upgrade history:** a list "Week <n>: built / upgraded to level x", each week linked. Image skills read it to know the level of week N (`fh-img-basics/references/consistency.md`, section 3).
 3. **Damage & repairs:** attacks, damage, repairs, with weeks.
 4. **People & stories:** NPCs tied to the building and story moments, with links.
 5. **Sources:** the building card plus sections read when building, each as a mention; must match Supported by.
@@ -34,4 +34,4 @@ Load `fh-wiki-basics` first.
 - The week's construction step.
 - Unlocked classes (`fh-class-profile`, status "Unlocked") and mentioned NPCs ("Mentioned in").
 - **Items:** when a building that makes items (e.g. Craftsman, Alchemist) is built or upgraded, add the items it makes available as Item objects (`fh-item-profile`): Unlocked by → the building, Known since → the week.
-- **Prompt Attributes:** after construction or an upgrade, update the building's Prompt Attributes from the card of the new level (`fh-img-gallery-building`, section 4; `fh-prompt-attributes`).
+- **Prompt Attributes:** after construction or an upgrade, update the building's Prompt Attributes from the card of the new level (`fh-img-gallery-building`, section 4; `fh-prompt-attributes`): the old paragraph and Short version go word for word into a History line ("until Week n: level x"), **Valid from** → the week of the upgrade, and new reference images of the new level (`fh-img-reference`); the old ones move to the discarded folder, their Image objects stay with a note in Origin.

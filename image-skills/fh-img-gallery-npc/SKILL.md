@@ -14,11 +14,12 @@ Load `fh-wiki-basics` and `fh-img-basics` first.
 - The NPC page (appearance, role, what we know), its Sources, its faction and race, where it stays.
 - If the NPC is a known figure of the game world, general published descriptions of their appearance may be added (appearance only).
 - Race unknown: hide it (hood, shadow, helmet) instead of choosing one.
-- **Prompt Attributes** (`skills/fh-prompt-attributes`): read those of the NPC, its race and its faction. Missing ones are written now, from what this step collected, and saved after the image is approved. The NPC's paragraph starts with the race's look and uses the faction's markers.
+- **Consistency:** follow `fh-img-basics/references/consistency.md` (week, location and region, cast list, layer model). Prompt Attributes (`skills/fh-prompt-attributes`) of the NPC, its race and its faction; missing ones are written now, from what this step collected, and saved after the image is approved. The NPC's paragraph holds only what is personal; race and faction come in as their Short versions.
+- **Input images:** the NPC's reference image **Head front** or **Full body front** (by framing); none yet: the race's reference image of the matching sex, and create the NPC's references after approval (`fh-img-reference`).
 
 ## 2. Prompt
 - Base style + variant **Portrait**: one person, head and upper body, three-quarter view, expression that fits the role and the relationship to the group.
-- The NPC's **attributes_for_prompt word for word** (face, clothing, gear); nothing in the prompt may contradict it. Background softly out of focus: where the NPC is usually met. Palette, composition 16:9 with the face in the upper half; negative line.
+- The figure by the layer model, PA texts **word for word**; nothing in the prompt may contradict them. Background softly out of focus: where the NPC is usually met; weather by its region and the season of the week. Palette, composition 16:9 with the face in the upper half; negative line.
 
 ## 3. Create
 - Generate, check (exactly one person, head and upper body, matches the Prompt Attributes, no text), regenerate at most twice.
@@ -26,4 +27,4 @@ Load `fh-wiki-basics` and `fh-img-basics` first.
 - Save as `NPC_<name>_Gallery.png` (or the prefix the project folder uses).
 
 ## 4. Place
-- `fh-img-place`, kind Gallery image (Image object "Depicts" the NPC). The NPC's icon stays the type emoji; never set the portrait as icon.
+- `fh-img-place`, kind Gallery image (Image object "Depicts" the NPC; Created with, Time and Location as in `consistency.md`, section 6). The NPC's icon stays the type emoji; never set the portrait as icon.

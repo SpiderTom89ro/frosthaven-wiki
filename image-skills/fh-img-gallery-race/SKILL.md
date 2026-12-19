@@ -13,13 +13,14 @@ Load `fh-wiki-basics` and `fh-img-basics` first.
 ## 1. Collect the description
 - The race page, its Sources, the backs of character mats of that race, known NPCs and characters of the race.
 - If needed, general published descriptions of the race's appearance from the internet (appearance only: build, skin, horns, fur, eyes, typical clothing; no plot).
-- The race block of the prompt is the race's **attributes_for_prompt**, copied word for word. If the race has no Prompt Attributes yet, write them now from the points above (`skills/fh-prompt-attributes`) and save them after the image is approved.
+- The race block of the prompt is the race's **attributes_for_prompt**, copied word for word, within its **Scope** (`fh-img-basics/references/consistency.md`, section 4). If the race has no Prompt Attributes yet, write them now from the points above (`skills/fh-prompt-attributes`) and save them after the image is approved.
+- **Input images:** the race's reference images **Man front** and **Woman front** (View Full body front), if they exist.
 
 ## 2. Prompt
 - Base style + variant **Portrait** with two people: "Two <race> side by side, a man and a woman, the woman about half a head shorter than the man, heads and upper bodies, three-quarter view, <race block>, clothing and gear typical of their people."
 - **Every race:** one man and one woman; the woman about half a head shorter.
 - Do not stress masculine or feminine features. Many races show little visible difference between the sexes (e.g. Harrower); the race's look from the sources comes first. What matters is two clearly separate people; the height difference is enough to tell them apart.
-- Background softly out of focus: the race's home region if known, otherwise a snowy outpost. Palette, composition 16:9 with both faces in the upper half; negative line.
+- Background softly out of focus: the race's home region if known, otherwise the outpost; weather by its region and the season of the current week (`style-guide.md`, section 3). Palette, composition 16:9 with both faces in the upper half; negative line.
 
 ## 3. Create
 - Generate, check (exactly two people, the woman about half a head shorter, heads and upper bodies visible, race traits right, matching the Prompt Attributes and not distorted by gender features, no text), regenerate at most twice.
@@ -27,4 +28,4 @@ Load `fh-wiki-basics` and `fh-img-basics` first.
 - Save as `Race_<name>_Gallery.png` (or the prefix the project folder uses).
 
 ## 4. Place
-- `fh-img-place`, kind Gallery image (Image object "Depicts" the race).
+- `fh-img-place`, kind Gallery image (Image object "Depicts" the race; Created with, Time and Location as in `consistency.md`, section 6).

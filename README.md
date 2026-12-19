@@ -52,6 +52,7 @@ Both extra folders are registered in `.claude-plugin/plugin.json` (`"skills": ["
 | `fh-class-profile` | Class pages. |
 | `fh-character-profile` | Character and player pages. |
 | `fh-item-profile` | Item pages: the items the group knows, since when, where from and who carries them. |
+| `fh-monster-profile` | Monster pages: one per monster type the group has fought, with artwork and Prompt Attributes. |
 | `fh-source-import` | Get book pages, cards and character mats and record them as Source objects. |
 | `fh-admin-page` | Build or refresh the administration page: templates overview, data model (diagrams, relation matrices) and the Image generation page. |
 | `fh-prompt-attributes` | Prompt Attributes: the fixed English look of races, factions, NPCs, characters, locations and buildings, copied word for word into every image prompt so they look the same in all images. |
@@ -83,6 +84,8 @@ Image creation lives in its own folder. The look of every image is defined in on
 | `fh-img-gallery-class` | Class Gallery image cropped from the character mat, 1600×900. |
 | `fh-img-gallery-character` | Character Gallery image: character and player together, 1600×900. |
 | `fh-img-gallery-npc` | NPC Gallery image, generated, one person, 1600×900. |
+| `fh-img-scenario-scene` | Scenario scene: all characters at one moment of a played scenario, top image of the scenario page, 1600×900. |
+| `fh-img-reference` | Generated reference images of a Prompt Attributes object, one view each, captioned in its chapter. Includes `scripts/split_sheet.py`. |
 | `fh-img-portrait-class-icon` | Class icon as portrait of the class and its characters, 1024×1024. |
 
 Image generation needs an image generation tool (and, for some kinds, an image editing tool) connected to Claude. Without one, only the download-based images work.

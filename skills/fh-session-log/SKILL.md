@@ -76,7 +76,7 @@ Use the tables in `references/plan-template.md`. Nothing is written to the wiki 
 | Section read, card or page used | `fh-source-import` |
 | New or changed NPC, faction, location, race, class | matching profile skill |
 | Character progress (items, masteries, milestones) | `fh-character-profile` |
-| Item bought, crafted, brewed, found or passed on | `fh-item-profile` (new item: Known since, Unlocked by; Carried by ↔ Equipment), plus the outpost phase's Downtime step |
+| Item bought, crafted, brewed, found, sold, used up or passed on | `fh-item-profile` (new item: Known since, Unlocked by; Carried by ↔ Equipment; given away: "given away in Week m" in both lists), plus the outpost phase's Downtime step |
 | Player took part | player page: Participates in |
 
 Maintain both directions of every relation.

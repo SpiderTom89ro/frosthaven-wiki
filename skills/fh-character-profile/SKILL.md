@@ -22,7 +22,7 @@ Normal list: **Belongs to faction** (the party's faction), **Fights in** (scenar
 ## Character sections
 1. **Personal quest:** the quest in your own words, only as far as the player wants it public.
 2. **Level history:** "Level n: Play Session x / Scenario y", with links.
-3. **Equipment:** the character's items as mentions, with the week they were bought, crafted or found if known; must match the Equipment property (`fh-item-profile`).
+3. **Equipment:** one line per item the character ever owned, as a mention: "<item> – bought in Week n" (or crafted, brewed, found, received from …). When the item leaves the character (sold, used up, given to someone, lost), the line stays and gets "– given away in Week m (sold / to <character> / used up)". The **Equipment** property holds only the items owned now. Image skills read this list to know the equipment of week N (`fh-img-basics/references/consistency.md`, section 3).
 4. **Milestones:** perks, achievements, memorable moments.
 5. **Retirement:** when and why, and what it unlocked. Empty until retirement.
 
@@ -40,4 +40,4 @@ Normal list: **Belongs to faction** (the party's faction), **Fights in** (scenar
 
 ## Also update
 - The class (Contains characters, Played by), the party faction, the race's known members.
-- Items: Carried by on each item in Equipment (`fh-item-profile`).
+- Items: Carried by on each item in Equipment (`fh-item-profile`); an item given away is removed from Equipment and Carried by, its line in the Equipment section stays with the week.

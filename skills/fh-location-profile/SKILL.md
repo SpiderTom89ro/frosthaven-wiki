@@ -12,6 +12,7 @@ Load `fh-wiki-basics` first.
 - **Located in** ↔ **Contains locations**: the place hierarchy (e.g. a cave in a region). Both directions.
 - **Mentioned in:** every scenario, event or building in which the location appears or is mentioned, not only the first (reverse: Mentions). Never a source. Every scenario in Setting of is listed here as well.
 - **Map coordinate:** from the world map, if known.
+- **Region:** The Northern Coast (default) or The Southern Part. A location inside another takes the region of its parent. It chooses the weather on generated images (`style-guide.md`, section 3).
 - Reverse links: **Setting of** (scenarios; reverse of Takes place in), **Hosts NPCs** (reverse of Stays in), **Hosts factions** (reverse of Based in), **Home of** (races; reverse of Comes from).
 - **Supported by:** sources.
 - **Depicted in:** Image objects that show it (reverse of "Depicts").
@@ -30,5 +31,5 @@ Load `fh-wiki-basics` first.
 - Broad world regions only with general lore, and only if the user asks.
 
 ## Also update
-- The parent and child locations, scenarios taking place here, the Locations page.
+- The parent and child locations, scenarios taking place here, the Locations page. New location: set Region.
 - **Prompt Attributes:** new information about how the location looks → update its Prompt Attributes, if it has any (`fh-prompt-attributes`, Lifecycle step 2).

@@ -14,15 +14,15 @@ Load `fh-wiki-basics` and `fh-img-basics` first.
 - The faction page (self-image, leaders, attitude), its Sources, its known NPCs and their races, where it is based.
 - Pick shared visual markers: clothing, colours, banners, weapons, the setting they are usually met in.
 - The party's own faction: the players' characters may appear, as they look on their character mats.
-- **Prompt Attributes** (`skills/fh-prompt-attributes`): read those of the faction and of every **named** member who will be visible (NPCs, characters) and their races. Missing ones are written now, from what this step collected, and saved after the image is approved. Unnamed members get none.
-- **Reference sheet:** if visible named members already have approved portraits (Reference image), use the edit tool with a small sheet of those portraits (as in `fh-img-gallery-character`), so they are recognisable.
+- **Consistency:** follow `fh-img-basics/references/consistency.md` (cast list, layer model, state at week N). Prompt Attributes (`skills/fh-prompt-attributes`) of the faction and of every **named** member who will be visible (NPCs, characters) and their races. Missing ones are written now, from what this step collected, and saved after the image is approved. Unnamed members get none.
+- **Input images:** the reference image of every visible named member, view by pose (at most 4 persons, `consistency.md`, section 5), so they are recognisable.
 
 ## 2. Prompt
 - Base style + variant **Group**: three to six members, clearly one group through shared markers; leaders slightly in front.
-- The faction's attributes_for_prompt for the shared markers, and each named member's attributes_for_prompt **word for word**; unnamed members only wear the markers.
-- Background: where the faction is based or met. Weather, palette, composition 16:9 with faces in the upper half; negative line.
-- **Head count:** state the exact total and rule out extras ("exactly N people in total, no extra figure, no child"). Describe a size difference (e.g. a small Quatryl) by naming that figure from the reference sheet ("the hooded figure from the far left, shorter than the others"), not with "very small … in front" alone, which can add a new figure.
-- **With a reference sheet:** ask for a "close group shot from the knees up", the members "in a loose, overlapping cluster", and add "do not line them up like cut-out figures" and "no character lineup" to the negative line. Otherwise the model copies the sheet as a stiff row of figures.
+- The faction's Short version for the shared markers, each named member by the layer model, PA texts **word for word**; unnamed members only wear the markers.
+- Background: where the faction is based or met. Weather by its region and the season of the week, palette, composition 16:9 with faces in the upper half; negative line.
+- **Head count:** state the exact total and rule out extras ("exactly N people in total, no extra figure, no child"). Describe a size difference (e.g. a small Quatryl) by naming that figure from its input image ("the hooded figure from image 2, shorter than the others"), not with "very small … in front" alone, which can add a new figure.
+- **With input images:** ask for a "close group shot from the knees up", the members "in a loose, overlapping cluster", and add "do not line them up like cut-out figures" and "no character lineup" to the negative line. Otherwise the model copies the references as a stiff row of figures.
 
 ## 3. Create
 - Generate, check (exact head count, one continuous scene and no row of cut-out figures, readable as a group, named members match their Prompt Attributes, no text), regenerate at most twice.
@@ -30,4 +30,4 @@ Load `fh-wiki-basics` and `fh-img-basics` first.
 - Save as `Faction_<name>_Gallery.png` (or the prefix the project folder uses).
 
 ## 4. Place
-- `fh-img-place`, kind Gallery image (Image object "Depicts" the faction; first block of the faction page).
+- `fh-img-place`, kind Gallery image (Image object "Depicts" the faction; first block of the faction page; Created with, Time and Location as in `consistency.md`, section 6).

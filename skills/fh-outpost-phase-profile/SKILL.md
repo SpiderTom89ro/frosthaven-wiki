@@ -21,7 +21,7 @@ One section per step, each in short prose with links (plain links in sentences, 
 1. **Passage of time:** the week ticked off, sections due from the calendar (only that something was due, never unread content).
 2. **Outpost event:** which event card and which option; link the Event object. Its details live on the event page (`fh-event-profile`).
 3. **Building operations:** what the buildings did.
-4. **Downtime:** buying, brewing, crafting, enhancing, per character.
+4. **Downtime:** buying, selling, brewing, crafting, enhancing, per character. Items sold or passed on are "given away" in this week (`fh-item-profile`).
 5. **Construction:** what was built, upgraded or repaired; link the buildings and the section read.
 
 Leave a step's placeholder if nothing was recorded; do not guess.

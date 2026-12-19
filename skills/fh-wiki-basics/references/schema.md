@@ -54,7 +54,7 @@ Icon ⚔️ · template "Profile Scenario" · type view sorted by Scenario No.
 | Depicted in | objects | list | Image | Depicts |
 | Gallery image | files | hidden | – | – |
 
-Template: H2 Starting situation · text — H2 Beginning · text — H2 Course · text — H2 Ending · text — H2 Highlights at the table · text — H2 Chest · text — H2 Consequences · list — H2 Sections read · list
+Template: image (Scenario scene, once it exists) — H2 Starting situation · text — H2 Beginning · text — H2 Course · text — H2 Ending · text — H2 Highlights at the table · text — H2 Chest · text — H2 Consequences · list — H2 Sections read · list
 
 ## Event
 Icon ⚡ · template "Profile Event" · type view sorted by Event No.
@@ -246,12 +246,12 @@ Icon 🧝 (or portrait image) · template "Profile Character"
 | Gallery image | files | hidden | – | – |
 | Has prompt attributes | objects | hidden | Prompt Attributes | Prompt attributes for |
 
-Template: H2 Personal quest · text — H2 Level history · list — H2 Equipment · list — H2 Milestones · list — H2 Retirement · text
+Template: H2 Personal quest · text — H2 Level history · list — H2 Equipment · list ("<item> – bought in Week n", later "– given away in Week m"; the property Equipment holds only current items) — H2 Milestones · list — H2 Retirement · text
 
 ## Item
 Icon 🗡️ · template "Profile Item" · default view gallery · type view sorted by Item No. · object name: English item name from the card
 
-One item the group knows (in the supply or owned). No Image objects.
+One item the group knows (in the supply or owned). Its Gallery image has an Image object (Item illustration).
 
 | Property | Format | Area | Targets / options | Reverse |
 |---|---|---|---|---|
