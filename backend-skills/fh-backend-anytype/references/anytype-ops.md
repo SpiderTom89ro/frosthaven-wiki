@@ -82,12 +82,30 @@ Read the row id with `get-object` (`outline=true`), then the image file ids with
 - Only add a caption below an existing image: `{"op": "insert_blocks", "after": "<image block id>", "blocks": [{"type": "paragraph", "text": "front", "align": "center"}]}` (lands in the same column).
 - To swap an image: `{"op": "update_block", "id": "<image block id>", "set": {"object_id": "<new file id>"}}`.
 
+## Put existing text next to an image (two columns)
+Insert a row with a placeholder in the text column, move the paragraphs in, then delete the placeholder (two calls, each with `expected_etag`):
+```json
+[{"op": "insert_blocks", "after": "<block id>", "blocks": [
+  {"type": "row"},
+  {"type": "column", "relative_indent": 1},
+  {"type": "paragraph", "text": "PLACEHOLDER", "relative_indent": 2},
+  {"type": "column", "relative_indent": 1},
+  {"type": "image", "object_id": "<file id>", "align": "center", "relative_indent": 2}]}]
+```
+```json
+[{"op": "move_block", "id": "<paragraph id>", "inside": "<text column id>", "position": "last"},
+ {"op": "delete_block", "id": "<placeholder id>"}]
+```
+- The ids of the new row, columns and placeholder come back in `created_blocks`.
+- `delete_block` and `replace_text` take the block as `id`: `{"op": "replace_text", "id": "<block id>", "find": "…", "replace": "…"}`.
+
 ## Set a select or a relation on an object
 ```json
 {"op": "set_properties", "set": {"fh_ansicht": ["Head front"], "fh_erstellt_mit": ["<PA id>"]}}
 ```
 - Select values are lists of option names; an unknown name is refused unless `create_missing_options: true`.
 - A relation value replaces the whole list: read it first and send all ids.
+- To append to a relation without resending the list: `{"op": "set_properties", "add": {"fh_bild": ["<image object id>"]}}` (`remove` works the same way).
 
 ## Find objects with an empty property
 `search-space` with `filter`, values in double quotes:

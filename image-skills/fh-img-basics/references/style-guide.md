@@ -10,6 +10,12 @@ Prompts are written in English. Game names stay English.
 Optional artist reference (add as a second sentence; drop it if the model refuses or ignores artist names):
 > Inspired by the work of Alexandr Elichev.
 
+## 1a. Painting technique (in every prompt, word for word, after the base style)
+> A realistic digital oil painting like cinematic film concept art; soft blended edges, visible loose brush strokes, natural realistic proportions and anatomy; desaturated, atmospheric colours with depth haze. Absolutely no line art, no ink outlines, no cel shading, no flat colour areas, no comic, cartoon or storybook look.
+
+- Image models drift towards comic ink outlines; this sentence holds the style. The style is set **by text only**: no input image serves as a style template.
+- Label every input image "for identity only; ignore its drawing style and pose".
+
 ## 2. Materials, clothing, equipment
 - Tactile realism: cold-weather survival gear, weathered armor, layered furs, frost-rimed metal, worn leather, hand-forged and patched equipment.
 - Everything looks used: scratches, frost, snow in the folds, breath visible in the cold air.

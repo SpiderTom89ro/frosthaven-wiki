@@ -4,6 +4,9 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 
 ## [Unreleased]
 ### Added
+- `style-guide.md`: section **1a. Painting technique** – a fixed text against comic ink outlines; style is set by text only, input images are for identity only.
+- `fh-img-scenario-scene`: always 16:9; highlights at the table, chest with recognisable content, a wooden sign "<Player>, we miss you" for absent players, perspective-correct scale; regenerate instead of editing; the scene also goes into the chronicle chapter as a two-column row (`fh-chronicle`).
+- `anytype-ops.md`: text next to an image in two columns, `add` for relations, `id` for `delete_block` and `replace_text`.
 - **Consistency for generated images:** new reference `fh-img-basics/references/consistency.md` (week and season, region, cast list, state at week N, layer model race + faction + personal + items, view per pose, base clothing under Body items, up to 14 input images, Created with); `fh-img-basics` points to it.
 - Image skill **`fh-img-reference`** with `scripts/split_sheet.py`: generated reference images per PA type (views, sheets, no larger objects, flat light-grey background), Image objects with **View**, captioned chapter "Reference images".
 - New type **Monster** (👹) with the profile skill `fh-monster-profile`: one page per monster type the group has fought, artwork as top and gallery image, Prompt Attributes, no widget (`schema.md`, `data-model.md`, `schema-mapping.md`).

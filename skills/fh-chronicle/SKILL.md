@@ -22,6 +22,7 @@ Load `fh-wiki-basics` first.
 - One collapsible H2 per week: "Week <n> – <title>" in the wiki language. The title sums up the week in a few words.
 - Under it, one H3 chapter per scenario, event or building, in the order they happened, each with its own short title.
 - A scenario that runs over several play sessions stays one chapter; continue it at its end.
+- A chapter that tells a scenario may show that scenario's **Scenario scene** (`fh-img-scenario-scene`) next to its first paragraphs: two columns, text left, image right, never full width. Keep the row when revising the chapter.
 
 ## 3. Writing style
 - Narrative prose in the wiki language, in your own words, told from the party's point of view (the party's faction name comes from the project instructions).

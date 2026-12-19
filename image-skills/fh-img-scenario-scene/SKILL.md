@@ -1,6 +1,6 @@
 ---
 name: fh-img-scenario-scene
-description: Generate the Scenario scene of a played Frosthaven scenario - one 1600×900 painting of all characters who fought in it at one moment from the Scenario Book and the sections read, built from the Prompt Attributes and reference images of everyone visible - and place it as the top image of the scenario page. Use after a scenario was won or lost, or when a scenario page has no scene yet.
+description: Generate the Scenario scene of a played Frosthaven scenario - one 1600×900 (16:9) painting of all characters who fought in it at one moment from the Scenario Book and the sections read, built from the Prompt Attributes and reference images of everyone visible - and place it as the top image of the scenario page. Use after a scenario was won or lost, or when a scenario page has no scene yet.
 ---
 
 # Scenario scene
@@ -16,6 +16,8 @@ One scene per scenario. It is the **top image** of the scenario page; the scenar
 ## 1. Choose the moment
 - Read the scenario page (Course, Ending, Highlights at the table) and the Sources of the sections read.
 - Propose **one** moment that reads well as a single picture: usually the climax or a highlight the group remembers. Give it in one or two sentences with the source it comes from (Scenario Book page or section).
+- Also picture the **Highlights at the table** that can be shown in the same picture (who strikes the final blow, a remarkable loot, a needless hit on an ally …).
+- **Chest:** if the scenario page has a Chest, show it small against a wall in the background, opened, its content **recognisable at a glance**: a blueprint is an unrolled parchment with a drawing of the item, a found item lies visibly on top.
 - The moment fixes the **Location** (where it happens; one of Takes place in) and the **Time** (the week of the scenario, Happens in). The Location is required.
 
 ## 2. Cast list
@@ -24,6 +26,7 @@ Follow `consistency.md`, sections 2–4, for week N = the scenario's week:
 - **Monsters and NPCs:** those of the moment, from Mentions (monster types and named opponents). Several figures of one monster type are fine; say how many.
 - **Items:** what each character carried in week N (Equipment section with weeks).
 - **Place:** the Location's Prompt Attributes (background line) and Region (weather row).
+- **Absent players:** for every player who missed the scenario, a small rough wooden sign at the image edge with the painted words "<Player>, we miss you". This is the only text allowed in the image.
 - **Show the cast list, the moment and the prompt** to the user before generating.
 
 ## 3. Input images
@@ -38,13 +41,17 @@ Name every input in the prompt by number and content.
 - `style-guide.md` frame with the variant **Action** (or **Still life / scene** for a calm moment such as an arrival or a parley).
 - Focus: the moment, each character in its pose, built by the layer model; monsters and NPCs; "exactly N characters" plus the monster count.
 - Background and weather: the Location's attributes_for_prompt; the weather row of its Region and season.
-- Composition 16:9, all characters' faces readable, nobody cut off at the edges; negative line plus "no character lineup, no collage".
+- Painting technique from `style-guide.md`, section 1a, word for word; every input image labelled "for identity only".
+- **Scale:** large creatures stay perspective-correct in the background too (an Algox is clearly taller than a wall torch).
+- Composition **always 16:9**, all characters' faces readable, nobody cut off at the edges; negative line plus "no character lineup, no collage". With a sign for absent players the negative line says "no text except the words on the wooden sign".
 
 ## 5. Create
-- Generate at 2K 16:9, check against every PA in the cast list (faces, colours, gear, item count, monster look), the head count and the weather. Regenerate at most twice.
+- Generate at 2K with `aspect_ratio` "16:9", check against every PA in the cast list (faces, colours, gear, item count, monster look), the head count, the highlights, the chest, the scale and the weather. Regenerate at most twice.
+- If several things are wrong, regenerate from the corrected prompt instead of editing the finished image; edits barely change composition or figures.
 - Post-process to exactly 1600×900. Save as `Scenario_<no>_<name>_Scene.png` (or the prefix the project folder uses) in the scenarios folder.
 
 ## 6. Place
 - Upload; **Image object** "<Image prefix> – <scenario title> (Scene)": Image type **Scenario scene**, AI generated, **Depicts** → the scenario and every character (and named NPC) visible, **Location**, **Time**, **Created with** → every PA used, **Supported by** → the Sources the moment comes from. Content: image, "What it shows" (the moment in one sentence), "Used in", "Origin" (cast list and final prompt).
 - **Top of the scenario page:** the scene as the first block (replace the sticker block there if there is one). The hidden Gallery image stays the sticker.
-- Used in: "@scenario – top image". Check Depicted in on every depicted object.
+- **Chronicle:** also place the scene in the chapter of the chronicle page that tells this scenario (`fh-chronicle`): a two-column row under the chapter heading, the chapter's first paragraphs in the left column, the scene in the right column. Never full width.
+- Used in: "@scenario – top image" and "@chronicle – chapter <title>". Check Depicted in on every depicted object.
