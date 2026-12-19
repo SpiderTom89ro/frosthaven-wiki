@@ -22,7 +22,12 @@ Load `fh-wiki-basics` first.
 - One collapsible H2 per week: "Week <n> – <title>" in the wiki language. The title sums up the week in a few words.
 - Under it, one H3 chapter per scenario, event or building, in the order they happened, each with its own short title.
 - A scenario that runs over several play sessions stays one chapter; continue it at its end.
-- A chapter may show its scene (**Scenario scene**, **Outpost event** or **Construction scene**; `fh-img-scenario-scene`, `image-catalog.md`) next to its first paragraphs: two columns, text left, image right, never full width. Keep the row when revising the chapter.
+- A chapter may show its scene (**Scenario scene**, **Outpost event** or **Construction scene**; `fh-img-scenario-scene`, `image-catalog.md`) in a two-column row, never full width. Write the text first and freely: **never add or stretch text to fill the layout.** Lay it out with this rule:
+  - **X** = visible characters that fit beside a 16:9 image in a 50/50 row (default 1450 at full page width; the project instructions may override it).
+  - Put the first k paragraphs beside the image, with k as large as possible while their characters stay ≤ 1.05·X. The remaining paragraphs and the source line run full width below.
+  - Fill ratio f = characters beside / X. f ≥ 0.85 → 50/50. 0.65 ≤ f < 0.85 → image column 20–30 %. f < 0.65 → pair the chapter with a short neighbouring chapter as a **double tile** (two columns, each with heading, image, text and source line). With no short neighbour, use a 20 % image column.
+  - Alternate the image side from chapter to chapter (right, left, …). A double tile counts as neutral.
+  - Keep the layout when revising a chapter, and recompute it if the text changes.
 
 ## 3. Writing style
 - Narrative prose in the wiki language, in your own words, told from the party's point of view (the party's faction name comes from the project instructions).

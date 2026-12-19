@@ -31,6 +31,7 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 - Building and item pages show the **full card** (the file of their card Source) as the top block; the cut-out art stays the Gallery image only. After a building upgrade the top block switches to the card of the new level (`data-model.md`, `fh-img-place`, `image-catalog.md`, `fh-img-gallery-building`, `fh-img-gallery-item`, `fh-building-profile`, `fh-item-profile`).
 - `fh-session-log`: calendar instructions in sections and cards read are now collected (section, target week, origin, Source), written into the target week and checked at the end; new rows in Touched objects, report and plan template.
 - `fh-week-profile`: "Future weeks" now explains how to compute the target week, season and year, and how to add or remove a calendar entry without duplicates.
+- Chronicle layout rule in `fh-chronicle`: paragraphs beside or below the scene image, image column width from a fill ratio, double tile for short chapters, alternating image sides, never filler text; `fh-img-scenario-scene` refers to it; Anytype recipes in `anytype-ops.md` (column width not settable via API).
 
 ## [0.5.0] – 2026-12-18
 ### Added

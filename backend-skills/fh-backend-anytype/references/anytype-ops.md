@@ -100,6 +100,13 @@ Insert a row with a placeholder in the text column, move the paragraphs in, then
 - `delete_block` only deletes childless blocks; for a row with columns pass `"recursive": true`.
 - To take a paragraph out of a column back to the top level: `{"op": "move_block", "id": "<paragraph id>", "after": "<heading id>"}`.
 
+## Chronicle layout
+- Swap the image side: `{"op": "move_block", "id": "IMAGE_COLUMN_ID", "before": "TEXT_COLUMN_ID"}`.
+- More paragraphs into the text column: `{"op": "move_block", "id": "PARAGRAPH_ID", "inside": "TEXT_COLUMN_ID", "position": "last"}`.
+- Double tile: insert a row with two columns holding one placeholder paragraph each before the first chapter heading, `move_block` heading, image, paragraph(s) and source line of each chapter into its column (`inside`, `position: last`), then delete the placeholders and the old rows (`"recursive": true`). Two calls, each with `expected_etag`.
+- Image width inside its column: `{"op": "update_block", "id": "IMAGE_BLOCK_ID", "set": {"fields": {"width": 0.6}}}` (fraction of the column; accepted and read back, not yet checked visually in the app).
+- **Column width cannot be set** through the API: `update_block` on a column is refused ("a column block must be nested under a row block"). The user drags the column edge in the app; list the target widths for them.
+
 ## Several images side by side at the top of a page
 ```json
 [{"op": "insert_blocks", "position": "first", "blocks": [
