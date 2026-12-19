@@ -97,6 +97,19 @@ Insert a row with a placeholder in the text column, move the paragraphs in, then
  {"op": "delete_block", "id": "<placeholder id>"}]
 ```
 - The ids of the new row, columns and placeholder come back in `created_blocks`.
+- `delete_block` only deletes childless blocks; for a row with columns pass `"recursive": true`.
+- To take a paragraph out of a column back to the top level: `{"op": "move_block", "id": "<paragraph id>", "after": "<heading id>"}`.
+
+## Several images side by side at the top of a page
+```json
+[{"op": "insert_blocks", "position": "first", "blocks": [
+  {"type": "row"},
+  {"type": "column", "relative_indent": 1},
+  {"type": "image", "object_id": "<file id 1>", "align": "center", "relative_indent": 2},
+  {"type": "column", "relative_indent": 1},
+  {"type": "image", "object_id": "<file id 2>", "align": "center", "relative_indent": 2}]}]
+```
+
 - `delete_block` and `replace_text` take the block as `id`: `{"op": "replace_text", "id": "<block id>", "find": "…", "replace": "…"}`.
 
 ## Set a select or a relation on an object

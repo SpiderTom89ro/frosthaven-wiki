@@ -4,6 +4,8 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 
 ## [Unreleased]
 ### Added
+- Image types **Outpost event** and **Construction scene**: generated scenes of a resolved outpost event and of a building under construction, made with the pipeline of `fh-img-scenario-scene`; side by side in one row at the top of the outpost phase page, two columns in the chronicle (`schema.md`, `image-catalog.md`, `fh-img-basics`, `data-model.md`, `fh-outpost-phase-profile`, `fh-chronicle`).
+- `anytype-ops.md`: `delete_block` with `recursive`, `move_block` with `after`, several images side by side at the top of a page.
 - Combat scenes: variant **Action** in `style-guide.md` asks for brutal, chaotic, mid-motion fighting with some blood; `fh-img-scenario-scene` adds clear sides, relative sizes, exhausted characters at the edge, weapons before any purchase, a check of sides and combat energy, and how to replace a scene.
 - `style-guide.md`: section **1a. Painting technique** – a fixed text against comic ink outlines; style is set by text only, input images are for identity only.
 - `fh-img-scenario-scene`: always 16:9; highlights at the table, chest with recognisable content, a wooden sign "<Player>, we miss you" for absent players, perspective-correct scale; regenerate instead of editing; the scene also goes into the chronicle chapter as a two-column row (`fh-chronicle`).

@@ -26,6 +26,8 @@ One section per step, each in short prose with links (plain links in sentences, 
 
 Leave a step's placeholder if nothing was recorded; do not guess.
 
+Scenes of the phase (Outpost event, Construction scene; `image-catalog.md`, Scenes) go side by side in one row at the very top of the page, in step order, never inside a step section (`data-model.md`, Images on pages).
+
 ## Spoiler pitfalls
 - Calendar entries: never write the content of a section the group has not read.
 - The event's other option stays unwritten.

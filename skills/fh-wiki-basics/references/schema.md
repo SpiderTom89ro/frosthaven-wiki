@@ -366,7 +366,7 @@ Icon 🖼️ · template "Profile Image"
 
 | Property | Format | Area | Targets / options | Reverse |
 |---|---|---|---|---|
-| Image type | select | header (before Depicts) | Scenario illustration · Scenario scene · Building illustration · Item illustration · Class artwork · Monster artwork · Location image · NPC portrait · Race image · Faction image · Character image · Player photo · Reference image | – |
+| Image type | select | header (before Depicts) | Scenario illustration · Scenario scene · Outpost event · Construction scene · Building illustration · Item illustration · Class artwork · Monster artwork · Location image · NPC portrait · Race image · Faction image · Character image · Player photo · Reference image | – |
 | View | select | header (after Image type; only for Reference image) | Full body front · Full body side · Full body back · Head front · Head side · Base clothing front · Base clothing side · Base clothing back · Whole | – |
 | AI generated | checkbox | header (after Image type) | – | – |
 | Depicts | objects | header | Scenario, Event, Building, Item, NPC, Faction, Location, Race, Character, Player, Monster | Depicted in |
@@ -382,6 +382,7 @@ Icon 🖼️ · template "Profile Image"
 - Time: the week in which the scene happens. Usually empty; set it only when the image shows a specific moment of the campaign (e.g. players with their characters at the start = week 0).
 - Used in: every place in the wiki where the image appears, also as the section "Used in" between "What it shows" and "Origin": one line per use, "@object – Top image / Gallery image / Reference image"; if unused: "Not used anywhere in the wiki yet." Keep property and section in step.
 - Scenario scene: one generated picture per scenario with all characters at a moment from the scenario book and the sections read; it is the scenario's top image, the sticker stays its Gallery image.
+- Outpost event: a generated scene of an outpost event as the group resolved it (the chosen option; Depicts event + NPCs). Construction scene: a generated scene of a building being built or upgraded (Depicts building). Both show the characters only if the user asks.
 - View and Created with: see `fh-img-reference` and `fh-img-basics/references/consistency.md`.
 - AI generated: checked when the image was made by an image generator (with or without a reference image), unchecked for game material (also when only cut out) and photos.
 - The query "Images" shows the columns Name · Depicts · Location · Time · File · Image type · AI generated · Used in.

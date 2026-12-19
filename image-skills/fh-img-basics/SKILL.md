@@ -29,6 +29,7 @@ Reference files in this skill:
 | Gallery image | 1600×900 | 16:9 | Gallery image property, Image object, top of page where the data model says so | `fh-img-gallery-<type>` |
 | Portrait | 1024×1024 | 1:1 | object icon | `fh-img-portrait-class-icon` |
 | Scenario scene | 1600×900 | 16:9 | top block of the scenario page, Image object | `fh-img-scenario-scene` |
+| Outpost event / Construction scene | 1600×900 | 16:9 | top row of the outpost phase page, chronicle (two columns), Image object | pipeline of `fh-img-scenario-scene` (`image-catalog.md`, Scenes) |
 | Reference image | cut from a 2K 16:9 sheet | – | chapter "Reference images" of the Prompt Attributes | `fh-img-reference` |
 
 Per object type: `references/image-catalog.md`. Placing: `fh-img-place`. Overview and batch runs: `fh-img-plan`.

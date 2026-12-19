@@ -32,10 +32,12 @@ How to tell whether a cover is set: backend skill (Anytype: `get-object` returns
 
 Play sessions, weeks, events and sources get no Gallery image.
 
-## Scenario scenes
+## Scenes
 | Target | Size | How | Rules | Skill | Placement |
 |---|---|---|---|---|---|
 | Scenario (won or lost) | 1600×900 | generate (Action) from the Prompt Attributes and reference images of all characters who fought, monsters and NPCs of the moment, the location | one per scenario; moment only from the Scenario Book and sections read; weather by region and season of its week | `fh-img-scenario-scene` | **top block** of the scenario page; Image object (Image type Scenario scene, Depicts scenario + characters); the Gallery image stays the sticker |
+| Outpost event (resolved) | 1600×900 | generate (Action or Calm) like a scenario scene: Prompt Attributes and reference images of the NPCs and the location | the chosen option only; characters only if the user asks; weather by region and season of its week | pipeline of `fh-img-scenario-scene` | Image object (Image type Outpost event, Depicts event + NPCs); top row of the outpost phase page; two-column row in the chronicle chapter |
+| Building under construction | 1600×900 | generate like a scenario scene from the Prompt Attributes of the building, the townsfolk and the outpost | the building half built, townsfolk building it; characters only if the user asks; weather by region and season of its week | pipeline of `fh-img-scenario-scene` | Image object (Image type Construction scene, Depicts building); top row of the outpost phase page; two-column row in the chronicle chapter |
 
 ## Reference images
 | Target | Size | How | Rules | Skill | Placement |
