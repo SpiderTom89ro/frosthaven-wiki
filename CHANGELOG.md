@@ -2,7 +2,7 @@
 
 All notable changes to this plugin. Versions follow [Semantic Versioning](https://semver.org/). Raise the version in `.claude-plugin/plugin.json` with every release, otherwise installed copies do not update.
 
-## [Unreleased]
+## [0.6.1] – 2026-12-19
 ### Changed
 - `consistency.md`: unnamed extras never get the faces of race reference images; faces, ages and builds vary.
 - `fh-img-gallery-faction`: known named members stand at the centre; background is the faction's own seat; builds, clothing and body language show its self-image and attitude.
