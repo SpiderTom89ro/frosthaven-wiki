@@ -17,6 +17,7 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 - `style-guide.md`: describe pose and overlap of every figure, because the "identity only" label does not stop the model from copying reference poses; one edit if it still does.
 - `fh-session-log`: the plan lists every touched object without a Gallery image, default "do"; the go-ahead covers generated images; the final check re-reads every Gallery image in the table.
 - `fh-img-gallery-location`: a place already shown in a scene is derived from that scene.
+- `consistency.md`, `fh-img-place`, `fh-img-scenario-scene`, `fh-img-reference`: the Origin of every generated image links the input images that were really sent, numbered like "Image n" in the prompt; the final check looks for input images and prompt; replaced references are noted with the path of the old file.
 
 ## [0.6.1] – 2026-12-19
 ### Changed

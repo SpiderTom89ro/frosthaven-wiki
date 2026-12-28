@@ -58,5 +58,8 @@ Every PA has generated reference images in its chapter "Reference images", each 
 ## 6. Record what was used
 - **Created with** (Erstellt mit) on the Image object → every PA used; the reverse **Used in images** is on the PA.
 - **Time** and **Location** on the Image object.
-- The final prompt and the cast list in the section "Origin" of the Image object.
+- The cast list and the final prompt (code block) in the section "Origin" of the Image object.
+- **Input images:** directly before the prompt, an H3 "Input images" with a numbered list: one link per image sent, to its Image object. The number equals "Image n" in the prompt. Add a note where needed (style reference, crop). Sent without images: "None, text only."
+- **Edits:** list the input images of an editing step separately; call the earlier result "previous version of this image".
+- List only what was really sent in the call. If that is unknown, say so; never reconstruct it from the cast list.
 - Check the result against every PA in the cast list (face, colours, gear, shape, count). A mismatch is a reason to regenerate (`fh-img-basics`, section 4).

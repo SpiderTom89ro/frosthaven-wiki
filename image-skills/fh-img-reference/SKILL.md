@@ -38,14 +38,14 @@ Reference images are the input images of every later picture of an object (`fh-i
 Keep the raw sheet and the prompt next to the images (raw and prompt subfolders of the project folder).
 
 ## 4. Into the wiki
-- One **Image object** per view: name "Image – <object> (Reference <view>)", Image type **Reference image**, **AI generated** checked, **View** set, **Depicts** the object, **Reference image for** ↔ the PA, **Created with** → the PA, **Used in** → the PA ("Reference image"), File = the cut image. Origin: prompt, model, size, source images.
+- One **Image object** per view: name "Image – <object> (Reference <view>)", Image type **Reference image**, **AI generated** checked, **View** set, **Depicts** the object, **Reference image for** ↔ the PA, **Created with** → the PA, **Used in** → the PA ("Reference image"), File = the cut image. Origin: model, size, input images (link the Image object, or give the file path if there is none) and prompt.
 - On the PA: **Reference image** lists all of them; chapter **"Reference images"**: one row of columns, each column holds the image and below it a centred caption with the view. Fixed order: Full body front · side · back · Head front · side; a second row Base clothing front · side · back. Races: Man front · Man back · Woman front · Woman back. Items: front · side · back.
 - History line on the PA: date, "reference images created / redone", model and size.
 
 ## 5. Redoing reference images
 - Keep the Image objects. Swap only their File, the image block, View if it changed, and the Origin text; move the old files to the discarded folder.
 - In the PA chapter, replace the image blocks (same order, same captions).
-- Images that were made from the old references are not changed automatically.
+- Images that were made from the old references are not changed automatically. On their pages, add the path of the old file in the discarded folder behind the link, because the link now shows the new image.
 
 ## 6. Check
 - Every Reference image object has View set; search "Image type = Reference image and View empty" returns nothing.

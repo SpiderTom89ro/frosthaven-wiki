@@ -28,7 +28,7 @@ Load `fh-wiki-basics`, the backend skill and `fh-img-basics` first. How to uploa
    - **Image type** → the matching option (`schema.md`, Image).
    - **AI generated** → checked if an fh-img skill generated the image, else unchecked.
    - **Used in** (property and section): every object that shows this file (top block, Gallery image) and every Prompt Attributes that uses it as Reference image. When the image is placed somewhere else later, add it there too.
-   - Content: the image first, then "What it shows" (one or two sentences), "Used in" and "Origin" (repo path, or "generated" plus the full prompt).
+   - Content: the image first, then "What it shows" (one or two sentences), "Used in" and "Origin" (repo path, or "generated" plus the input images and the full prompt, `consistency.md`, section 6).
    - If an Image object for this object already exists and is replaced, update it instead of creating a second one.
 3. **Top of the page:** only for the types listed under "Images on pages" in `data-model.md`. The image is the first content block; replace an existing first image block, never add a second one. **Buildings and items** are the exception: their first block shows the full card (the file of their card Source), not the Gallery image (`data-model.md`, Images on pages).
 
@@ -45,5 +45,6 @@ Load `fh-wiki-basics`, the backend skill and `fh-img-basics` first. How to uploa
 
 ## 3. Check
 - Re-read the object: property set, Image object linked both ways, top block correct, icon shown.
+- Generated image: "Origin" holds the input images and the full prompt, not only the model or a file path.
 - **Gallery image in gallery views:** check every query and collection of the target type that has a gallery view: its card image must come from the Gallery image. In Anytype: the Gallery image property must be in the view's own dataview property list, and the gallery's cover (`cover_property`) must be the Gallery image, with `cover_fit` on. Fix it with `update_view` (add the property as a hidden column, set `cover_property`). A property on the type alone is not enough; otherwise the app offers only "Object cover".
 - Report what was placed where, and pass the manual task list on to the user (or to `fh-img-plan`).
