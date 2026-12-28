@@ -25,7 +25,7 @@ Build only after approval.
 2. **Types** with the keys from the backend's schema mapping and the icons from the data model. Set each property's area (header / list / hidden) as in `schema.md`.
 3. **Templates** per type, set as default, with the type icon and the sections and block types from `schema.md`. Placeholders in italics.
 4. **Queries** per type with the type icon. Galleries (tab 1) and tables (tab 2) for NPCs, characters, locations, classes, factions. Sorting per the data model.
-5. **Annals and collections:** query Annals (📜) over Annals entry, one table view "Timeline" sorted by Annals No.; collection Relationship networks (🕸️, graph tabs).
+5. **Annals and collections:** query Annals (📜) over Annals entry, table "Timeline" and gallery "Gallery" (large cards, cover Gallery image), both sorted by Annals No.; collection Relationship networks (🕸️, graph tabs).
 6. **Pages:** home page (❄️), Scenarios and Locations pages with embedded queries, scenario flowchart (🧭), narrative chronicle, administration page (⚙️, see `fh-admin-page`).
 7. **Starting objects:** players, characters, their classes (status "Starting class"), the party faction, Week 0 with the starting buildings. Follow the profile skills for each.
 8. **Widgets** in the sidebar for the home page, narrative chronicle, Annals and main queries. The administration page's widget comes last.

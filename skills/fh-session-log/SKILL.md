@@ -37,7 +37,7 @@ Read from the wiki before planning; never plan from memory:
 Use the tables in `references/plan-template.md`. Nothing is written to the wiki in this step.
 1. **What is already in the space:** a few lines on the state read in step 1 that matters for the plan.
 2. **Changes:** one row per object (new or existing), numbered, with the change in short.
-3. **Images:** (see `fh-img-basics/references/image-catalog.md`) one row for **every** location, race, NPC, faction, monster, scenario, building and item the session created or touched whose Gallery image is empty, also if the page existed before (e.g. a race first met tonight), plus the scenes. Default: **do**. Leave out only for spoiler risk or a missing tool. No description yet: ask for a likeness under Open questions.
+3. **Images:** (see `fh-img-basics/references/image-catalog.md`) one row for **every** location, race, NPC, faction, monster, scenario, building and item the session created or touched whose Gallery image is empty, also if the page existed before (e.g. a race first met tonight), plus the scenes, so that every new chronicle chapter has at least one image (Annals scene if no other scene fits). Default: **do**. Leave out only for spoiler risk or a missing tool. No description yet: ask for a likeness under Open questions.
 4. **Open questions:** numbered, each with the cautious default you will take if the user does not answer.
 - Revise the plan as the user answers; show the whole plan again when it changed substantially.
 - Implement only after the user says "go ahead". Skip the images the plan recommends leaving out, unless the user explicitly asks for them.

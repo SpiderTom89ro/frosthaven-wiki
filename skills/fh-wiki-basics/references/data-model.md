@@ -39,7 +39,7 @@ Names here describe concepts. In an existing space, use the names that exist the
 - Buildings: number in **Building No.** (number).
 - Events: number in **Event No.** (text, e.g. SO-05).
 - Items: English name from the card, no number in the title. Number in **Item No.** (number; 001 is stored as 1).
-- Annals entries: a short narrative title of what happened (e.g. "Frosthaven burns"), no number, no game terms. Number in **Annals No.** (number), in steps of 10 so later entries fit in between.
+- Annals entries: the title of their chronicle chapter, a short narrative title of what happened (e.g. "Frosthaven burns"), no number, no game terms. Number in **Annals No.** (number), in steps of 10 so later entries fit in between.
 - Do not use one shared "Number" property across types.
 - Prompt Attributes: "Prompt Attributes – <object name>" (in the wiki language, e.g. "Prompt Attribute – Satha").
 - Sources: "<Component> – <Label> (<Page>)", e.g. "Character Mat – Quatryl Blinkblade (Front)". Local file name "FH <Component> - <Label> (<Page>).png", ASCII only.
@@ -69,7 +69,7 @@ Cause and effect use fixed verb pairs with both directions. Long, descriptive na
 | Belongs to race | Contains NPCs / Contains characters / Contains classes |
 | Belongs to class | Contains characters |
 | Carried by (item → character) | Equipment |
-| Depicts (image → scenario, event, building, item, NPC, faction, location, race, character, player, monster) | Depicted in |
+| Depicts (image → scenario, event, building, item, NPC, faction, location, race, character, player, monster, annals entry) | Depicted in |
 | Concerns (annals entry → scenario, event, building, NPC, faction, location, character) | In the annals |
 | Prompt attributes for (prompt attributes → race, faction, NPC, character, player, monster, location, building, item; exactly one) | Has prompt attributes |
 | Reference image (prompt attributes → generated reference images) | Reference image for |
@@ -96,6 +96,7 @@ The full list of properties per type (format, area, targets, reverse, select opt
 - **Exception, scenarios:** once won or lost, the top block shows the **Scenario scene** (`fh-img-scenario-scene`); the sticker stays the Gallery image.
 - **Exception, outpost phases:** if the phase has scenes, the top block is one row with them side by side, in step order (Outpost event, then Construction scene); no image inside the step sections.
 - **Exception, buildings and items:** the top block shows the **full card** (the same file as the File of the building's or item's card Source); the cut-out art goes only into Gallery image. After a building upgrade, swap the top block to the card of the new level.
+- **Exception, annals entries:** the images of the chronicle chapter stand in the section "Images" with captions; Gallery image is the file of the first one.
 - Play sessions get no image.
 - Player pages show the player's photo as the first block and in an Image object (Depicts ↔ Depicted in); there is no Gallery image property on players.
 - **Covers** of pages, queries and collections are never added as a content block. Whether Claude can set them or the user sets them in the app is in the backend skill.
@@ -105,8 +106,8 @@ The full list of properties per type (format, area, targets, reverse, select opt
 
 ## Key pages and views
 - **Home page** (❄️) for the campaign.
-- **Annals** (📜): query over Annals entry with one table view "Timeline", sorted by Annals No. One object can appear in several entries (met, changed sides, died …). Not to be confused with the narrative chronicle below. Change it only when the user explicitly asks.
-- **Narrative chronicle:** prose with one collapsible H2 per week and H3 chapters. Below each chapter a grey source line, e.g. "↳ Scenario 2 · Section Book 27.1, 6.1".
+- **Annals** (📜): query over Annals entry with two views, table "Timeline" and gallery "Gallery" (large cards, cover Gallery image), both sorted by Annals No. One entry per chapter of the narrative chronicle below, with the same title and images. One object can appear in several entries (met, changed sides, died …). Change it only when the user explicitly asks.
+- **Narrative chronicle:** prose with one collapsible H2 per week and H3 chapters. Below each chapter a grey source line, e.g. "↳ Annals · Scenario 2 · Section Book 27.1, 6.1".
 - **Scenarios** and **Locations:** normal pages with collapsible sections at the top and an embedded query below. Plus a **scenario flowchart** (🧭).
 - **Administration** (⚙️): snapshot of the space structure with the subpages Templates (📋) and Data model (🗄️), built by `fh-admin-page`. Its widget is the last one in the sidebar.
 - **Relationship networks** (🕸️): collection with graph tabs All · Power structure (NPCs, factions, characters) · Locations (locations, NPCs, characters) · Peoples and classes.

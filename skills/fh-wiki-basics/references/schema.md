@@ -15,7 +15,7 @@ One property, same meaning on every type that uses it.
 | Property | Format | Used on | Targets | Reverse |
 |---|---|---|---|---|
 | Supported by | objects | Scenario, Event, Building, Outpost Phase, NPC, Faction, Location, Race, Class, Item, Monster, Image | Source | Supports |
-| Depicted in | objects | Scenario, Event, Building, NPC, Faction, Location, Race, Character, Player, Monster | Image | Depicts |
+| Depicted in | objects | Scenario, Event, Building, NPC, Faction, Location, Race, Character, Player, Monster, Annals entry | Image | Depicts |
 | Happens in | objects | Scenario, Event, Building, Outpost Phase, Annals entry | Week | Includes scenarios / Includes events / Includes buildings / Includes outpost phase / Includes annals entries |
 | Mentioned in | objects | NPC, Faction, Location, Race, Monster | Scenario, Event, Building | Mentions |
 | Mentions | objects | Scenario, Event, Building | NPC, Faction, Location, Race, Monster | Mentioned in |
@@ -29,7 +29,7 @@ One property, same meaning on every type that uses it.
 | Contains play sessions | objects | Scenario, Week, Outpost Phase | Play Session | Contains scenarios / Contains week / Contains outpost phases |
 | Annals No. | number | Annals entry | – | – |
 | In the annals | objects | Scenario, Event, Building, NPC, Faction, Location, Character | Annals entry | Concerns |
-| Gallery image | files | Scenario, Building, NPC, Faction, Location, Race, Class, Character, Item, Monster | – | – |
+| Gallery image | files | Scenario, Building, NPC, Faction, Location, Race, Class, Character, Item, Monster, Annals entry | – | – |
 | Has prompt attributes | objects | Building, NPC, Faction, Location, Race, Character, Item, Player, Monster | Prompt Attributes | Prompt attributes for |
 | File | files | Source, Image | – | – |
 
@@ -330,16 +330,18 @@ Template: callout ⚠️ Spoiler note — H2 Summary · text — H2 Supports · 
 ## Annals entry
 Icon 📜 · template "Profile Annals entry" · type view sorted by Annals No.
 
-One moment in the story. The Annals query lists all entries as a timeline. Name and description are purely narrative, without game terms.
+One chapter of the narrative chronicle, with the same title and the same 1–3 images (`fh-chronicle`, section 7). The Annals query lists all entries as a timeline and as a gallery. Name and description are purely narrative, without game terms.
 
 | Property | Format | Area | Targets / options | Reverse |
 |---|---|---|---|---|
 | Annals No. | number | header | steps of 10 | – |
 | Happens in | objects | header | Week | Includes annals entries |
-| Annals description | text | list | one or two sentences | – |
+| Annals description | text | header | one to three sentences | – |
 | Concerns | objects | list | Scenario, Event, Building, NPC, Faction, Location, Character | In the annals |
+| Depicted in | objects | list | Image (in story order) | Depicts |
+| Gallery image | files | hidden | file of the first image | – |
 
-Template: text (italic note: name and Annals description tell what happened, without game terms; the description lives in the property, not in the page)
+Template: text (italic note: name = chapter title; fill only the property Annals description, one to three sentences, no game terms) — H2 Images · images with captions, several side by side — H2 Description · property block `Annals description` — text (grey line, link to the chronicle chapter)
 
 ## Prompt Attributes
 Icon 🖌️ · template "Profile Prompt Attributes" · object name "Prompt Attributes – <object name>"
@@ -366,10 +368,10 @@ Icon 🖼️ · template "Profile Image"
 
 | Property | Format | Area | Targets / options | Reverse |
 |---|---|---|---|---|
-| Image type | select | header (before Depicts) | Scenario illustration · Scenario scene · Outpost event · Construction scene · Building illustration · Item illustration · Class artwork · Monster artwork · Location image · NPC portrait · Race image · Faction image · Character image · Player photo · Reference image | – |
+| Image type | select | header (before Depicts) | Scenario illustration · Scenario scene · Outpost event · Construction scene · Annals scene · Building illustration · Item illustration · Class artwork · Monster artwork · Location image · NPC portrait · Race image · Faction image · Character image · Player photo · Reference image | – |
 | View | select | header (after Image type; only for Reference image) | Full body front · Full body side · Full body back · Head front · Head side · Base clothing front · Base clothing side · Base clothing back · Whole | – |
 | AI generated | checkbox | header (after Image type) | – | – |
-| Depicts | objects | header | Scenario, Event, Building, Item, NPC, Faction, Location, Race, Character, Player, Monster | Depicted in |
+| Depicts | objects | header | Scenario, Event, Building, Item, NPC, Faction, Location, Race, Character, Player, Monster, Annals entry | Depicted in |
 | Location | objects | header | Location | – |
 | Time | objects | header | Week | – |
 | File | files | list | – | – |
@@ -383,10 +385,10 @@ Icon 🖼️ · template "Profile Image"
 - Used in: every place in the wiki where the image appears, also as the section "Used in" between "What it shows" and "Origin": one line per use, "@object – Top image / Gallery image / Reference image"; if unused: "Not used anywhere in the wiki yet." Keep property and section in step.
 - Scenario scene: one generated picture per scenario with all characters at a moment from the scenario book and the sections read; it is the scenario's top image, the sticker stays its Gallery image.
 - Outpost event: a generated scene of an outpost event as the group resolved it (the chosen option; Depicts event + NPCs). Construction scene: a generated scene of a building being built or upgraded (Depicts building). Both show the characters only if the user asks.
+- Annals scene: a generated scene of a chronicle chapter that has no scenario, event or construction scene, or of a second key moment of a chapter (Depicts the Annals entry + everyone visible).
 - View and Created with: see `fh-img-reference` and `fh-img-basics/references/consistency.md`.
 - AI generated: checked when the image was made by an image generator (with or without a reference image), unchecked for game material (also when only cut out) and photos.
-- The query "Images" shows the columns Name · Depicts · Location · Time · File · Image type · AI generated · Used in.
 
-Query "Images" over this type, all tabs as tables, filtered on Image type: Scenes (Scenario scene, Outpost event, Construction scene; Name, Image type, Depicts, Location, Time, Used in, Created with, Supported by, File; sorted by Time) · Figures (Character image, NPC portrait, Race image, Faction image, Player photo; Name, Image type, Depicts, Time, Used in, Created with, File) · Locations (Location image; Name, Depicts, Time, Used in, Created with, File) · Game material (Scenario illustration, Building illustration, Item illustration, Class artwork, Monster artwork; Name, Image type, Depicts, Used in, Supported by, File) · Reference images (Reference image; Name, Depicts, Reference image for, View, Created with, File; sorted by Reference image for, then View) · All (no filter; Name, Image type, Depicts, Reference image for, View, Location, Time, Used in, Created with, Supported by, AI generated, File). Other tabs are sorted by Image type, then Name. A new Image type must be added to one tab's filter.
+Query "Images" over this type, all tabs as tables, filtered on Image type: Scenes (Scenario scene, Outpost event, Construction scene, Annals scene; Name, Image type, Depicts, Location, Time, Used in, Created with, Supported by, File; sorted by Time) · Figures (Character image, NPC portrait, Race image, Faction image, Player photo; Name, Image type, Depicts, Time, Used in, Created with, File) · Locations (Location image; Name, Depicts, Time, Used in, Created with, File) · Game material (Scenario illustration, Building illustration, Item illustration, Class artwork, Monster artwork; Name, Image type, Depicts, Used in, Supported by, File) · Reference images (Reference image; Name, Depicts, Reference image for, View, Created with, File; sorted by Reference image for, then View) · All (no filter; Name, Image type, Depicts, Reference image for, View, Location, Time, Used in, Created with, Supported by, AI generated, File). Other tabs are sorted by Image type, then Name. A new Image type must be added to one tab's filter.
 
 Template: callout image placeholder — H2 What it shows · text — H2 Used in · list — H2 Origin · list

@@ -37,7 +37,7 @@ Both extra folders are registered in `.claude-plugin/plugin.json` (`"skills": ["
 | `fh-template-migrate` | Change a type, template or icon and bring all existing objects in line. |
 | `fh-template-check` | Check existing pages against their template and fix differences after approval. |
 | `fh-property-check` | Check properties across all types for redundancy and ambiguity. Run before every property change. |
-| `fh-chronicle` | Write and extend the narrative chronicle: one section per week, story chapters, source lines, week summary. Also adds the annals entries for the Annals timeline. |
+| `fh-chronicle` | Write and extend the narrative chronicle: one section per week, story chapters, source lines, week summary. Also adds one annals entry per chapter, with the same title and images, for the Annals timeline and gallery. |
 | `fh-prose-sync` | Keep prose sections (members, encounters, sources …) consistent with relation properties and current object names. |
 | `fh-session-log` | Record a play session: turn the session notes into a plan for approval, then update everything it touched. Includes `references/plan-template.md`. |
 | `fh-scenario-profile` | Scenario pages. |

@@ -44,6 +44,7 @@ Name every input in the prompt by number and content.
 - Painting technique from `style-guide.md`, section 1a, word for word; every input image labelled "for identity only".
 - **Scale:** large creatures stay perspective-correct in the background too (an Algox is clearly taller than a wall torch).
 - **Relative size:** state the size of every figure relative to the others (e.g. Quatryl waist-high to a human, Harrower about a head shorter than an Algox, Algox 2.5 m tall), not only against props.
+- **Distant creatures and small objects** come out far too big: give their size as a share of the picture ("under 3 % of the width") or against a body part ("one hand long"), and say what they are not ("not giants", "not a big gemstone").
 - **Sides:** in a fight, name the two sides and place them clearly (e.g. heroes and allies left, enemies right). Every figure faces and attacks someone of the other side. Mark allied NPCs or monsters as allies ("fights the enemies, never the heroes").
 - **Exhausted characters:** characters who were exhausted in the moment are shown wounded at the edge, out of the fight but recognisable.
 - **Week before any purchase:** characters carry only what their class shows. Without a bought weapon, give at most a plain, unremarkable one and say so in the prompt.

@@ -3,7 +3,15 @@
 All notable changes to this plugin. Versions follow [Semantic Versioning](https://semver.org/). Raise the version in `.claude-plugin/plugin.json` with every release, otherwise installed copies do not update.
 
 ## [Unreleased]
+### Added
+- Image type **Annals scene**: a generated scene for a chronicle chapter without a scenario, event or construction scene, or for a second key moment of a chapter (`schema.md`, `image-catalog.md`, `fh-img-basics`).
+- Annals entry: properties **Depicted in** and **Gallery image**, sections Images and Description (property block), link to the chronicle chapter; second view "Gallery" in the Annals query.
+
 ### Changed
+- `fh-chronicle`: one chronicle chapter = one Annals entry with the same title and the same 1–3 images; no text twice; layout for several images; the source line starts with a link to the Annals entry.
+- `schema.md`, `data-model.md`, `fh-space-setup`: Annals description moves to the header (one to three sentences); outdated column list of the query "Images" removed.
+- `fh-session-log`: every new chronicle chapter gets at least one image.
+- `fh-img-scenario-scene`: state the size of distant creatures and small objects as a share of the picture or against a body part.
 - `fh-img-gallery-race`, `image-catalog.md`: creature races whose sexes are unknown (e.g. Lurker) show two individuals, one a little smaller, instead of a man and a woman.
 - `fh-img-gallery-npc`: if race or appearance is unknown, ask the user once for a likeness in an existing picture before hiding the face.
 - `style-guide.md`: describe pose and overlap of every figure, because the "identity only" label does not stop the model from copying reference poses; one edit if it still does.
