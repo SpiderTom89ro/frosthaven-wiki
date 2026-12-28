@@ -2,6 +2,12 @@
 
 All notable changes to this plugin. Versions follow [Semantic Versioning](https://semver.org/). Raise the version in `.claude-plugin/plugin.json` with every release, otherwise installed copies do not update.
 
+## [Unreleased]
+### Changed
+- `fh-img-gallery-race`, `image-catalog.md`: creature races whose sexes are unknown (e.g. Lurker) show two individuals, one a little smaller, instead of a man and a woman.
+- `fh-img-gallery-npc`: if race or appearance is unknown, ask the user once for a likeness in an existing picture before hiding the face.
+- `style-guide.md`: describe pose and overlap of every figure, because the "identity only" label does not stop the model from copying reference poses; one edit if it still does.
+
 ## [0.6.1] – 2026-12-19
 ### Changed
 - `consistency.md`: unnamed extras never get the faces of race reference images; faces, ages and builds vary.

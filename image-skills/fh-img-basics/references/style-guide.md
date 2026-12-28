@@ -15,6 +15,7 @@ Optional artist reference (add as a second sentence; drop it if the model refuse
 
 - Image models drift towards comic ink outlines; this sentence holds the style. The style is set **by text only**: no input image serves as a style template.
 - Label every input image "for identity only; ignore its drawing style and pose".
+- The label alone does not stop the model from copying the reference pose. Describe pose, turn of the body and overlap of every figure. If a figure still matches its reference, edit the result once: closer camera, new poses, same identity.
 
 ## 2. Materials, clothing, equipment
 - Tactile realism: cold-weather survival gear, weathered armor, layered furs, frost-rimed metal, worn leather, hand-forged and patched equipment.

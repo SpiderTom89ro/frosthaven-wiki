@@ -13,7 +13,7 @@ Load `fh-wiki-basics` and `fh-img-basics` first.
 ## 1. Collect the description
 - The NPC page (appearance, role, what we know), its Sources, its faction and race, where it stays.
 - If the NPC is a known figure of the game world, general published descriptions of their appearance may be added (appearance only).
-- Race unknown: hide it (hood, shadow, helmet) instead of choosing one.
+- Race or appearance unknown: ask the user once whether the NPC looks like someone in an existing picture (e.g. a figure in the faction's image). If so, crop that figure as input image and write its look into the Prompt Attributes. Only without an answer hide it (hood, shadow, helmet) instead of choosing one.
 - **Consistency:** follow `fh-img-basics/references/consistency.md` (week, location and region, cast list, layer model). Prompt Attributes (`skills/fh-prompt-attributes`) of the NPC, its race and its faction; missing ones are written now, from what this step collected, and saved after the image is approved. The NPC's paragraph holds only what is personal; race and faction come in as their Short versions.
 - **Input images:** the NPC's reference image **Head front** or **Full body front** (by framing); none yet: the race's reference image of the matching sex, and create the NPC's references after approval (`fh-img-reference`).
 
