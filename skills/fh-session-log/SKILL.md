@@ -37,10 +37,11 @@ Read from the wiki before planning; never plan from memory:
 Use the tables in `references/plan-template.md`. Nothing is written to the wiki in this step.
 1. **What is already in the space:** a few lines on the state read in step 1 that matters for the plan.
 2. **Changes:** one row per object (new or existing), numbered, with the change in short.
-3. **Images:** every image the new or changed objects would get according to `fh-img-basics/references/image-catalog.md`, each with a recommendation (do / leave out) and the reason (e.g. no description yet, spoiler risk, no editing tool).
+3. **Images:** (see `fh-img-basics/references/image-catalog.md`) one row for **every** location, race, NPC, faction, monster, scenario, building and item the session created or touched whose Gallery image is empty, also if the page existed before (e.g. a race first met tonight), plus the scenes. Default: **do**. Leave out only for spoiler risk or a missing tool. No description yet: ask for a likeness under Open questions.
 4. **Open questions:** numbered, each with the cautious default you will take if the user does not answer.
 - Revise the plan as the user answers; show the whole plan again when it changed substantially.
 - Implement only after the user says "go ahead". Skip the images the plan recommends leaving out, unless the user explicitly asks for them.
+- The go-ahead covers all images marked "do", generated ones included; do not ask again or only offer them at the end.
 
 ## 4. Implement, in this order
 1. **Files:** get the section pages, card or mat images, icons and stickers; store them in the project folder (one file per section page).
@@ -49,8 +50,8 @@ Use the tables in `references/plan-template.md`. Nothing is written to the wiki 
 4. **New objects:** fill their content and relations (profile skills).
 5. **Existing objects:** update content and relations (table in step 5). Write every calendar entry from step 2 into its target week (`fh-week-profile`, "Future weeks"); the week's skeleton comes from step 2 of this list, the Source mention from step 3. To merge two objects: move every reference to the object that stays, carry over real content, then move the other object and its Image and Prompt Attributes objects to the Bin (the backend's way of deleting, e.g. the Anytype Bin). Quote any text that exists only on a binned object in the report.
 6. **Chronicle and annals** (`fh-chronicle`).
-7. **Images** (`fh-img-plan` / the matching `fh-img-*` skill, then `fh-img-place`). Old local files go to the discarded folder.
-8. **Check:** re-read the main objects; check that every relation has both directions, that no reference points to a binned object, and that every calendar entry from step 2 is in its target week's table.
+7. **Images** (`fh-img-plan` / the matching `fh-img-*` skill, then `fh-img-place`). Old local files go to the discarded folder. Order: reference images → scenes → locations → races and NPCs.
+8. **Check:** re-read the main objects; check that every relation has both directions, that no reference points to a binned object, and that every calendar entry from step 2 is in its target week's table. Re-read the Gallery image of every row in the image table. An empty one is made now or listed in the report with the reason.
 
 ## 5. Play session page and touched objects
 

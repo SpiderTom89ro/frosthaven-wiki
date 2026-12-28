@@ -17,6 +17,7 @@ Load `fh-wiki-basics` and `fh-img-basics` first.
 - **Region and season:** the location's Region and the season of the current week choose the weather (`fh-img-basics/references/consistency.md`, section 1; `style-guide.md`, section 3).
 
 ## 2. Prompt
+- If a scene already shows this place, edit that scene instead of generating anew: remove all figures, weapons, effects and blood; keep camera, architecture, light and colours.
 - Base style + variant **Landscape**: the place itself, no people, or only tiny figures for scale without focus.
 - The location's attributes_for_prompt word for word as the core of the background line; weather from the row of its region and season, details from the collected description; palette; composition 16:9, landmark centred; negative line.
 

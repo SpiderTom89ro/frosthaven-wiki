@@ -7,6 +7,8 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 - `fh-img-gallery-race`, `image-catalog.md`: creature races whose sexes are unknown (e.g. Lurker) show two individuals, one a little smaller, instead of a man and a woman.
 - `fh-img-gallery-npc`: if race or appearance is unknown, ask the user once for a likeness in an existing picture before hiding the face.
 - `style-guide.md`: describe pose and overlap of every figure, because the "identity only" label does not stop the model from copying reference poses; one edit if it still does.
+- `fh-session-log`: the plan lists every touched object without a Gallery image, default "do"; the go-ahead covers generated images; the final check re-reads every Gallery image in the table.
+- `fh-img-gallery-location`: a place already shown in a scene is derived from that scene.
 
 ## [0.6.1] – 2026-12-19
 ### Changed
