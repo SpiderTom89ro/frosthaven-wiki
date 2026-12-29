@@ -19,7 +19,19 @@ Load `fh-wiki-basics` first.
 - **Season and year of week n:** year = ⌊n / 20⌋ + 1; summer if n mod 20 is less than 10, otherwise winter (a season has 10 weeks, a year 20). Example: Week 10 = winter, year 1; Week 20 = summer, year 2; Week 40 = summer, year 3.
 - **Adding an entry:** read the target week first. If it does not exist, create it (title, Week No., Season, Year, Week status upcoming, template). If its table already lists the section, do not add it again. Otherwise add one row Section · Origin, and replace a "no entries" line with the table.
 - **Removing an entry:** if a text removes a section from the calendar, delete its row. If an upcoming week is left with no entries, ask the user whether to move it to the Bin.
-- In a new campaign, create the weeks for the entries pre-printed on the calendar sheet (ask the user for them; do not take them from the game material).
+- In a new campaign, create the weeks for the entries pre-printed on the calendar sheet (origin: Campaign start). Box n of the sheet is Week n:
+
+  | Week | Sections |
+  |---|---|
+  | 5 | 32.3 |
+  | 10 | 183.3, 21.4 |
+  | 20 | 129.3 |
+  | 25 | 183.3 |
+  | 30 | 183.3 |
+  | 40 | 184.1 |
+  | 80 | 137.2 |
+
+  Checked against a printed sheet and the Gloomhaven Secretariat data (`data/fh/campaign.json`). If the user's sheet differs, follow the sheet and tell the user.
 
 ## Sections
 1. **Calendar entries:** a table Section · Origin with every section due at the start of this week. Origin is "Campaign start" (in the wiki language) for pre-printed entries; otherwise a mention of the object that added it (scenario, event, building) and a mention of the Source of the section that said so. With no entries, write one line saying so.
