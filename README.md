@@ -41,6 +41,7 @@ Both extra folders are registered in `.claude-plugin/plugin.json` (`"skills": ["
 | `fh-prose-sync` | Keep prose sections (members, encounters, sources …) consistent with relation properties and current object names. |
 | `fh-session-log` | Record a play session: turn the session notes into a plan for approval, then update everything it touched. Includes `references/plan-template.md`. |
 | `fh-scenario-profile` | Scenario pages. |
+| `fh-scenario-flowchart` | Refresh the scenario flowchart: tracker link and screenshot of the storyline tracker from the wiki state. Includes `scripts/tracker_link.js`. |
 | `fh-event-profile` | Outpost and road event pages. |
 | `fh-week-profile` | Calendar week pages. |
 | `fh-outpost-phase-profile` | Outpost phase pages: the five steps of the outpost phase at the start of a week. |

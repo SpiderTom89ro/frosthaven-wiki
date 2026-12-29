@@ -4,10 +4,12 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 
 ## [Unreleased]
 ### Added
+- Skill **`fh-scenario-flowchart`** with `scripts/tracker_link.js`: after a scenario is won, unlocked or locked, builds a share link for the storyline tracker from the wiki state, puts screenshot and link on the Scenarios page and archives the previous ones; missing facts are asked once and written into the wiki (`fh-scenario-profile`, `fh-wiki-basics`, `data-model.md`).
 - Image type **Annals scene**: a generated scene for a chronicle chapter without a scenario, event or construction scene, or for a second key moment of a chapter (`schema.md`, `image-catalog.md`, `fh-img-basics`).
 - Annals entry: properties **Depicted in** and **Gallery image**, sections Images and Description (property block), link to the chronicle chapter; second view "Gallery" in the Annals query.
 
 ### Changed
+- `anytype-ops.md`: column width can be set when inserting a column, not afterwards.
 - `fh-week-profile`: the sections pre-printed on the calendar sheet are listed in the skill (Week 5, 10, 20, 25, 30, 40, 80); `data-model.md` drops the outdated week example.
 - `fh-chronicle`: one chronicle chapter = one Annals entry with the same title and the same 1–3 images; no text twice; layout for several images; the source line starts with a link to the Annals entry.
 - `schema.md`, `data-model.md`, `fh-space-setup`: Annals description moves to the header (one to three sentences); outdated column list of the query "Images" removed.

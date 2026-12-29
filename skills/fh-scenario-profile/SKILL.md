@@ -40,6 +40,6 @@ A scenario in progress fills only what has happened so far. Name the current poi
 - **Chest contents:** find the treasure number in the scenario or section data of `Lurkars/gloomhavensecretariat` (`data/fh/sections/*.json`, field `treasures`) and look it up in `data/fh/treasures.json` (number n = entry n). Write it only for chests the group has opened.
 
 ## Also update
-- The scenario flowchart and the Scenarios page if they are not automatic queries.
+- The Scenarios page if it is not an automatic query. After a scenario is won, unlocked or locked: refresh the flowchart once at the end of the task (`fh-scenario-flowchart`).
 - The week ("Scenarios this week"), the location ("What happened here"), mentioned NPCs, factions, locations, races and monsters ("Mentioned in").
 - After the scenario is won or lost: offer the Scenario scene (`fh-img-scenario-scene`).

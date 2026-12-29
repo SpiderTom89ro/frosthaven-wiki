@@ -108,7 +108,7 @@ Insert a row with a placeholder in the text column, move the paragraphs in, then
 - More paragraphs into the text column: `{"op": "move_block", "id": "PARAGRAPH_ID", "inside": "TEXT_COLUMN_ID", "position": "last"}`.
 - Double tile: insert a row with two columns holding one placeholder paragraph each before the first chapter heading, `move_block` heading, image, paragraph(s) and source line of each chapter into its column (`inside`, `position: last`), then delete the placeholders and the old rows (`"recursive": true`). Two calls, each with `expected_etag`.
 - Image width inside its column: `{"op": "update_block", "id": "IMAGE_BLOCK_ID", "set": {"fields": {"width": 0.6}}}` (fraction of the column; accepted and read back, not yet checked visually in the app).
-- **Column width cannot be set** through the API: `update_block` on a column is refused ("a column block must be nested under a row block"). The user drags the column edge in the app; list the target widths for them.
+- **Column width can only be set when inserting:** `{"type": "column", "relative_indent": 1, "fields": {"width": 0.2}}` in `insert_blocks` (fractions of the row, e.g. 0.2 and 0.8). Changing it later with `update_block` is refused ("a column block must be nested under a row block"): insert a new row and delete the old one, or let the user drag the column edge in the app.
 
 ## Several images side by side at the top of a page
 ```json

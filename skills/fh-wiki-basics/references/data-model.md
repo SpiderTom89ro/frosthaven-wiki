@@ -108,7 +108,7 @@ The full list of properties per type (format, area, targets, reverse, select opt
 - **Home page** (❄️) for the campaign.
 - **Annals** (📜): query over Annals entry with two views, table "Timeline" and gallery "Gallery" (large cards, cover Gallery image), both sorted by Annals No. One entry per chapter of the narrative chronicle below, with the same title and images. One object can appear in several entries (met, changed sides, died …). Change it only when the user explicitly asks.
 - **Narrative chronicle:** prose with one collapsible H2 per week and H3 chapters. Below each chapter a grey source line, e.g. "↳ Annals · Scenario 2 · Section Book 27.1, 6.1".
-- **Scenarios** and **Locations:** normal pages with collapsible sections at the top and an embedded query below. Plus a **scenario flowchart** (🧭).
+- **Scenarios** and **Locations:** normal pages with collapsible sections at the top and an embedded query below. The Scenarios page holds the **scenario flowchart** as a screenshot with a tracker link (`fh-scenario-flowchart`).
 - **Administration** (⚙️): snapshot of the space structure with the subpages Templates (📋) and Data model (🗄️), built by `fh-admin-page`. Its widget is the last one in the sidebar.
 - **Relationship networks** (🕸️): collection with graph tabs All · Power structure (NPCs, factions, characters) · Locations (locations, NPCs, characters) · Peoples and classes.
 - Queries for NPCs, characters, locations, classes and factions: tab 1 "Gallery", tab 2 "Table", any kanban tabs after. Type pages always show a table.

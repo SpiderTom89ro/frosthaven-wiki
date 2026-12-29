@@ -86,6 +86,7 @@ Defaults:
 | Record a play session | `fh-session-log` |
 | Write or extend the narrative chronicle, add annals entries | `fh-chronicle` |
 | A page of a specific type | `fh-<type>-profile` |
+| Scenario finished, unlocked or locked: refresh the flowchart | `fh-scenario-flowchart` |
 | Outpost phase played (calendar, event, building operations, downtime, construction) | `fh-outpost-phase-profile` |
 | Items bought, crafted, brewed, found or made available | `fh-item-profile` |
 | Book pages, cards, character mats | `fh-source-import` |
