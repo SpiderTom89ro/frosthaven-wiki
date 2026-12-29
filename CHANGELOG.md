@@ -2,7 +2,7 @@
 
 All notable changes to this plugin. Versions follow [Semantic Versioning](https://semver.org/). Raise the version in `.claude-plugin/plugin.json` with every release, otherwise installed copies do not update.
 
-## [Unreleased]
+## [0.7.0] – 2026-12-29
 ### Added
 - Skill **`fh-scenario-flowchart`** with `scripts/tracker_link.js`: after a scenario is won, unlocked or locked, builds a share link for the storyline tracker from the wiki state, puts screenshot and link on the Scenarios page and archives the previous ones; missing facts are asked once and written into the wiki (`fh-scenario-profile`, `fh-wiki-basics`, `data-model.md`).
 - Image type **Annals scene**: a generated scene for a chronicle chapter without a scenario, event or construction scene, or for a second key moment of a chapter (`schema.md`, `image-catalog.md`, `fh-img-basics`).
