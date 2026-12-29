@@ -22,7 +22,7 @@ Names here describe concepts. In an existing space, use the names that exist the
 | Play Session | 🎲 | Profile Play Session | fh-session-log |
 | Source | 📚 | Profile Source | fh-source-import |
 | Annals entry | 📜 | Profile Annals entry | fh-chronicle (section 7) |
-| Open question | ❓ | Profile Open question | fh-session-log |
+| Open question | ❓ | Profile Open question | – (see `schema.md`) |
 | Image | 🖼️ | Profile Image | fh-img-place |
 | Prompt Attributes | 🖌️ | Profile Prompt Attributes | fh-prompt-attributes |
 
