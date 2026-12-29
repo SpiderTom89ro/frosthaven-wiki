@@ -17,6 +17,7 @@ Load `fh-wiki-basics` first.
 - **Depicted in:** Image objects that show it (reverse of "Depicts").
 
 ## Content, in this order
+0. **Image** at the top: the Gallery image, once it exists.
 1. **## Background:** one coherent text: origin, culture, relations to other races, known classes, experiences in the campaign. Links to classes, NPCs, locations, factions. Merge all sources into one text.
 2. An **empty paragraph**, then an **embedded list** of the query "Known members" (tab "NPCs + Characters", list layout), filtered on "Belongs to race" = this race. No heading above it. If the wiki tool cannot filter on "this page" (Anytype cannot), the filter is set by hand on each page and stays empty with a note in the template (backend skill).
 3. **## Sources:** a list of links to the Source objects.

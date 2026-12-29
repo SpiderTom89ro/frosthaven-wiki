@@ -36,7 +36,7 @@
 
 ## Content blocks
 - Object references: `<mention object_id="…">Name</mention>` shows the object's icon; `[text](anytype://object?objectId=…)` is a plain link without icon. Both also work in table cells and headings. A mention stores the text sent with it; send the object's current name. Which form to use where: `fh-wiki-basics`, section 5.
-- Never insert links with `replace_text`; it produces raw text. Rewrite the whole paragraph with the link in it.
+- Never insert links with `replace_text`; it produces raw text. Rewrite the whole paragraph with the link in it. Changing plain text next to a mention with `replace_text` is fine; the mention stays intact.
 - Objects without a template: create with `template: none` and send the content blocks along.
 - Swap the image in an existing image block: `update_block` with `{"id": "<block>", "set": {"object_id": "<file id>"}}`. `update_block` takes only `id`, `match` and `set`, no `block`.
 - Add a table row: `update_block` on the table with the full `rows` list; existing rows keep their `id`, the new row has none (its id comes back in `created_blocks`). Single cells: `set_cell`.

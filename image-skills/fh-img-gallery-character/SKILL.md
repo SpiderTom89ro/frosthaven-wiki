@@ -42,4 +42,4 @@ Two people; both recognisable; same scale; the pose as described (arms around sh
 - Post-process to exactly 1600×900 and save as `Character_<name>_Gallery.png` (or the prefix the project folder uses), in the folder the project instructions name.
 
 ## 5. Place
-- `fh-img-place`, kind Gallery image (Image object "Depicts" the character and the player; Created with, Time and Location as in `consistency.md`, section 6). The character's icon is set by `fh-img-portrait-class-icon`, not here.
+- `fh-img-place`, kind Gallery image (Image object "Depicts" the character and the player; first block of the character page; Created with, Time and Location as in `consistency.md`, section 6). The character's icon is set by `fh-img-portrait-class-icon`, not here.

@@ -20,6 +20,7 @@ Normal list: **Belongs to faction** (the party's faction), **Fights in** (scenar
 - **Icon:** the icon file of its class (`fh-img-portrait-class-icon`). **Gallery image:** the character and its player together (`fh-img-gallery-character`).
 
 ## Character sections
+0. **Image** at the top: the Gallery image, once it exists.
 1. **Personal quest:** the quest in your own words, only as far as the player wants it public.
 2. **Level history:** "Level n: Play Session x / Scenario y", with links.
 3. **Equipment:** one line per item the character ever owned, as a mention: "<item> – bought in Week n" (or crafted, brewed, found, received from …). When the item leaves the character (sold, used up, given to someone, lost), the line stays and gets "– given away in Week m (sold / to <character> / used up)". The **Equipment** property holds only the items owned now. Image skills read this list to know the equipment of week N (`fh-img-basics/references/consistency.md`, section 3).

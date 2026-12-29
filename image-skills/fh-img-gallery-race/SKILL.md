@@ -29,4 +29,4 @@ Load `fh-wiki-basics` and `fh-img-basics` first.
 - Save as `Race_<name>_Gallery.png` (or the prefix the project folder uses).
 
 ## 4. Place
-- `fh-img-place`, kind Gallery image (Image object "Depicts" the race; Created with, Time and Location as in `consistency.md`, section 6).
+- `fh-img-place`, kind Gallery image (Image object "Depicts" the race; first block of the race page; Created with, Time and Location as in `consistency.md`, section 6).

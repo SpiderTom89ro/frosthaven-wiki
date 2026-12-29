@@ -27,4 +27,4 @@ Load `fh-wiki-basics` and `fh-img-basics` first.
 - Save as `NPC_<name>_Gallery.png` (or the prefix the project folder uses).
 
 ## 4. Place
-- `fh-img-place`, kind Gallery image (Image object "Depicts" the NPC; Created with, Time and Location as in `consistency.md`, section 6). The NPC's icon stays the type emoji; never set the portrait as icon.
+- `fh-img-place`, kind Gallery image (Image object "Depicts" the NPC; first block of the NPC page; Created with, Time and Location as in `consistency.md`, section 6). The NPC's icon stays the type emoji; never set the portrait as icon.

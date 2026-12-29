@@ -93,7 +93,7 @@ Week links:
 The full list of properties per type (format, area, targets, reverse, select options) and the sections of every template are in `schema.md`.
 
 ## Images on pages
-- Pages with an image (classes, scenarios, locations, factions, buildings, items, home page) show it at the very top of the content and also in the hidden property **Gallery image** (files). Gallery views take their card image from it.
+- Pages with an image (classes, scenarios, locations, factions, races, NPCs, characters, monsters, buildings, items, home page) show it at the very top of the content and also in the hidden property **Gallery image** (files). Gallery views take their card image from it.
 - **Exception, scenarios:** once won or lost, the top block shows the **Scenario scene** (`fh-img-scenario-scene`); the sticker stays the Gallery image.
 - **Exception, outpost phases:** if the phase has scenes, the top block is one row with them side by side, in step order (Outpost event, then Construction scene); no image inside the step sections.
 - **Exception, buildings and items:** the top block shows the **full card** (the same file as the File of the building's or item's card Source); the cut-out art goes only into Gallery image. After a building upgrade, swap the top block to the card of the new level.

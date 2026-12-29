@@ -26,6 +26,8 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 - Week counting: outpost phase n ends week n−1 and begins week n, and calendar sections read there belong to the new week; its title is "Outpost phase <n>"; season and year count from Week 0, so Week 20 is summer of year 2 (`fh-outpost-phase-profile`, `fh-week-profile`, `schema.md`).
 - `anytype-api.md`: "this object" placeholder stays empty in the app; property list of embedded query blocks; checkbox of the layout `todo`; the title of the column "Name".
 - Type **Monster**: icon 🧟 instead of 👹 (`schema.md`, `data-model.md`). Existing spaces keep their icon unless the user wants the change.
+- Races, NPCs and characters show their Gallery image as the first block of the page, like factions and locations; monsters added to the same list (`data-model.md`, `fh-npc-profile`, `fh-race-profile`, `fh-character-profile`, `fh-img-gallery-npc`, `fh-img-gallery-race`, `fh-img-gallery-character`).
+- `anytype-api.md`: `replace_text` can change plain text next to a mention.
 
 ### Migration
 - Turn every item of the old "Open questions" checklists into an Open question object with Concerns, replace the checklist by the embedded query, then change the templates of NPC, Faction and Location.

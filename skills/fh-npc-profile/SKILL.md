@@ -16,10 +16,10 @@ Load `fh-wiki-basics` first.
 - **Stays in:** location(s), if known (reverse: Hosts NPCs on the location).
 - **Supported by:** sources.
 - **Depicted in:** Image objects that show it (reverse of "Depicts").
-- **Icon:** always the type emoji. Portraits go only into Gallery image and Image objects, never into the icon.
+- **Icon:** always the type emoji. Portraits go into Gallery image, the first block of the page and Image objects, never into the icon.
 
 ## Sections
-0. **At a glance** (callout at the top, no heading): one sentence: who they are and why they matter.
+0. **At a glance** (callout below the top image, no heading): one sentence: who they are and why they matter.
 1. **Appearance** (text): only how they look and come across, from what the group has seen or read. No encounters here.
 2. **What we know** (bullet list): facts about them and their story so far, with links.
 3. **Relationship to the group** (text): how they treat the party, deals, debts, conflicts.
