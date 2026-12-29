@@ -10,7 +10,7 @@ Load `fh-wiki-basics` first.
 One object per week, for the outpost phase at its start. Week 0 (prologue) has none. The week page only mentions this object; resources, values and the week's scenarios stay on the week (`fh-week-profile`).
 
 ## Properties
-- **Title:** "Outpost phase week <n>" (in the wiki language), no leading zeros.
+- **Title:** "Outpost phase <n>" (in the wiki language), no leading zeros.
 - **Happens in:** the week (reverse: Includes outpost phase).
 - **Week No.:** the week's number, so the overview can sort.
 - **Contains play sessions:** the play session(s) it was played in (reverse: Contains outpost phases).
@@ -18,7 +18,7 @@ One object per week, for the outpost phase at its start. Week 0 (prologue) has n
 
 ## Sections
 One section per step, each in short prose with links (plain links in sentences, see `fh-wiki-basics`, section 5):
-1. **Passage of time:** the week ticked off, sections due from the calendar (only that something was due, never unread content).
+1. **Passage of time:** which week has ended and which begins ("Week <n−1> has ended, week <n> begins."), sections due from the calendar, which belong to the new week (only that something was due, never unread content).
 2. **Outpost event:** which event card and which option; link the Event object. Its details live on the event page (`fh-event-profile`).
 3. **Building operations:** what the buildings did.
 4. **Downtime:** buying, selling, brewing, crafting, enhancing, per character. Items sold or passed on are "given away" in this week (`fh-item-profile`).

@@ -18,6 +18,7 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 - `fh-session-log`: the plan lists every touched object without a Gallery image, default "do"; the go-ahead covers generated images; the final check re-reads every Gallery image in the table.
 - `fh-img-gallery-location`: a place already shown in a scene is derived from that scene.
 - `consistency.md`, `fh-img-place`, `fh-img-scenario-scene`, `fh-img-reference`: the Origin of every generated image links the input images that were really sent, numbered like "Image n" in the prompt; the final check looks for input images and prompt; replaced references are noted with the path of the old file.
+- Week counting: outpost phase n ends week n−1 and begins week n, and calendar sections read there belong to the new week; its title is "Outpost phase <n>"; season and year count from Week 0, so Week 20 is summer of year 2 (`fh-outpost-phase-profile`, `fh-week-profile`, `schema.md`).
 
 ## [0.6.1] – 2026-12-19
 ### Changed

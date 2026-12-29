@@ -16,7 +16,7 @@ Load `fh-wiki-basics` first.
 ## Future weeks
 - Create a future week only when a calendar entry points to it, with Week status upcoming. Do not create empty future weeks.
 - **Target week:** "in N weeks" = the week in which the instruction was read + N. Read during a scenario → the week of that scenario; read in an outpost phase → the week that outpost phase starts. "At the start of next summer/winter" → the first week of that season after the current week. If the wording is unclear, or the target week is the current week or already done, ask the user.
-- **Season and year of week n:** year = ⌊(n − 1) / 20⌋ + 1; summer if (n − 1) mod 20 is less than 10, otherwise winter (a season has 10 weeks, a year 20). Example: Week 12 = winter, year 1; Week 21 = summer, year 2.
+- **Season and year of week n:** year = ⌊n / 20⌋ + 1; summer if n mod 20 is less than 10, otherwise winter (a season has 10 weeks, a year 20). Example: Week 10 = winter, year 1; Week 20 = summer, year 2; Week 40 = summer, year 3.
 - **Adding an entry:** read the target week first. If it does not exist, create it (title, Week No., Season, Year, Week status upcoming, template). If its table already lists the section, do not add it again. Otherwise add one row Section · Origin, and replace a "no entries" line with the table.
 - **Removing an entry:** if a text removes a section from the calendar, delete its row. If an upcoming week is left with no entries, ask the user whether to move it to the Bin.
 - In a new campaign, create the weeks for the entries pre-printed on the calendar sheet (ask the user for them; do not take them from the game material).

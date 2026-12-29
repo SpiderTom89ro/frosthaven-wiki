@@ -118,7 +118,7 @@ Template: H2 Calendar entries · table (Section · Origin) — H2 Outpost phase 
 Query "Calendar" over this type, sorted by Week No.: tab 1 "Played weeks" (Week status is not upcoming, so it includes the current week), tab 2 "Upcoming weeks" (Week status is upcoming).
 
 ## Outpost Phase
-Icon 🏘️ · template "Profile Outpost Phase" · type view sorted by Week No. · object name "Outpost phase week <n>"
+Icon 🏘️ · template "Profile Outpost Phase" · type view sorted by Week No. · object name "Outpost phase <n>"
 
 The outpost phase at the start of a week. Week 0 has none.
 
