@@ -1,6 +1,6 @@
 ---
 name: fh-npc-profile
-description: Create or update an NPC page in a Frosthaven campaign wiki - life status, faction, race, appearance, what the group knows and the relationship to the party. Use when a named character of the game world appears or changes.
+description: Create or update an NPC page in a Frosthaven campaign wiki - life status, faction, race, appearance, what the group knows and the relationship to the party. Use when a named character of the game world, or an unnamed one shown in an Annals or chronicle image, appears or changes.
 ---
 
 # NPC page
@@ -28,7 +28,7 @@ Load `fh-wiki-basics` first.
 
 ## Spoiler pitfalls
 - Only facts from played scenarios and read sections. No later fate, no hidden allegiance.
-- Unnamed creatures and monster types are not NPCs.
+- A figure from the story that is shown in an image of the Annals or the chronicle is an NPC, even without a name and even if its monster type has its own page. Other unnamed creatures and monster types are not NPCs.
 
 ## Also update
 - The faction ("Leaders & known members"), the race's known members list, the location ("Who is here").

@@ -29,6 +29,7 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 - Type **Monster**: icon 🧟 instead of 👹 (`schema.md`, `data-model.md`). Existing spaces keep their icon unless the user wants the change.
 - Races, NPCs and characters show their Gallery image as the first block of the page, like factions and locations; monsters added to the same list (`data-model.md`, `fh-npc-profile`, `fh-race-profile`, `fh-character-profile`, `fh-img-gallery-npc`, `fh-img-gallery-race`, `fh-img-gallery-character`).
 - `anytype-api.md`: `replace_text` can change plain text next to a mention.
+- `fh-npc-profile`: a figure from the story that is shown in an image of the Annals or the chronicle is an NPC, even without a name and even if its monster type has its own page.
 
 ### Migration
 - Turn every item of the old "Open questions" checklists into an Open question object with Concerns, replace the checklist by the embedded query, then change the templates of NPC, Faction and Location.
