@@ -71,13 +71,14 @@ Use the tables in `references/plan-template.md`. Nothing is written to the wiki 
 | What happened | Skill |
 |---|---|
 | Scenario started, continued or finished | `fh-scenario-profile` |
-| Scenario, building or class unlocked | matching profile skill (unlocked objects get only name, number, status and what unlocked them) |
+| Scenario, building or class unlocked | matching profile skill (unlocked objects get only name, number, status and what unlocked them; scenarios also Needs, which decides between unlocked and locked) |
 | Event drawn and resolved | `fh-event-profile` |
 | Outpost phase played | `fh-outpost-phase-profile` (incl. Contains play sessions ↔ Contains outpost phases) |
 | Resources, morale | `fh-week-profile` |
 | Section or card adds a calendar entry | `fh-week-profile` (create or update the target week, row in Calendar entries) |
 | New week started in the outpost phase | `fh-week-profile` (set statuses), `fh-outpost-phase-profile` (new object for the new week), then `fh-chronicle` (close the previous week) |
 | Building built, upgraded, damaged | `fh-building-profile` |
+| Boat, sled or climbing gear built | `fh-building-profile` (Workshop: Built; unlock the scenarios that were waiting for it) |
 | Section read, card or page used | `fh-source-import` |
 | New or changed NPC, faction, location, race, class | matching profile skill |
 | Question about the world raised or answered | Open question object: create it with Concerns, or tick it and fill Answer (`schema.md`, Open question) |

@@ -37,3 +37,4 @@ Scenes of the phase (Outpost event, Construction scene; `image-catalog.md`, Scen
 - The week: Includes outpost phase, and the mention in its "Outpost phase" section.
 - The play session: Contains outpost phases, and the phase as an item under "Course".
 - Events (Happens in → week), buildings (Happens in → week, status) and Sources, through their own profile skills.
+- Boat, sled or climbing gear built: the Workshop's Built and the scenarios waiting for it (`fh-building-profile`, Also update).

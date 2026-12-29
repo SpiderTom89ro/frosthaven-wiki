@@ -66,6 +66,7 @@ One key per property; a shared property uses the same key on every type.
 | Has prompt attributes | `fh_hat_prompt_attribute` | objects |
 | File | `fh_datei` | files |
 | Status | `fh_szenario_status` | select |
+| Needs | `fh_benoetigt` | multi_select |
 | Takes place in | `fh_ort` | objects |
 | Scenario No. | `fh_szenario_nummer` | number |
 | Fought by | `fh_charaktere` | objects |
@@ -79,6 +80,7 @@ One key per property; a shared property uses the same key on every type.
 | Building status | `fh_gebaeude_status` | select |
 | Level | `fh_stufe` | number |
 | Building No. | `fh_gebaeude_nr` | number |
+| Built | `fh_gebaut` | multi_select |
 | Week No. | `fh_wochen_nr` | number |
 | Season | `fh_saison` | select |
 | Week status | `fh_wochen_status` | select |

@@ -9,6 +9,7 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 - Annals entry: properties **Depicted in** and **Gallery image**, sections Images and Description (property block), link to the chronicle chapter; second view "Gallery" in the Annals query.
 - Type **Open question** (❓, checkbox = answered) with Concerns and Answer, query "Open questions" with a widget below Annals; embedded on NPC, faction and, new, location pages instead of a checklist (`schema.md`, `data-model.md`, `schema-mapping.md`, `fh-npc-profile`, `fh-faction-profile`, `fh-location-profile`, `fh-session-log`, `fh-space-setup`).
 - Event pages: card front and **censored card back** at the top (whole card; everything the group did not read is inked over), script `fh-event-profile/scripts/censor_event_back.py`; property **Drawn at** (outpost phase or scenario; reverse Includes events, now also on Scenario and Outpost Phase); sections **Context** and **Sources** (`fh-event-profile`, `fh-scenario-profile`, `fh-outpost-phase-profile`, `schema.md`, `data-model.md`, `schema-mapping.md`).
+- Scenario conditions: properties **Needs** (Scenario) and **Built** (Workshop) with boat, sled and climbing gear. A scenario stays locked until everything it needs is built and is unlocked as soon as the building is recorded; further kinds of conditions are never named. `tracker_link.js` checks status against Needs, passes what is built to the tracker, and looks up needs without spoilers with `--needs` (`fh-scenario-profile`, `fh-building-profile`, `fh-outpost-phase-profile`, `fh-session-log`, `fh-scenario-flowchart`, `schema.md`, `schema-mapping.md`).
 
 ### Changed
 - `fh-space-setup`: the scenario flowchart is a section on the Scenarios page, no longer a separate page.
@@ -40,6 +41,7 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 - Turn every item of the old "Open questions" checklists into an Open question object with Concerns, replace the checklist by the embedded query, then change the templates of NPC, Faction and Location.
 - Add the section Road event after Starting situation to the Scenario template and to existing scenario pages, and delete paragraphs that state the scenario goal.
 - Events: add Drawn at to the type and Includes events to Scenario and Outpost Phase, fill both directions, move Happens in to the header, and add the card row and the sections Context and Sources to the Event template and to existing event pages. Replace cropped card backs on event card Sources by censored ones.
+- Scenarios and buildings: add Needs to the Scenario type and Built to the Building type, look up Needs for every scenario that is unlocked but not played, fill Built on the Workshop, and set scenarios whose needs are not built yet to locked.
 
 ## [0.6.1] – 2026-12-19
 ### Changed

@@ -13,14 +13,17 @@ Load `fh-wiki-basics` first. The wiki is always the source; nothing is read back
 - Not for interrupted or lost scenarios (the tracker shows them as open) and not for text corrections.
 
 ## 1. Read the state, sparingly
-- Get number, status and unlocks of all scenarios with **one query**.
+- Get number, status, unlocks, Needs and Locked by of all scenarios with **one query**, and Built from the Workshop page.
 - Keep the state file (`state.json`, format in the script header) between runs. Open only scenario pages changed since its last update, and take from them the chest (section Chest), decisions and items found.
 - **Random item:** an item drawn from the loot deck in the scenario (item page, Origin). Nothing in the wiki = none was drawn; do not ask.
 - `items`: numbers of blueprints and items gained from chests and loot.
+- `needs` (per scenario) and `built`: from Needs and Built, in the English words of the script header; a scenario with Locked by filled gets `"locked_by": true`.
 
 ## 2. Build the link
 - Game data: `resources/js/games/fh.json` from `github.com/teamducro/gloomhaven-storyline`. It contains spoilers: never show it or quote from it, and do not store it in the plugin.
 - `node scripts/tracker_link.js state.json fh.json`. The link always holds the complete state, no delta.
+- If a status does not fit Needs and Built, the script says so and prints no link: correct the wiki first (`fh-scenario-profile`, "Needs and status"), then the state file.
+- `--needs fh.json <numbers>` only looks up what scenarios need, without spoilers.
 - Meaning of the `answer` numbers: `resources/js/lang/en/prompts.js` in the same repository. Read only the entry the script names.
 
 ## 3. Unsure? Ask once, then record it

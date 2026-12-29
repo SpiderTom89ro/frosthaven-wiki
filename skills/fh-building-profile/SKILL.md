@@ -11,6 +11,7 @@ Load `fh-wiki-basics` first.
 - **Title:** English building name, e.g. "Hunting Lodge".
 - **Building No.:** number from the building card.
 - **Building status** (unlocked · built · damaged · wrecked) and **Level**.
+- **Built** (Workshop only): what the group has built there: boat · sled · climbing gear. Empty on every other building.
 - **Happens in:** the week it was built (starting buildings → Week 0).
 - Causal relations, both directions: Unlocked by / Unlocks (scenarios, events, buildings, classes).
 - **Mentions:** every NPC, faction, location and race the group meets or hears of in it, not only the first time (reverse: Mentioned in).
@@ -31,6 +32,7 @@ Load `fh-wiki-basics` first.
 - Sections read when building (e.g. a new NPC appearing) go in as Sources; do not read neighbouring sections.
 
 ## Also update
+- **Boat, sled or climbing gear built in the Workshop:** add it to **Built** and to the upgrade history with the week. Then go through every **locked** scenario with **Needs** filled and **Locked by** empty: if everything it needs is now built, set it to **unlocked** (`fh-scenario-profile`, "Needs and status"). Refresh the flowchart once at the end of the task and name the scenarios that became playable in the report.
 - The week's construction step.
 - Unlocked classes (`fh-class-profile`, status "Unlocked") and mentioned NPCs ("Mentioned in").
 - **Items:** when a building that makes items (e.g. Craftsman, Alchemist) is built or upgraded, add the items it makes available as Item objects (`fh-item-profile`): Unlocked by → the building, Known since → the week.

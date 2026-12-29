@@ -4,7 +4,7 @@ Target structure for a new campaign wiki (called the *space*), built by `fh-spac
 
 - **Names are concepts.** Display names are created in the wiki language (e.g. "Supported by" → "Belegt durch", "Gallery image" → "Gallery image").
 - **Tool-specific details** (API keys, page layouts, how areas and views are built) are in the backend skill, e.g. `fh-backend-anytype/references/schema-mapping.md`.
-- **Format:** `objects` = relation to other pages · `select` · `number` · `text` · `date` · `files`.
+- **Format:** `objects` = relation to other pages · `select` · `multi-select` · `number` · `text` · `date` · `files`.
 - **Area:** `header` = shown prominently under the title · `list` = normal property list · `hidden` = hidden. A wiki tool without these areas keeps the order (header first) and leaves hidden properties at the end.
 - **Reverse:** the property on the target that holds the other direction. Always maintain both directions. "one-sided" = intentionally without reverse.
 - **Template:** sections of the default template in order. Block types: `H2` heading · `H3` subheading · `text` paragraph · `list` bullet list · `checkbox` checkbox list · `callout` · `query` embedded query. Placeholders in italics.
@@ -39,6 +39,7 @@ Icon ⚔️ · template "Profile Scenario" · type view sorted by Scenario No.
 | Property | Format | Area | Targets / options | Reverse |
 |---|---|---|---|---|
 | Status | select | header | unlocked · running · won · lost · locked | – |
+| Needs | multi-select | header | boat · sled · climbing gear · further condition (option added when first needed) | – |
 | Takes place in | objects | header | Location | Setting of |
 | Happens in | objects | header | Week | Includes scenarios |
 | Scenario No. | number | list | – | – |
@@ -85,6 +86,7 @@ Icon 🛖 · template "Profile Building" · type view sorted by Building No.
 | Building status | select | header | unlocked · built · damaged · wrecked | – |
 | Level | number | header | – | – |
 | Building No. | number | list | – | – |
+| Built | multi-select | list | boat · sled · climbing gear (Workshop only) | – |
 | Unlocked by | objects | list | Scenario, Event, Building, Class | Unlocks |
 | Unlocks | objects | list | Scenario, Event, Building, Class, Item | Unlocked by |
 | Mentions | objects | list | NPC, Faction, Location, Race | Mentioned in |
