@@ -15,7 +15,7 @@ Load `fh-wiki-basics` first.
 
 ## 2. Spoiler check
 - Section Book pages hold several sections. Use **only the sections the group read**. Summarise nothing else from the page.
-- Event cards: only the chosen option's outcome.
+- Event cards: only the branch that happened. The File holds the front and the censored back (`fh-event-profile`, Censored card back), never a back that is only cropped to the chosen option: it can still show the branch that did not happen.
 - Item cards: only items the group knows; never the card back.
 - Character mat backs carry race lore: fine for known races.
 - If the file shows unread material, set the Spoiler note and add the ⚠️ callout.

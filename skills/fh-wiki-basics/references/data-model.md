@@ -64,6 +64,7 @@ Cause and effect use fixed verb pairs with both directions. Long, descriptive na
 | Based in (faction → location) | Hosts factions |
 | Comes from (race → location) | Home of |
 | Reveals (play session → event) | Revealed on |
+| Drawn at (event → scenario, outpost phase) | Includes events |
 | Supports (source → object) | Supported by |
 | Located in | Contains locations |
 | Belongs to faction | Contains NPCs / Contains characters |
@@ -97,6 +98,7 @@ The full list of properties per type (format, area, targets, reverse, select opt
 - **Exception, scenarios:** once won or lost, the top block shows the **Scenario scene** (`fh-img-scenario-scene`); the sticker stays the Gallery image.
 - **Exception, outpost phases:** if the phase has scenes, the top block is one row with them side by side, in step order (Outpost event, then Construction scene); no image inside the step sections.
 - **Exception, buildings and items:** the top block shows the **full card** (the same file as the File of the building's or item's card Source); the cut-out art goes only into Gallery image. After a building upgrade, swap the top block to the card of the new level.
+- **Exception, events:** the top block is one row with the card front and the censored card back (`fh-event-profile`); events have no Gallery image.
 - **Exception, annals entries:** the images of the chronicle chapter stand in the section "Images" with captions; Gallery image is the file of the first one.
 - Play sessions get no image.
 - Player pages show the player's photo as the first block and in an Image object (Depicts ↔ Depicted in); there is no Gallery image property on players.

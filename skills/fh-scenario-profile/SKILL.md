@@ -14,6 +14,7 @@ Load `fh-wiki-basics` first.
 - **Takes place in:** the concrete location(s), never their parent locations (reverse: Setting of).
 - **Mentions:** every NPC, faction, location, race and **monster type** the group meets or hears of in it, not only the first time (reverse: Mentioned in). Every location in Takes place in is listed here as well. Monster types the group fought get a Monster page (`fh-monster-profile`).
 - **Happens in:** week.
+- **Includes events:** the road or boat event drawn on the way there (reverse: Drawn at).
 - **Fought by:** the characters who fought in it (reverse of "Fights in").
 - Causal relations, both directions: Unlocked by / Unlocks (scenarios, events, buildings, classes), Locked by / Locks.
 - **Supported by:** sources (Scenario Book pages, sections read).

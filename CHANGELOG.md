@@ -8,6 +8,7 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 - Image type **Annals scene**: a generated scene for a chronicle chapter without a scenario, event or construction scene, or for a second key moment of a chapter (`schema.md`, `image-catalog.md`, `fh-img-basics`).
 - Annals entry: properties **Depicted in** and **Gallery image**, sections Images and Description (property block), link to the chronicle chapter; second view "Gallery" in the Annals query.
 - Type **Open question** (❓, checkbox = answered) with Concerns and Answer, query "Open questions" with a widget below Annals; embedded on NPC, faction and, new, location pages instead of a checklist (`schema.md`, `data-model.md`, `schema-mapping.md`, `fh-npc-profile`, `fh-faction-profile`, `fh-location-profile`, `fh-session-log`, `fh-space-setup`).
+- Event pages: card front and **censored card back** at the top (whole card; everything the group did not read is inked over), script `fh-event-profile/scripts/censor_event_back.py`; property **Drawn at** (outpost phase or scenario; reverse Includes events, now also on Scenario and Outpost Phase); sections **Context** and **Sources** (`fh-event-profile`, `fh-scenario-profile`, `fh-outpost-phase-profile`, `schema.md`, `data-model.md`, `schema-mapping.md`).
 
 ### Changed
 - `fh-space-setup`: the scenario flowchart is a section on the Scenarios page, no longer a separate page.
@@ -31,10 +32,13 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 - `anytype-api.md`: `replace_text` can change plain text next to a mention.
 - `fh-npc-profile`: a figure from the story that is shown in an image of the Annals or the chronicle is an NPC, even without a name and even if its monster type has its own page.
 - Scenario pages: new section **Road event** after Starting situation; the scenario goal is no longer stated; road and boat events also update the scenario page; the session intake asks for a missing road event (`fh-scenario-profile`, `schema.md`, `fh-event-profile`, `fh-session-log`).
+- Event: Happens in moves to the header (`schema.md`).
+- `fh-source-import`: event card Sources hold the censored back instead of a back cropped to the chosen option, which could show the branch that did not happen.
 
 ### Migration
 - Turn every item of the old "Open questions" checklists into an Open question object with Concerns, replace the checklist by the embedded query, then change the templates of NPC, Faction and Location.
 - Add the section Road event after Starting situation to the Scenario template and to existing scenario pages, and delete paragraphs that state the scenario goal.
+- Events: add Drawn at to the type and Includes events to Scenario and Outpost Phase, fill both directions, move Happens in to the header, and add the card row and the sections Context and Sources to the Event template and to existing event pages. Replace cropped card backs on event card Sources by censored ones.
 
 ## [0.6.1] – 2026-12-19
 ### Changed

@@ -14,6 +14,7 @@ One object per week, for the outpost phase at its start. Week 0 (prologue) has n
 - **Happens in:** the week (reverse: Includes outpost phase).
 - **Week No.:** the week's number, so the overview can sort.
 - **Contains play sessions:** the play session(s) it was played in (reverse: Contains outpost phases).
+- **Includes events:** the outpost event drawn in it (reverse: Drawn at).
 - **Supported by:** Sources of sections read during the phase, e.g. a construction section (reverse: Supports).
 
 ## Sections

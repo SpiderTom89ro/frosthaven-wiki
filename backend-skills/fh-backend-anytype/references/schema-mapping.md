@@ -74,6 +74,7 @@ One key per property; a shared property uses the same key on every type.
 | Event No. | `fh_ereignis_nr` | text |
 | Event kind | `fh_ereignis_art` | select |
 | Chosen option | `fh_option` | select |
+| Drawn at | `fh_gezogen_bei` | objects |
 | Revealed on | `fh_aufgedeckt_an` | objects |
 | Building status | `fh_gebaeude_status` | select |
 | Level | `fh_stufe` | number |

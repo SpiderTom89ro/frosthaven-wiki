@@ -49,6 +49,7 @@ Icon ⚔️ · template "Profile Scenario" · type view sorted by Scenario No.
 | Locked by | objects | list | Scenario | Locks |
 | Locks | objects | list | Scenario | Locked by |
 | Contains play sessions | objects | list | Play Session | Contains scenarios |
+| Includes events | objects | list | Event | Drawn at |
 | In the annals | objects | list | Annals entry | Concerns |
 | Supported by | objects | list | Source | Supports |
 | Depicted in | objects | list | Image | Depicts |
@@ -64,16 +65,17 @@ Icon ⚡ · template "Profile Event" · type view sorted by Event No.
 | Event No. | text | header | e.g. SO-05 | – |
 | Event kind | select | header | Summer Outpost · Summer Road · Winter Outpost · Winter Road · Boat | – |
 | Chosen option | select | header | A · B | – |
+| Happens in | objects | header | Week | Includes events |
+| Drawn at | objects | header | Outpost Phase (outpost event), Scenario (road or boat event) | Includes events |
 | Unlocked by | objects | list | Scenario, Event, Building, Class | Unlocks |
 | Unlocks | objects | list | Scenario, Event, Building, Class, Item | Unlocked by |
-| Happens in | objects | list | Week | Includes events |
 | Mentions | objects | list | NPC, Faction, Location, Race | Mentioned in |
 | Revealed on | objects | list | Play Session | Reveals |
 | In the annals | objects | list | Annals entry | Concerns |
 | Supported by | objects | list | Source | Supports |
 | Depicted in | objects | list | Image | Depicts |
 
-Template: H2 Situation · text — H2 Our decision · text — H2 Outcome · text
+Template: row (card front, censored card back) — H2 Situation · text — H2 Our decision · text — H2 Outcome · text — H2 Context · text — H2 Sources · list
 
 ## Building
 Icon 🛖 · template "Profile Building" · type view sorted by Building No.
@@ -127,6 +129,7 @@ The outpost phase at the start of a week. Week 0 has none.
 | Happens in | objects | header | Week | Includes outpost phase |
 | Week No. | number | header | same number as the week (for sorting) | – |
 | Contains play sessions | objects | list | Play Session (the session it was played in) | Contains outpost phases |
+| Includes events | objects | list | Event | Drawn at |
 | Supported by | objects | list | Source | Supports |
 
 Template: H2 1. Passage of time · text — H2 2. Outpost event · text — H2 3. Building operations · text — H2 4. Downtime · text — H2 5. Construction · text
