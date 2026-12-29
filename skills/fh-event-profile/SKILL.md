@@ -29,6 +29,7 @@ Load `fh-wiki-basics` first.
 - Do not create objects for unread sections the event points to.
 
 ## Also update
-- The Outpost Phase object of the week (section 2. Outpost event) and the week (resources and values).
+- Outpost event: the Outpost Phase object of the week (section 2. Outpost event). Road or boat event: the scenario the group was travelling to (section Road event).
+- The week (resources and values).
 - Anything triggered (sections as Sources, buildings, NPCs).
 - Open questions this raises or answers: propose them to the user, create or tick them only after their OK (`schema.md`, Open question).

@@ -12,7 +12,7 @@ The work runs in two phases: **plan** (steps 0–3, nothing is written to the wi
 ## 0. Intake
 - Notes arrive as a file or pasted text. Read them completely.
 - Separate **late additions** for earlier sessions (e.g. masteries, purchases in an earlier outpost phase) from what happened this session, and list them separately in the plan.
-- Note the obvious gaps (session number, scenario name, outcome). Do not ask yet; most gaps are answered by step 1.
+- Note the obvious gaps (session number, scenario name, outcome, road event of a newly started scenario that was not linked directly from the previous one). Do not ask yet; most gaps are answered by step 1.
 
 ## 1. Read the current state
 Read from the wiki before planning; never plan from memory:

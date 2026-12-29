@@ -30,9 +30,11 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 - Races, NPCs and characters show their Gallery image as the first block of the page, like factions and locations; monsters added to the same list (`data-model.md`, `fh-npc-profile`, `fh-race-profile`, `fh-character-profile`, `fh-img-gallery-npc`, `fh-img-gallery-race`, `fh-img-gallery-character`).
 - `anytype-api.md`: `replace_text` can change plain text next to a mention.
 - `fh-npc-profile`: a figure from the story that is shown in an image of the Annals or the chronicle is an NPC, even without a name and even if its monster type has its own page.
+- Scenario pages: new section **Road event** after Starting situation; the scenario goal is no longer stated; road and boat events also update the scenario page; the session intake asks for a missing road event (`fh-scenario-profile`, `schema.md`, `fh-event-profile`, `fh-session-log`).
 
 ### Migration
 - Turn every item of the old "Open questions" checklists into an Open question object with Concerns, replace the checklist by the embedded query, then change the templates of NPC, Faction and Location.
+- Add the section Road event after Starting situation to the Scenario template and to existing scenario pages, and delete paragraphs that state the scenario goal.
 
 ## [0.6.1] – 2026-12-19
 ### Changed

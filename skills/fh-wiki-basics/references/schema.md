@@ -54,7 +54,7 @@ Icon ⚔️ · template "Profile Scenario" · type view sorted by Scenario No.
 | Depicted in | objects | list | Image | Depicts |
 | Gallery image | files | hidden | – | – |
 
-Template: image (Scenario scene, once it exists) — H2 Starting situation · text — H2 Beginning · text — H2 Course · text — H2 Ending · text — H2 Highlights at the table · text — H2 Chest · text — H2 Consequences · list — H2 Sections read · list
+Template: image (Scenario scene, once it exists) — H2 Starting situation · text — H2 Road event · text — H2 Beginning · text — H2 Course · text — H2 Ending · text — H2 Highlights at the table · text — H2 Chest · text — H2 Consequences · list — H2 Sections read · list
 
 ## Event
 Icon ⚡ · template "Profile Event" · type view sorted by Event No.

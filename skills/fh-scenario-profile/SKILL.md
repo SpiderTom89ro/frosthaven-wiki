@@ -22,14 +22,15 @@ Load `fh-wiki-basics` first.
 - **Top of the page:** the **Scenario scene** once the scenario is won or lost (`fh-img-scenario-scene`); until then the sticker.
 
 ## Sections
-1. **Starting situation:** why the group goes there, in prose.
-2. **Beginning:** the first room and what awaits.
-3. **Course:** what happened behind the doors, in order.
-4. **Ending:** how it ended.
-5. **Highlights at the table:** memorable moments, exhaustions, close calls.
-6. **Chest:** one sentence on what the treasure chest held and who opened it; if the scenario has none, say so.
-7. **Consequences:** what changed in the world, with links. Facts go in the relations; the prose tells the story.
-8. **Sections read:** a list of links to the Source objects of every section read in this scenario.
+1. **Starting situation:** why the group goes there, in prose. Never state the scenario goal from the Scenario Book.
+2. **Road event:** which event card and which option, one sentence on what happened and its effect; link the Event object ("Summer Road Event SR-12 (Option A): …"). Its details live on the event page (`fh-event-profile`). If there was none, say so and why (start of the campaign, linked directly from the previous scenario, forgotten). Not recorded: ask the user, do not guess. Not played yet: "Not played."
+3. **Beginning:** the first room and what awaits.
+4. **Course:** what happened behind the doors, in order.
+5. **Ending:** how it ended.
+6. **Highlights at the table:** memorable moments, exhaustions, close calls.
+7. **Chest:** one sentence on what the treasure chest held and who opened it; if the scenario has none, say so.
+8. **Consequences:** what changed in the world, with links. Facts go in the relations; the prose tells the story.
+9. **Sections read:** a list of links to the Source objects of every section read in this scenario.
 
 A scenario in progress fills only what has happened so far. Name the current point ("the group is in the first room").
 
