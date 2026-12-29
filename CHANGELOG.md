@@ -7,7 +7,7 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 - Skill **`fh-scenario-flowchart`** with `scripts/tracker_link.js`: after a scenario is won, unlocked or locked, builds a share link for the storyline tracker from the wiki state, puts screenshot and link on the Scenarios page and archives the previous ones; missing facts are asked once and written into the wiki (`fh-scenario-profile`, `fh-wiki-basics`, `data-model.md`).
 - Image type **Annals scene**: a generated scene for a chronicle chapter without a scenario, event or construction scene, or for a second key moment of a chapter (`schema.md`, `image-catalog.md`, `fh-img-basics`).
 - Annals entry: properties **Depicted in** and **Gallery image**, sections Images and Description (property block), link to the chronicle chapter; second view "Gallery" in the Annals query.
-- Type **Open question** (❓, checkbox = answered) with Concerns and Answer, query "Open questions" with a widget below Annals; embedded on NPC, faction and, new, location pages instead of a checklist (`schema.md`, `schema-mapping.md`, `fh-npc-profile`, `fh-faction-profile`, `fh-location-profile`, `fh-session-log`, `fh-space-setup`).
+- Type **Open question** (❓, checkbox = answered) with Concerns and Answer, query "Open questions" with a widget below Annals; embedded on NPC, faction and, new, location pages instead of a checklist (`schema.md`, `data-model.md`, `schema-mapping.md`, `fh-npc-profile`, `fh-faction-profile`, `fh-location-profile`, `fh-session-log`, `fh-space-setup`).
 
 ### Changed
 - `fh-space-setup`: the scenario flowchart is a section on the Scenarios page, no longer a separate page.
