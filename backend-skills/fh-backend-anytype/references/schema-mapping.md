@@ -36,6 +36,7 @@ How the concepts in `fh-wiki-basics/references/schema.md` and `data-model.md` ar
 | Play Session | `fh_spieleabend` | basic |
 | Source | `fh_quelle_typ` | basic |
 | Annals entry | `fh_annaleneintrag` | basic |
+| Open question | `fh_offene_frage` | todo |
 | Prompt Attributes | `fh_prompt_attribute` | basic |
 | Image | `fh_bild_typ` | basic |
 
@@ -128,7 +129,9 @@ One key per property; a shared property uses the same key on every type.
 | Supports | `fh_belegt` | objects |
 | Spoiler note | `fh_spoiler_hinweis` | text |
 | Annals description | `fh_annalen_beschreibung` | text |
-| Concerns | `fh_betrifft` | objects |
+| Concerns (Annals entry; Open question, there without a reverse) | `fh_betrifft` | objects |
+| Answer | `fh_antwort` | text |
+| Answered (checkbox of the layout `todo`) | `done` | checkbox |
 | Prompt attributes for | `fh_prompt_attribute_fuer` | objects |
 | Prompt attributes for type | `fh_prompt_attribut_fuer_typ` | select |
 | attributes_for_prompt | `fh_attributes_for_prompt` | text |

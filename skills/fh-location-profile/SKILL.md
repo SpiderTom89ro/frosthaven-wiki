@@ -24,6 +24,7 @@ Load `fh-wiki-basics` first.
 3. **Who is here:** linked NPCs and factions.
 4. **Dangers & features:** monsters, hazards, special rules in story terms.
 5. **Located in** and 6. **Contains locations:** link lists matching the properties.
+7. **Open questions** (embedded query, last on the page, no heading): what the group wonders about the place. Never write questions as text on the page. Create one Open question object per question and list every affected page in Concerns; its title must be understandable without the page. On a new page, set the Concerns filter to this page in both tabs and delete the template's note. Answered: tick the question and fill Answer.
 
 ## Spoiler pitfalls
 - Create a location only once the group has visited it or the game has named it to them.

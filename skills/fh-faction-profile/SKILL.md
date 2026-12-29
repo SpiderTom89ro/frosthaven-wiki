@@ -22,7 +22,7 @@ Load `fh-wiki-basics` first.
 2. **Leaders & known members:** linked NPCs with their role.
 3. **Relationship to Frosthaven:** ally, rival, enemy, trading partner, and why.
 4. **Attitude over time:** a short chronological list of changes ("Week 1: … after Scenario 2"), with links.
-5. **Open questions.**
+5. **Open questions** (embedded query, last on the page, no heading): what the group wonders about the faction. Never write questions as text on the page. Create one Open question object per question and list every affected page in Concerns; its title must be understandable without the page. On a new page, set the Concerns filter to this page in both tabs and delete the template's note. Answered: tick the question and fill Answer.
 
 For the party's own faction: self-image of the mercenary group, members are the characters, relationship to Frosthaven as hired help.
 

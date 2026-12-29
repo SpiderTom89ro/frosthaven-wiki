@@ -59,10 +59,13 @@
 - Embedded views need a high `page_size`, otherwise entries are missing.
 - An embedded query (`dataview` block with `object_id`) has its **own views**. Inserting it with only `object_id` gives a block without views; send `properties` and `views` along (copy them from the query).
 - The title of an embedded list is the query's name. Set the tab name with `update_view`. If an embedded list needs its own title, create a separate query with that name instead of renaming a shared one.
-- Queries cannot filter on "this object". In templates, leave the filter empty with a note; set it by hand on each page.
+- Queries cannot filter on "this object". The API accepts the placeholder `_filter_template_2_`, but the list stayed empty in the app (tested 2026-12). Use the page's own object id as a fixed filter. In templates, leave the filter empty with a note; set it on each page.
 - Graphs can only be filtered by node type, not by relation. The filter value must be the type's **object id** (`get-type` → `id`, e.g. `bafyrei…`), never the type key (`fh_person`): with keys the view stays empty without any error. After setting a filter, read the view with `get-collection-objects` and `view` and check that it returns objects.
 - Kanban views can only group by select, multi-select or checkbox properties. A `group_by` on an objects property (e.g. Happens in → Week) is silently dropped and the view stays empty.
 - Queries and collections keep their **own property list** (dataview properties), separate from the type. A property must be in that list before a view can use it as cover, column, sort or filter; having it on the type is not enough. Add it with `update_view` and a column entry (`hidden: true` if it should not show). Old properties can linger in that list after the type changed.
+- Embedded query blocks also keep their own property list. A filter on a property missing there can look saved and be gone on the next read. Insert the block anew with the property in `properties`, delete the old block, then re-read.
+- Types with layout `todo` show a checkbox (property `done`) instead of the emoji. It can be ticked directly in lists and in `compact_list` widgets. Filter with `done = false` / `done = true`.
+- The column title "Name" cannot be changed for one list. Renaming the property changes it in the whole space.
 - Remove lingering columns per view with `update_view` and `columns: {"<key>": null}`. A sort on a property that no longer exists silently does nothing; replace it.
 
 ## Files and covers

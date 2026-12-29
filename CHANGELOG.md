@@ -7,6 +7,7 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 - Skill **`fh-scenario-flowchart`** with `scripts/tracker_link.js`: after a scenario is won, unlocked or locked, builds a share link for the storyline tracker from the wiki state, puts screenshot and link on the Scenarios page and archives the previous ones; missing facts are asked once and written into the wiki (`fh-scenario-profile`, `fh-wiki-basics`, `data-model.md`).
 - Image type **Annals scene**: a generated scene for a chronicle chapter without a scenario, event or construction scene, or for a second key moment of a chapter (`schema.md`, `image-catalog.md`, `fh-img-basics`).
 - Annals entry: properties **Depicted in** and **Gallery image**, sections Images and Description (property block), link to the chronicle chapter; second view "Gallery" in the Annals query.
+- Type **Open question** (❓, checkbox = answered) with Concerns and Answer, query "Open questions" with a widget below Annals; embedded on NPC, faction and, new, location pages instead of a checklist (`schema.md`, `schema-mapping.md`, `fh-npc-profile`, `fh-faction-profile`, `fh-location-profile`, `fh-session-log`, `fh-space-setup`).
 
 ### Changed
 - `fh-space-setup`: the scenario flowchart is a section on the Scenarios page, no longer a separate page.
@@ -23,6 +24,10 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 - `fh-img-gallery-location`: a place already shown in a scene is derived from that scene.
 - `consistency.md`, `fh-img-place`, `fh-img-scenario-scene`, `fh-img-reference`: the Origin of every generated image links the input images that were really sent, numbered like "Image n" in the prompt; the final check looks for input images and prompt; replaced references are noted with the path of the old file.
 - Week counting: outpost phase n ends week n−1 and begins week n, and calendar sections read there belong to the new week; its title is "Outpost phase <n>"; season and year count from Week 0, so Week 20 is summer of year 2 (`fh-outpost-phase-profile`, `fh-week-profile`, `schema.md`).
+- `anytype-api.md`: "this object" placeholder stays empty in the app; property list of embedded query blocks; checkbox of the layout `todo`; the title of the column "Name".
+
+### Migration
+- Turn every item of the old "Open questions" checklists into an Open question object with Concerns, replace the checklist by the embedded query, then change the templates of NPC, Faction and Location.
 
 ## [0.6.1] – 2026-12-19
 ### Changed

@@ -24,7 +24,7 @@ Load `fh-wiki-basics` first.
 2. **What we know** (bullet list): facts about them and their story so far, with links.
 3. **Relationship to the group** (text): how they treat the party, deals, debts, conflicts.
 4. **Encounters** (bullet list): one item per encounter: "<scenario, event or week, linked>: what happened". Matches "Mentioned in".
-5. **Open questions** (checkboxes): what the group wonders about them, in italics if it is still a placeholder.
+5. **Open questions** (embedded query, last on the page, no heading): what the group wonders about them. Never write questions as text on the page. Create one Open question object per question and list every affected page in Concerns; its title must be understandable without the page. On a new page, set the Concerns filter to this page in both tabs and delete the template's note. Answered: tick the question and fill Answer.
 
 ## Spoiler pitfalls
 - Only facts from played scenarios and read sections. No later fate, no hidden allegiance.

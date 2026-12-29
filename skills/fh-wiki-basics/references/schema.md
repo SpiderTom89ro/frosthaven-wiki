@@ -150,7 +150,7 @@ Icon 🧑 · template "Profile NPC"
 | Gallery image | files | hidden | – | – |
 | Has prompt attributes | objects | hidden | Prompt Attributes | Prompt attributes for |
 
-Template: callout At a glance — H2 Appearance · text — H2 What we know · list — H2 Relationship to the group · text — H2 Encounters · list — H2 Open questions · checkbox
+Template: callout At a glance — H2 Appearance · text — H2 What we know · list — H2 Relationship to the group · text — H2 Encounters · list — empty text — query "Open questions" (no heading) — text note on setting the filter
 
 ## Faction
 Icon 🛡️ · template "Profile Faction"
@@ -168,7 +168,7 @@ Icon 🛡️ · template "Profile Faction"
 | Gallery image | files | hidden | – | – |
 | Has prompt attributes | objects | hidden | Prompt Attributes | Prompt attributes for |
 
-Template: H2 Self-image · text — H2 Leaders & known members · list — H2 Relationship to Frosthaven · text — H2 Attitude over time · list — H2 Open questions · checkbox
+Template: H2 Self-image · text — H2 Leaders & known members · list — H2 Relationship to Frosthaven · text — H2 Attitude over time · list — empty text — query "Open questions" (no heading) — text note on setting the filter
 
 ## Location
 Icon 📍 · template "Profile Location"
@@ -192,7 +192,7 @@ Icon 📍 · template "Profile Location"
 
 - Region: chooses the weather on generated images (`style-guide.md`, section 3). Set it for every location; a location inside another takes the region of its parent.
 
-Template: H2 Description · text — H2 What happened here · list — H2 Who is here · list — H2 Dangers & features · text — H2 Located in · list — H2 Contains locations · list
+Template: H2 Description · text — H2 What happened here · list — H2 Who is here · list — H2 Dangers & features · text — H2 Located in · list — H2 Contains locations · list — empty text — query "Open questions" (no heading) — text note on setting the filter
 
 ## Race
 Icon 🧌 · template "Profile Race"
@@ -342,6 +342,20 @@ One chapter of the narrative chronicle, with the same title and the same 1–3 i
 | Gallery image | files | hidden | file of the first image | – |
 
 Template: text (italic note: name = chapter title; fill only the property Annals description, one to three sentences, no game terms) — H2 Images · images with captions, several side by side — H2 Description · property block `Annals description` — text (grey line, link to the chronicle chapter)
+
+## Open question
+Icon ❓ · template "Profile Open question" · task layout with a checkbox (ticked = answered)
+
+One question the group asks itself about the world. It exists once and shows up on every page it concerns. The title is the question and must be understandable without the page.
+
+| Property | Format | Area | Targets / options | Reverse |
+|---|---|---|---|---|
+| Concerns | objects | header | NPC, Faction, Location | – |
+| Answer | text | header | empty until answered | – |
+
+Template: property block `Answer` (no headings)
+
+Query "Open questions" over this type, two table tabs: "Open" (not ticked; Name, Concerns) and "Answered" (ticked; Name, Answer, Concerns), as a sidebar widget on the tab "Open" directly below Annals. NPC, faction and location pages embed it as their last section, without a heading because the list shows its own title: tab "Open" as a list (Name), tab "Answered" as a table (Name, Answer), both also filtered on Concerns = this page. If the wiki tool cannot filter on "this page", set the filter on each page (see the backend skill).
 
 ## Prompt Attributes
 Icon 🖌️ · template "Profile Prompt Attributes" · object name "Prompt Attributes – <object name>"
