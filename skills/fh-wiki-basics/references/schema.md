@@ -269,7 +269,7 @@ Template: H2 Description · text — H2 Origin · text — H2 Carried by · list
 Query "Items" over this type: one gallery tab per equipment slot, filtered on Equipment slot, in the order Head · Body · One Hand · Two Hands · Legs · Small Item (card image from Gallery image, fit, sorted by Item No.), then a last tab "Table" with all items (Item No., Name, Equipment slot, Known since, Carried by, Unlocked by), as a sidebar widget directly below Characters.
 
 ## Monster
-Icon 👹 · template "Profile Monster" · object name: English monster name from the game
+Icon 🧟 · template "Profile Monster" · object name: English monster name from the game
 
 One monster type the group has fought (`fh-monster-profile`). No widget.
 

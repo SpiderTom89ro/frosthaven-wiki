@@ -17,7 +17,7 @@ Names here describe concepts. In an existing space, use the names that exist the
 | Class | 🧙 | Profile Class | fh-class-profile |
 | Character | 🧝 | Profile Character | fh-character-profile |
 | Item | 🗡️ | Profile Item | fh-item-profile |
-| Monster | 👹 | Profile Monster | fh-monster-profile |
+| Monster | 🧟 | Profile Monster | fh-monster-profile |
 | Player | 👤 | Profile Player | fh-character-profile |
 | Play Session | 🎲 | Profile Play Session | fh-session-log |
 | Source | 📚 | Profile Source | fh-source-import |
