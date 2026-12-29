@@ -30,6 +30,7 @@ Read from the wiki before planning; never plan from memory:
   - **New** NPCs, factions, locations and races the group meets or hears of.
   - **Values:** morale, prosperity, resources, as the section states them.
   - **Calendar entries:** search every section read, and every event or building card resolved, for calendar instructions (e.g. "add section 12.3 to the calendar in 4 weeks", "… at the start of next winter"). For each one note the section number, the target week (computed as in `fh-week-profile`, "Future weeks"), the origin (the scenario, event or building that added it) and the Source of the section that gave the instruction. Never note the content of the section added.
+  - **Open questions about the world:** go through every section read, event resolved and scenario played and ask what it leaves unexplained (who, why, where from, what next). Also check every existing open question: does the new material answer or change it? Rules: `schema.md`, Open question.
 - **Duplicates:** check whether a "new" figure already exists under another name, e.g. a boss name in the scenario that belongs to a known NPC. Ask the user before merging.
 - Apply the spoiler check from `fh-wiki-basics` to everything.
 
@@ -37,8 +38,9 @@ Read from the wiki before planning; never plan from memory:
 Use the tables in `references/plan-template.md`. Nothing is written to the wiki in this step.
 1. **What is already in the space:** a few lines on the state read in step 1 that matters for the plan.
 2. **Changes:** one row per object (new or existing), numbered, with the change in short.
-3. **Images:** (see `fh-img-basics/references/image-catalog.md`) one row for **every** location, race, NPC, faction, monster, scenario, building and item the session created or touched whose Gallery image is empty, also if the page existed before (e.g. a race first met tonight), plus the scenes, so that every new chronicle chapter has at least one image (Annals scene if no other scene fits). Default: **do**. Leave out only for spoiler risk or a missing tool. No description yet: ask for a likeness under Open questions.
-4. **Open questions:** numbered, each with the cautious default you will take if the user does not answer.
+3. **Images:** (see `fh-img-basics/references/image-catalog.md`) one row for **every** location, race, NPC, faction, monster, scenario, building and item the session created or touched whose Gallery image is empty, also if the page existed before (e.g. a race first met tonight), plus the scenes, so that every new chronicle chapter has at least one image (Annals scene if no other scene fits). Default: **do**. Leave out only for spoiler risk or a missing tool. No description yet: ask for a likeness under Questions for you.
+4. **Open questions about the world:** one row per question from step 2 with a recommendation (create · tick with answer · reword · leave out). The user picks from them; create, tick or reword only what the go-ahead approves.
+5. **Questions for you:** numbered, each with the cautious default you will take if the user does not answer.
 - Revise the plan as the user answers; show the whole plan again when it changed substantially.
 - Implement only after the user says "go ahead". Skip the images the plan recommends leaving out, unless the user explicitly asks for them.
 - The go-ahead covers all images marked "do", generated ones included; do not ask again or only offer them at the end.

@@ -350,10 +350,16 @@ One question the group asks itself about the world. It exists once and shows up 
 
 | Property | Format | Area | Targets / options | Reverse |
 |---|---|---|---|---|
-| Concerns | objects | header | NPC, Faction, Location | – |
+| Concerns | objects | header | NPC, Faction, Location, Event (a question that concerns only an event shows up in the widget, not on a profile page) | – |
 | Answer | text | header | empty until answered | – |
 
 Template: property block `Answer` (no headings)
+
+Rules:
+- Only questions that the material read or played raises itself, nothing from unread sections.
+- Prefer few questions that carry the story; mark side details as such in the plan.
+- Compare with the open and answered questions first, so none is created twice.
+- Do not propose rejected questions again.
 
 Query "Open questions" over this type, two table tabs: "Open" (not ticked; Name, Concerns) and "Answered" (ticked; Name, Answer, Concerns), as a sidebar widget on the tab "Open" directly below Annals. NPC, faction and location pages embed it as their last section, without a heading because the list shows its own title: tab "Open" as a list (Name), tab "Answered" as a table (Name, Answer), both also filtered on Concerns = this page. If the wiki tool cannot filter on "this page", set the filter on each page (see the backend skill).
 

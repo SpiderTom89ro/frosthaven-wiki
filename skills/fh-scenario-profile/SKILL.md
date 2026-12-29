@@ -43,3 +43,4 @@ A scenario in progress fills only what has happened so far. Name the current poi
 - The Scenarios page if it is not an automatic query. After a scenario is won, unlocked or locked: refresh the flowchart once at the end of the task (`fh-scenario-flowchart`).
 - The week ("Scenarios this week"), the location ("What happened here"), mentioned NPCs, factions, locations, races and monsters ("Mentioned in").
 - After the scenario is won or lost: offer the Scenario scene (`fh-img-scenario-scene`).
+- Open questions this raises or answers: propose them to the user, create or tick them only after their OK (`schema.md`, Open question).

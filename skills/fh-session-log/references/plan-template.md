@@ -22,7 +22,13 @@ Group late additions for earlier sessions in their own rows, marked "late additi
 |---|---|---|---|---|
 | 1 | <object> | Gallery image / icon / … | download / generate | do · leave out – reason |
 
-## Open questions
+## Open questions about the world
+
+| # | Question | Raised or answered by | Concerns | Recommendation |
+|---|---|---|---|---|
+| 1 | <question> | <section, event or scenario> | <NPC, faction, location, event> | create · tick with answer · reword · leave out |
+
+## Questions for you
 1. <question> – default if unanswered: <cautious choice>
 2. …
 
