@@ -32,7 +32,7 @@ Reference files in this skill:
 Before writing anything, check each fact against these rules. If a fact fails, leave it out.
 - Record only what the group has **experienced or read at the table**.
 - Unplayed scenarios, unread sections and closed chapters get **no content**, not even names beyond what the group has seen.
-- Section Book PDFs contain whole book pages with other sections. Use **only the sections that were actually read**.
+- Section Book PDFs contain whole book pages with other sections. Use **only the sections that were actually read**. In the wiki, show only the cut-out section, never the whole page (`fh-source-import`).
 - Do not create unknown or **sealed classes and races**. If an NPC's race is unknown, leave the field empty.
 - Material the group knows only partly gets a **⚠️ spoiler note** (callout at the top of the page, or the Spoiler note property on Sources).
 - General world lore only if the user explicitly asks for it. Keep it general, with no plot from Gloomhaven or Frosthaven.

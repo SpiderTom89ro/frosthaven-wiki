@@ -34,6 +34,7 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 - Scenario pages: new section **Road event** after Starting situation; the scenario goal is no longer stated; road and boat events also update the scenario page; the session intake asks for a missing road event (`fh-scenario-profile`, `schema.md`, `fh-event-profile`, `fh-session-log`).
 - Event: Happens in moves to the header (`schema.md`).
 - `fh-source-import`: event card Sources hold the censored back instead of a back cropped to the chosen option, which could show the branch that did not happen.
+- Section Book Sources show only the section that was read, cut out of the page as a PNG, never the whole page; a branch that did not happen is inked over; script `fh-source-import/scripts/cut_section.py` (`fh-source-import`, `fh-wiki-basics`).
 
 ### Migration
 - Turn every item of the old "Open questions" checklists into an Open question object with Concerns, replace the checklist by the embedded query, then change the templates of NPC, Faction and Location.
