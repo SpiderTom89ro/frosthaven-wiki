@@ -9,6 +9,7 @@ All notable changes to this plugin. Versions follow [Semantic Versioning](https:
 - Annals entry: properties **Depicted in** and **Gallery image**, sections Images and Description (property block), link to the chronicle chapter; second view "Gallery" in the Annals query.
 
 ### Changed
+- `fh-space-setup`: the scenario flowchart is a section on the Scenarios page, no longer a separate page.
 - `anytype-ops.md`: column width can be set when inserting a column, not afterwards.
 - `fh-week-profile`: the sections pre-printed on the calendar sheet are listed in the skill (Week 5, 10, 20, 25, 30, 40, 80); `data-model.md` drops the outdated week example.
 - `fh-chronicle`: one chronicle chapter = one Annals entry with the same title and the same 1–3 images; no text twice; layout for several images; the source line starts with a link to the Annals entry.
